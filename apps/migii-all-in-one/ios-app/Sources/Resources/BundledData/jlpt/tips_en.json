@@ -1,0 +1,150 @@
+[
+  {
+    "type": "Vocabulary",
+    "general_tips": [],
+    "private_tips": [
+      {
+        "kind": "Cách đọc kanji",
+        "tips": [
+          
+        ]
+      },
+      {
+        "kind": "Cách viết từ",
+        "tips": [
+          
+        ]
+      },
+      {
+        "kind": "Hình thành từ",
+        "tips": [
+          
+        ]
+      },
+      {
+        "kind": "Điền từ theo văn cảnh",
+        "tips": [
+          "<b>Pay attention to compound phrases or words that commonly go together</b>\nSince the question requires you to understand the meaning of the sentences, during the process of learning new words, create sentences with those words to make it easier to remember and retain them for a longer time.",
+          "<b>Paying attention to vocabulary words that come in phrases </b>\nFor instance, 電話をかけます (make a phone call), 会社をやめます (quit a job), 役に立ちます (be useful) are essential to be familiar with, so you won't hesitate when encountering them in the exam and can confidently choose the correct answers."
+        ]
+      },
+      {
+        "kind": "Thay đổi cách nói",
+        "tips": [
+          "<b>Pay attention to some different expressions that have the same meaning</b> \nFor example, direct - indirect speech, sentence patterns with \"あげます (agemasu),\" \"もらいます (moraimasu),\" \"くれます (kuremasu),\" and also pay attention to different words and phrases that convey the same meaning.",
+          "<b>Pay attention to words that are synonymous with each other</b>\nThis way, when you see a underlined word, you can quickly choose the answer without reading the entire sentence (you must remember this while learning new words, please check the \"Detailed Words\" section in Migii's Theory to grasp synonyms and antonyms). However, for words with multiple meanings (depending on the context, the meaning of the word may vary), you need to read and understand the meaning of the entire sentence."
+        ]
+      },
+      {
+        "kind": "Ứng dụng từ",
+        "tips": [
+          "<b>Understanding the meaning of a word is sometimes not enough. </b>\nNot to mention that if you don't know the meaning of the word, even guessing can be quite difficult. Therefore, in this section, you can read the answer choices and try to find other words different from the underlined word, substitute them into the sentence to see if they fit. If there is another suitable word, then that answer may be incorrect because finding another word to replace the correct one is challenging."
+        ]
+      }
+    ]
+  },
+  {
+    "type": "Grammar",
+    "general_tips": [],
+    "private_tips": [
+      {
+        "kind": "Lựa chọn ngữ pháp",
+        "tips": [
+          "<b>Find and identify the grammar form used in the questions. </b>\nPay attention to how those grammar forms are combined with different types of words (nouns, verbs, adjectives, adverbs, etc.). \nWith this approach, there are some questions where you don't need to read and understand the entire sentence to choose the correct answer.\n\nExample:\n私(わたし)はてんぷらを（　　）たいです。\n\n食(た)べる ２. 食(た)べて ３. 食(た)べ ４. 食(た)べます\nWe see the word 「たい」 in the sentence, and we remember the grammar Vますたい (want to ~), so we can quickly find the correct answer as ３. 食(た)べ without reading the entire sentence.\n\n<b>Additionally, pay attention to the following information:</b>\n1. Determine whether the answers convey a meaning of negation or affirmation.\n2. For answers with honorific expressions: pay attention to whether the words in the sentence carry a polite or formal tone.\n3. Passive/active verb forms: pay attention to the particles and subject to clearly identify the verb.\n\n* Note: This tip can be helpful, but don't forget that you still need to study all the grammar to perform well in this part, hihi."
+        ]
+      },
+      {
+        "kind": "Lắp ghép câu",
+        "tips": [
+          "<b>The most important basis </b>\nfor you to arrange the correct order and choose the accurate answer is to identify the grammar structure. Usually, each sentence will contain 1 to 3 grammar structures, and the components of the structure can be in the options or the sentence itself.\n\nAfter identifying the structure in the sentence and combining the logical order of nouns, verbs, adjectives, particles, etc., and the meaning of the sentence, you will have \",\"clue\",\" to find the correct order.\n\nFor example, if the first position is を (wo), then the next one is definitely a verb, or before a noun, there can only be の (no) or a relative clause.\n- Pay attention to the position of the asterisk (*), as you may find the correct order but circle the wrong answer hastily.\n\n<b>Additionally, pay attention to the following information:</b>\n- Pay attention to the words near the first and last blank, and then you can select two corresponding words for the beginning and the end.\n- For the two words in the middle, pay attention to arranging the grammar and meaning to complete the sentence.\n\n* Note: This tip can be helpful, but don't forget that you still need to study all the grammar to perform well in this part, hihi."
+        ]
+      },
+      {
+        "kind": "Ngữ pháp theo đoạn văn",
+        "tips": [
+          "<b>This is the most challenging type of exercise in the Grammar section.</b> \nSome questions may rely directly on the grammar structure to find the correct answer, but for others, you may need to read the sentences before or after. In N3 and N2 levels, you might even need to read the entire passage to find the answer.\n\nTherefore, there is no other way but to master vocabulary, grammar, and practice regularly and consistently."
+        ]
+      }
+    ]
+  },
+  {
+    "type": "Read",
+    "general_tips": [
+      "<b>With the underline question type</b>\nThe questions related to the underlined part usually have hints appearing right before or after the underlined part. Therefore, you should read carefully around the underlined part to easily find the answers.",
+      "<b>Pay attention to important phrases</b>\n Important phrases such as \"definitely,\" \"certainly,\" \"not,\" \"I think,\" \"I believe\" are often followed by important content that requires attention.",
+      "<b>Sentences with contrasting conjunctions like \"however,\" \"but\"... </b>often have the answer immediately after the conjunction. Remember this!",
+      "<b>Repeated words are keywords </b>\nTherefore, paragraphs containing keywords are often explanations of the keywords or the author's viewpoint. So, never skip such paragraphs.",
+      "<b>Pay attention to the example part </b>\n If there are examples included in the passage, make sure to read them carefully and don't skipping them, you might misunderstand the intended meaning by the examiners.",
+      "<b>Order of reading the content</b>\n 1. Read the question.\n 2. Read the passage.\n 3. Read the answer choices and eliminate any illogical options beforehand.",
+      "<b>\"Definition\" questions type </b>\n With the sentences that have a definition format (explaining the meaning of a certain object or phenomenon), you should also pay careful attention because some may follow the author's perspective while others may follow the dictionary's definition.",
+      "<b>Handling True-False question type</b>\n For this type of question, you need to use the process of elimination, meaning you exclude the wrong answers, and what remains is the correct answer.",
+      "<b>Comparison and differentiation question type </b>\n For this type of question, when you encounter phrases like \"B is better than A,\" \"B is more correct/good than A,\" or differentiating phrases like \"it's better to choose B than A,\" etc., the speaker is using object A to highlight object B.\n That means object B is the one that reflects the author's viewpoint or emphasis. Therefore, it is important to read and understand the information about object B in the passage carefully."
+    ],
+    "private_tips": [
+      {
+        "kind": "Đoạn văn ngắn",
+        "tips": []
+      },
+      {
+        "kind": "Tìm thông tin",
+        "tips": [
+          "<b>Note that you should reading the question first </b>\n Finding related content, and using the process of elimination to choose the most accurate answer.\n This type of question, is often at the end of the Reading Comprehension section and is usually pretty easy to score points. It is recommended to do this type of question first in the Reading Comprehension section."
+        ]
+      },
+      {
+        "kind": "Đọc hiểu tổng hợp",
+        "tips": []
+      },
+      {
+        "kind": "Đọc hiểu chủ đề",
+        "tips": []
+      },
+      {
+        "kind": "Đoạn văn vừa",
+        "tips": []
+      },
+      {
+        "kind": "Đoạn văn dài",
+        "tips": [
+          "<b>The last question </b>is usually a comprehensive question as: what is the passage about? Or what does the author want to convey? \n\n The remaining questions usually correspond to the order of the passage: \nFor example, question 1 is often related to the beginning of the passage, so you should want reading the question while reading the passage and answer accordingly."
+        ]
+      }
+    ]
+  },
+  {
+    "type": "Listen",
+    "general_tips": [
+      "<b>Situational questions type </b>\n If the question puts you in a specific situation and asks you to respond, pay attention to the tone, intonation, expressions, formalities, etc., used in the conversation, as they will help you find the correct answer.",
+      "<b>The \"What will the man/woman do after?\" type </b>\n In this type of question, you should pay attention to words like まず (first), このあと (after this), and also the actions or events preceding the current situation to make a prediction about what the character will do next."
+      
+    ],
+    "private_tips": [
+      {
+        "kind": "Nghe hiểu chủ đề",
+        "tips": []
+      },
+      {
+        "kind": "Nghe hiểu điểm chính",
+        "tips": [
+         "<b>You will hear the question first </b>\n It's essential to understand the question accurately: what is being asked about? Or who is being asked about? \n For example, this type of question may ask: What will the female/male character do \"right after that\"?... \nSo, you need to pay attention to determining whether the question refers to a male or female character and carefully listen to the information \"right after that\" to identify their actions..."
+        ]
+      },
+      {
+        "kind": "Nghe hiểu khái quát",
+        "tips": []
+      },
+      {
+        "kind": "Nghe hiểu diễn đạt",
+        "tips": []
+      },
+      {
+        "kind": "Trả lời nhanh",
+        "tips": []
+      },
+      {
+        "kind": "Nghe hiểu tổng hợp",
+        "tips": []
+      }
+    ]
+  }
+]

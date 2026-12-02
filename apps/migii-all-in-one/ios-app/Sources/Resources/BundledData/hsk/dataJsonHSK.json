@@ -1,0 +1,749 @@
+[
+  {
+    "nameHSK": 1,
+    "types": [
+      {
+        "type": "listen",
+        "practiceObject": [
+          {
+            "idKind": "110001",
+            "nameShowVN": "Đúng hay Sai",
+            "nameDesVN": "Nghe - Xem ảnh và Chọn đúng/sai",
+            "titleVN": "Mỗi câu nghe 2 lần. Trong mỗi câu có 1 câu tiếng Hán, trên giấy thi sẽ có 1 bức tranh, thí sinh dựa vào nội dung nghe được để phán đoán đúng sai.",
+            "titleEN": "You are allowed to listen twice. In each sentence, there is a Chinese sentence and on the test paper, there will be a picture. Choose right or wrong based on what you hear.",
+            "titleFR": "Pour chaque question, vous aller écouter deux fois. À chaque question, il y a une phrase en chinois. Sur la feuille de test, il y aura une image,  choisissez vrai ou faux en fonction de ce que vous entendez.",
+            "titleKO": "두 번 들을 수 있습니다. 각 문장에는 한문 문장이 있고 시험지에는 그림이 있습니다. 들은 내용에 따라 옳고 그름을 선택하십시오.",
+            "titleJA": "あなたは二度聞くことが許されています。 各文には中国語の文があり、試験紙には絵があります。 聞いたことに基づいて、正しいか間違っているかを選択してください。",
+            "titleRU": "Вы можете слушать дважды. На каждом предложении будет китайское предложение, а на экзаменационном листе будет изображение. Определите правильность или неправильность исходя из услышанного.",
+            "isLock": false,
+            "idType": 1
+          },
+          {
+            "idKind": "110002",
+            "nameShowVN": "Chọn ảnh phù hợp",
+            "nameDesVN": "Nghe và Chọn ảnh phù hợp",
+            "titleVN": "Mỗi câu nghe 2 lần. Mỗi câu đề thi cung cấp 3 hình ảnh, bạn phải nghe được miêu tả để chọn ra hình ảnh tương ứng.",
+            "titleEN": "You are allowed to listen twice. Each question provides 3 pictures, choose the suitable picture based on what you hear.",
+            "titleFR": "Pour chaque question, vous aller écouter deux fois. Chaque question aura 3 images, vous devez écouter la description pour choisir l'image correspondante.",
+            "titleKO": "두 번 들을 수 있습니다. 각 질문은 3개의 사진을 제공하며, 들은 내용에 따라 적절한 사진을 선택합니다.",
+            "titleJA": "あなたは二度聞くことが許されています。 各質問は3つの写真を提供し、聞いた内容に基づいて適切な写真を選択します。",
+            "titleRU": "Вам разрешается слушать дважды. Каждый вопрос предоставляет 3 изображения. Выберите подходящее изображение на основе услышанного.",
+            "isLock": false,
+            "idType": 1
+          },
+          {
+            "idKind": "110003",
+            "nameShowVN": "Ghép ảnh với Audio",
+            "nameDesVN": "Nghe - Xem ảnh và Nối ảnh với audio",
+            "titleVN": "Mỗi câu được phép nghe 2 lần. Mỗi câu là 1 đoạn hội thoại, trên giấy thi sẽ có vài bức tranh, thí sinh cần dựa vào nội dung mình nghe được để tìm ra bức tranh tương ứng.",
+            "titleEN": "You are allowed to listen twice. Each sentence is a conversation, on the test paper there will be several pictures, choose the suitable picture based on what you hear.",
+            "titleFR": "Pour chaque question, vous allez écouter deux fois. Chaque question est un dialogue, sur la feuille de test il y aura plusieurs images. Vous devez vous baser sur le contenu que vous entendez pour trouver l'image correspondante.",
+            "titleKO": "두 번 들을 수 있습니다. 각 문장은 대화입니다. 시험지에 여러 장의 사진이 있을 것입니다. 들은 내용에 따라 적절한 그림을 선택하세요.",
+            "titleJA": "あなたは二度聞くことが許されています。 各文は会話です。テスト用紙にはいくつかの写真があります。聞いた内容に基づいて適切な写真を選択してください。",
+            "titleRU": "Вам разрешается слушать дважды. Каждое предложение - это разговор, на экзаменационном листе будет несколько картинок. Выберите подходящую картинку на основе того, что вы услышите.",
+            "isLock": true,
+            "idType": 1
+          },
+          {
+            "idKind": "110004",
+            "nameShowVN": "Hội thoại ngắn",
+            "nameDesVN": "Nghe hội thoại và Chọn đáp án đúng",
+            "titleVN": "Mỗi câu nghe 2 lần. Mỗi câu là 1 đoạn hội thoại dài 2 câu giữa hai người, người thứ ba căn cứ vào đoạn hội thoại đưa ra câu hỏi, trên giấy thi sẽ đưa ra 3 đáp án, thí sinh cần căn cứ vào nội dung nghe được để lựa chọn đáp án đúng.",
+            "titleEN": "You are allowed to listen twice. Each sentence is a conversation between two people, the third person based on the conversation and gives the question, on the test paper you will see 3 answers, choose the correct answer based on what you hear.",
+            "titleFR": "Pour chaque question, vous allez écouter deux fois. Chaque question est un dialogue de 2 phrases entre deux personnes, la troisième personne en se basant sur le dialogue va poser une question. Sur la copie d'examen il y aura 3 réponses, vous devez vous baser sur ce que vous entendez pour choisir la bonne réponse.",
+            "titleKO": "두 번 들을 수 있습니다. 각 문장은 두 사람 간의 대화이며, 3인칭 대화를 바탕으로 질문을 하고, 시험지에서 3개의 답을 보게 되고, 들은 것을 토대로 정답을 선택합니다.",
+            "titleJA": "あなたは二度聞くことが許されています。 各文は二人の間の会話であり、三人目は会話に基づいて質問をします。テスト用紙には3つの答えが表示され、聞いた内容に基づいて正しい答えを選択します。",
+            "titleRU": "Вам разрешается слушать дважды. Каждое предложение - это разговор между двумя людьми, третий человек основывается на беседе и задает вопрос, на экзаменационном листе вы увидите 3 ответа, выберите правильный ответ на основе того, что вы услышите.",
+            "isLock": true,
+            "idType": 1
+          }
+        ]
+      },
+      {
+        "type": "read", 
+        "practiceObject": [
+          {
+            "idKind": "120001",
+            "nameShowVN": "Đúng hay Sai",
+            "nameDesVN": "Đọc - Xem ảnh và Chọn đúng/sai",
+            "titleVN": "Mỗi câu hỏi trong phần này sẽ cung cấp 1 hình ảnh kèm 1 từ, thí sinh chọn xem chúng có tương ứng nhau không.",
+            "titleEN": "Each question in this section will provide a picture and a word, choose right if they are matched, otherwise, choose wrong.",
+            "titleFR": "Chaque question de cette section fournira une image avec un mot, choisissez vrai s'ils sont correspondants l'un à l'autre. Sinon choisissez faux. ",
+            "titleKO": "이 섹션의 각 질문은 그림과 단어를 제공하며, 일치하면 맞는 것을 선택하고, 그렇지 않으면 틀린 것을 선택하십시오.",
+            "titleJA": "このセクションの各質問は、絵と単語を提供します。一致する場合は正しく選択し、そうでない場合は間違って選択します。",
+            "titleRU": "",
+            "isLock": false,
+            "idType": 2
+          },
+          {
+            "idKind": "120002",
+            "nameShowVN": "Ghép ảnh với câu",
+            "nameDesVN": "Đọc - Xem ảnh và Nối ảnh với câu",
+            "titleVN": "Mỗi câu hỏi sẽ cung cấp 1 câu thông tin và hình ảnh minh họa, thí sinh chọn hình ảnh miêu tả đúng theo thông tin đó.",
+            "titleEN": "Each question will provide an information sentence and an image, you need to choose the picture that best describes the information.",
+            "titleFR": "Chaque question fournira 1 phrase d'informations et des images d'illustration, choisissez l'image qui décrit le mieux cette information.",
+            "titleKO": "각 질문은 정보 문장과 이미지를 제공하므로 정보를 가장 잘 설명하는 그림을 선택해야 합니다.",
+            "titleJA": "各質問は情報文と画像を提供します、あなたは情報を最もよく説明する絵を選ぶ必要があります。",
+            "titleRU": "В каждом вопросе этого раздела будет предоставлена картинка и слово, выберите \"правильно\", если они соответствуют, в противном случае выберите \"неправильно\".",
+            "isLock": false,
+            "idType": 2
+          },
+          {
+            "idKind": "120003",
+            "nameShowVN": "Hỏi và trả lời",
+            "nameDesVN": "Đọc và Nối câu hỏi với câu trả lời",
+            "titleVN": "Phần này cung cấp 5 câu hỏi và đáp án tương ứng, thí sinh phải chọn ra đáp án phù hợp với từng câu.",
+            "titleEN": "This section provides 5 questions and 5 answers, you must choose the right answer for each question.",
+            "titleFR": "Cette section vous donnera 5 questions et les réponses correspondantes, vous devez choisir la bonne réponse pour chaque question",
+            "titleKO": "이 섹션은 5개의 질문과 5개의 답변을 제공하며 각 질문에 맞는 답을 선택해야 합니다.",
+            "titleJA": "このセクションでは、5つの質問と5つの回答を提供します。各質問に対して、正しい回答を選択する必要があります。",
+            "titleRU": "Этот раздел предоставляет 5 вопросов и 5 ответов, вы должны выбрать правильный ответ на каждый вопрос.",
+            "isLock": true,
+            "idType": 2
+          },
+          {
+            "idKind": "120004",
+            "nameShowVN": "Điền vào chỗ trống",
+            "nameDesVN": "Đọc và Nối từ với câu",
+            "titleVN": "Đề bài sẽ cho 5 câu có chỗ trống và 5 từ cần điền. Thí sinh cần chọn từ tương ứng với chỗ trống.",
+            "titleEN": "Each question will give 5 sentences with blanks and 5 words to fill in. You need to choose the word that is suitable for the blank.",
+            "titleFR": "Chaque question donnera 5 phrases avec des cases vides et 5 mots à compléter. Vous devez choisir le mot approprié  à mettre dans chaque case vide.",
+            "titleKO": "각 질문은 공백이 있는 5개의 문장과 5개의 단어로 채워질 것입니다. 당신은 공백에 적합한 단어를 선택해야 합니다.",
+            "titleJA": "各質問には、空白のある5つの文と、記入する5つの単語が表示されます。空白に適した単語を選択する必要があります。",
+            "titleRU": "Каждый вопрос предоставит 5 предложений с пропусками и 5 слов для заполнения. Вам нужно выбрать слово, которое подходит для пропуска.",
+            "isLock": true,
+            "idType": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "nameHSK": 2,
+    "types": [
+      {
+        "type": "listen",
+        "practiceObject": [
+          {
+            "idKind": "210001",
+            "nameShowVN": "Đúng hay Sai",
+            "nameDesVN": "Nghe - Xem ảnh và Chọn đúng/sai",
+            "titleVN": "Mỗi câu nghe 2 lần. Trong mỗi câu có 1 câu tiếng Hán, trên giấy thi sẽ có 1 bức tranh, thí sinh dựa vào nội dung nghe được để phán đoán đúng sai.",
+            "titleEN": "You are allowed to listen twice. In each sentence, there is a Chinese sentence and on the test paper, there will be a picture. Choose right or wrong based on what you hear.",
+            "titleFR": "Pour chaque question, vous allez écouter deux fois. Dans chaque question, il y a une phrase en chinois. Sur la feuille de test, il y aura une image, vous devez choisir vrai ou faux en fonction de ce que vous entendez.",
+            "titleKO": "두 번 들을 수 있습니다. 각 문장에는 한문 문장이 있고 시험지에는 그림이 있습니다. 들은 내용에 따라 옳고 그름을 선택하십시오.",
+            "titleJA": "あなたは二度聞くことが許されています。 各文には中国語の文があり、試験紙には絵があります。 聞いたことに基づいて、正しいか間違っているかを選択してください。",
+            "titleRU": "Вам разрешается слушать дважды. В каждом предложении будет китайское предложение, а на тестовой бумаге будет изображение. Выбирайте правильно или неправильно на основе того, что слышите.",
+            "isLock": false,
+            "idType": 1
+          },
+          {
+            "idKind": "210002",
+            "nameShowVN": "Ghép ảnh với audio",
+            "nameDesVN": "Nghe - Xem ảnh và Nối ảnh với audio",
+            "titleVN": "Mỗi câu được phép nghe 2 lần. Mỗi câu là 1 đoạn hội thoại, trên giấy thi sẽ có vài bức tranh, thí sinh cần dựa vào nội dung mình nghe được để tìm ra bức tranh tương ứng.",
+            "titleEN": "You are allowed to listen twice. Each sentence is a conversation, on the test paper there will be several pictures, choose the suitable picture based on what you hear.",
+            "titleFR": "Pour chaque question, vous allez écouter deux fois. Chaque question est un dialogue, sur la feuille de test il y aura plusieurs images. Vous devez se baser sur le contenu que vous entendez pour trouver l'image correspondante.",
+            "titleKO": "두 번 들을 수 있습니다. 각 문장은 대화입니다. 시험지에 여러 장의 사진이 있을 것입니다. 들은 내용에 따라 적절한 그림을 선택하세요.",
+            "titleJA": "あなたは二度聞くことが許されています。 各文は会話です。テスト用紙にはいくつかの写真があります。聞いた内容に基づいて適切な写真を選択してください。",
+            "titleRU": "Вам разрешается слушать дважды. Каждое предложение представляет собой разговор, на тестовой бумаге будет несколько картинок. Выберите подходящую картинку на основе того, что слышите.",
+            "isLock": false,
+            "idType": 1
+          },
+          {
+            "idKind": "210003",
+            "nameShowVN": "Hội thoại ngắn",
+            "nameDesVN": "Nghe hội thoại và Trả lời câu hỏi",
+            "titleVN": "Mỗi câu nghe 2 lần. Mỗi câu là cuộc hội thoại giữa hai người, người thứ ba căn cứ vào đoạn hội thoại để đưa ra câu hỏi, trên giấy thi đưa ra 3 đáp án, thí sinh căn cứ vào nội dung nghe được để chọn ra đáp án đúng.",
+            "titleEN": "You are allowed to listen twice. Each sentence is a conversation between two people, the third person based on the conversation and gives the question, on the test paper you will see 3 answers, choose the correct answer based on what you hear.",
+            "titleFR": "Pour chaque question, vous allez écouter deux fois. Chaque question est une conversation entre deux personnes. La troisième personne se base sur le dialogue pour poser une question. Sur la feuille de test il y a 3 réponses, vous devez vous baser sur ce que vous entendez pour choisir la bonne réponse.",
+            "titleKO": "두 번 들을 수 있습니다. 각 문장은 두 사람 간의 대화이며, 3인칭 대화를 바탕으로 질문을 하고, 시험지에서 3개의 답을 보게 되고, 들은 것을 토대로 정답을 선택합니다.",
+            "titleJA": "あなたは二度聞くことが許されています。 各文は会話です。テスト用紙にはいくつかの写真があります。聞いた内容に基づいて適切な写真を選択してください。",
+            "titleRU": "Вам разрешается слушать дважды. Каждое предложение представляет собой разговор между двумя людьми, третье лицо основывается на разговоре и задает вопрос, на тестовом листе вы увидите 3 ответа, выберите правильный ответ на основе услышанного.",
+            "isLock": true,
+            "idType": 1
+          },
+          {
+            "idKind": "210004",
+            "nameShowVN": "Hội thoại trung",
+            "nameDesVN": "Nghe hội thoại trung và Trả lời câu hỏi",
+            "titleVN": "Mỗi câu nghe 2 lần.Mỗi câu là 1 đoạn hội thoại của 2 người ( khoảng 4-5 câu), người thứ ba căn cứ vào đoạn hội thoại đua ra câu hỏi, trên giấy thi sẽ đưa ra 3 phương án, thí sinh căn cứ vào nội dung nghe được chọn ra đáp án đúng nhất.",
+            "titleEN": "You are allowed to listen twice. Each sentence is a conversation between two people (4-5 sentences), the third person based on the conversation and gives the question, on the test paper you will see 3 answers, choose the correct answer based on what you hear.",
+            "titleFR": "Pour chaque question, vous allez écouter deux fois. Chaque question est une conversation entre deux personnes (4-5 phrases). La troisième personne se base sur le dialogue pour poser une question. Sur la feuille de test il y a 3 réponses, vous devez vous baser sur ce que vous entendez pour choisir la bonne réponse.",
+            "titleKO": "두 번 들을 수 있습니다. 각 문장은 두 사람 간의 대화(4~5문장), 3인칭 대화를 바탕으로 질문을 던지고, 시험지에서 3개의 답을 보게 되고, 들은 것을 토대로 정답을 선택합니다.",
+            "titleJA": "あなたは二度聞くことが許されています。 各文は2人（4〜5文）の会話で、3人目は会話に基づいて質問をします。テスト用紙には3つの答えが表示され、聞いた内容に基づいて正しい答えを選択します。",
+            "titleRU": "Вы можете прослушать запись дважды. Каждое предложение представляет собой разговор между двумя людьми (4-5 предложений). Третье лицо, опираясь на разговор, задает вопрос. На тестовом листе вы увидите 3 варианта ответа. Выберите правильный ответ на основе услышанного.",
+            "isLock": true,
+            "idType": 1
+          }
+        ]
+      },
+      {
+        "type": "read",
+        "practiceObject": [
+          {
+            "idKind": "220001",
+            "nameShowVN": "Ghép ảnh với câu",
+            "nameDesVN": "Đọc - Xem ảnh và Nối ảnh với câu",
+            "titleVN": "Mỗi câu hỏi sẽ cung cấp 1 câu thông tin và hình ảnh minh họa, thí sinh chọn hình ảnh miêu tả đúng theo thông tin đó.",
+            "titleEN": "Each question will provide an information sentence and an image, you need to choose the picture that best describes the information.",
+            "titleFR": "Chaque question fournira 1 phrase d'informations et des images d'illustration, choisissez l'image qui décrit le mieux cette information.",
+            "titleKO": "각 질문은 정보 문장과 이미지를 제공하므로 정보를 가장 잘 설명하는 그림을 선택해야 합니다.",
+            "titleJA": "各質問は情報文と画像を提供します、あなたは情報を最もよく説明する絵を選ぶ必要があります。",
+            "titleRU": "Каждый вопрос будет содержать информационное предложение и изображение, вам нужно выбрать картину, которая лучше всего описывает информацию.",
+            "isLock": false,
+            "idType": 2
+          },
+          {
+            "idKind": "220002",
+            "nameShowVN": "Điền từ vào chỗ trống",
+            "nameDesVN": "Đọc và Nối từ với câu",
+            "titleVN": "Đề bài sẽ cho 5 câu có chỗ trống và 5 từ cần điền. Thí sinh cần chọn từ tương ứng với chỗ trống.",
+            "titleEN": "Each question will give 5 sentences with blanks and 5 words to fill in. You need to choose the word that is suitable for the blank.",
+            "titleFR": "Chaque question donnera 5 phrases avec des cases vides et 5 mots à compléter. Vous devez choisir le mot approprié  à mettre dans chaque case vide.",
+            "titleKO": "각 질문은 공백이 있는 5개의 문장과 5개의 단어로 채워질 것입니다. 당신은 공백에 적합한 단어를 선택해야 합니다.",
+            "titleJA": "各質問には、空白のある5つの文と、記入する5つの単語が表示されます。空白に適した単語を選択する必要があります。",
+            "titleRU": "В каждом вопросе будет предложено 5 предложений с пропусками и 5 слов для заполнения пропусков. Вам нужно выбрать слово, которое подходит для пропуска.",
+            "isLock": false,
+            "idType": 2
+          },
+          {
+            "idKind": "220003",
+            "nameShowVN": "Đúng hay Sai",
+            "nameDesVN": "Đọc và Chọn đúng/sai",
+            "titleVN": "Mỗi câu bao gồm 2 câu tiếng Hán, thí sinh phải phán đoán câu thứ nhất và câu thứ hai có nội dung như nhau không.",
+            "titleEN": "Each question includes 2 Chinese sentences, you must choose whether the first sentence and the second sentence have the same meaning or not.",
+            "titleFR": "Chaque phrase est composée de 2 phrases en chinois, vous devez juger si la première phrase et la deuxième phrase veulent dire la même chose ou pas.",
+            "titleKO": "각 질문에는 2개의 중국어 문장이 포함되어 있으며, 첫 번째 문장과 두 번째 문장의 의미가 같은지 여부를 선택해야 합니다.",
+            "titleJA": "各質問には2つの中国語の文が含まれています。最初の文と2番目の文が同じ意味を持つかどうかを選択する必要があります。",
+            "titleRU": "В каждом вопросе будет представлено 2 китайских предложения, вы должны выбрать, имеют ли первое предложение и второе предложение одно и то же значение или нет.",
+            "isLock": true,
+            "idType": 2
+          },
+          {
+            "idKind": "220004",
+            "nameShowVN": "Hỏi và trả lời",
+            "nameDesVN": "Đọc và Nối câu hỏi với câu trả lời",
+            "titleVN": "Phần này cung cấp 5 câu hỏi và đáp án tương ứng, thí sinh phải chọn ra đáp án phù hợp với từng câu.",
+            "titleEN": "This section provides 5 questions and 5 answers, you must choose the right answer for each question.",
+            "titleFR": "Cette section propose 5 questions et les réponses correspondantes, vous devez choisir la bonne réponse pour chaque question.",
+            "titleKO": "이 섹션은 5개의 질문과 5개의 답변을 제공하며 각 질문에 맞는 답을 선택해야 합니다.",
+            "titleJA": "このセクションでは、5つの質問と5つの回答を提供します。各質問に対して、正しい回答を選択する必要があります。",
+            "titleRU": "В этом разделе представлено 5 вопросов и 5 ответов. Вы должны выбрать правильный ответ для каждого вопроса.",
+            "isLock": true,
+            "idType": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "nameHSK": 3,
+    "types": [
+      {
+        "type": "listen",
+        "practiceObject": [
+          {
+            "idKind": "310001",
+            "nameShowVN": "Ghép ảnh với audio",
+            "nameDesVN": "Nghe - Xem ảnh và Nối ảnh với audio",
+            "titleVN": "Mỗi câu được phép nghe 2 lần. Mỗi câu là 1 đoạn hội thoại, trên giấy thi sẽ có vài bức tranh, thí sinh cần dựa vào nội dung mình nghe được để tìm ra bức tranh tương ứng.",
+            "titleEN": "You are allowed to listen twice. Each sentence is a conversation, on the test paper there will be several pictures, choose the suitable picture based on what you hear.",
+            "titleFR": "Pour chaque question, vous allez écouter deux fois. Chaque question est un dialogue, sur la feuille de test il y aura plusieurs images. Vous devez vous baser sur le contenu que vous entendez pour trouver l'image correspondante.",
+            "titleKO": "두 번 들을 수 있습니다. 각 문장은 대화입니다. 시험지에 여러 장의 사진이 있을 것입니다. 들은 내용에 따라 적절한 그림을 선택하세요.",
+            "titleJA": "このセクションでは、5つの質問と5つの回答を提供します。各質問に対して、正しい回答を選択する必要があります。",
+            "titleRU": "Вы можете прослушать запись дважды. В каждом предложении звучит разговор, на тестовом листе будут представлены несколько изображений. Выберите подходящее изображение в соответствии с тем, что вы слышите.",
+            "isLock": false,
+            "idType": 1
+          },
+          {
+            "idKind": "310002",
+            "nameShowVN": "Đúng hay sai",
+            "nameDesVN": "Nghe hội thoại - Đọc câu và Chọn đúng/sai",
+            "titleVN": "Mỗi câu nghe 2 lần. Mỗi câu sẽ có một người đọc một đoạn hội thoại trước, người thứ hai căn cứ vào đoạn hội thoại nói 1 câu, trên giấy thi sẽ đưa ra câu nói đó. Thí sinh cần phán đoán câu nói đó đúng hay sai.",
+            "titleEN": "You are allowed to listen twice. Each sentence is a conversation between two people, the third person gives the question based on the conversation, on the test paper you will see 3 answers, choose the correct answer based on what you hear.",
+            "titleFR": "Pour chaque question, vous allez écouter deux fois. Chaque question aura une personne lisant un dialogue. La deuxième personne dira une phrase basée sur le dialogue. La feuille d'examen affichera cette phrase. Vous devez cette dernière est vraie ou fausse.",
+            "titleKO": "두 번 들을 수 있습니다. 각 문장은 두 사람의 대화이고, 세 번째 사람은 대화를 기반으로 질문을 하고, 시험지에서는 3개의 답변을 보고, 들은 것을 바탕으로 정답을 선택합니다.",
+            "titleJA": "あなたは二度聞くことが許されています。 各文は二人の会話で、三人目は会話に基づいて質問をします。テスト用紙には3つの答えが表示され、聞いたことに基づいて正しい答えを選択します。",
+            "titleRU": "Вы можете прослушать запись дважды. Каждое предложение - это разговор между двумя людьми, а третье лицо задает вопрос на основе беседы. На тестовом листе вы увидите 3 ответа, выберите правильный ответ в соответствии с тем, что вы слышите.",
+            "isLock": true,
+            "idType": 1
+          },
+          {
+            "idKind": "310003",
+            "nameShowVN": "Hội thoại ngắn",
+            "nameDesVN": "Nghe hội thoại ngắn và Trả lời câu hỏi",
+            "titleVN": "Mỗi câu nghe 2 lần. Mỗi câu là 1 đoạn hội thoại dài 2 câu giữa hai người, người thứ ba căn cứ vào đoạn hội thoại đưa ra câu hỏi, trên giấy thi sẽ đưa ra 3 đáp án, thí sinh cần căn cứ vào nội dung nghe được để lựa chọn đáp án đúng.",
+            "titleEN": "You are allowed to listen twice. Each sentence will have one person read a conversation first, then the second person will say one sentence based on that conversation, on the exam paper will also have that sentence. You need to choose whether the statement is right or wrong.",
+            "titleFR": "Pour chaque question, vous allez écouter deux fois. Chaque question est un dialogue de 2 phrases entre deux personnes, la troisième personne en se basant sur le dialogue va poser une question. Sur la copie d'examen il y aura 3 réponses, vous devez vous baser sur ce que vous entendez pour choisir la bonne réponse.",
+            "titleKO": "두 번 들을 수 있습니다. 각 문장은 한 사람이 먼저 대화를 읽고 두 번째 사람이 해당 대화를 기반으로 한 문장을 말하게 하고 시험지에도 해당 문장이 나옵니다. 그 말이 맞는지 그른지를 선택해야 합니다.",
+            "titleJA": "あなたは二度聞くことが許されています。 各文は、最初に1人の人に会話を読んでもらい、次に2人目の人がその会話に基づいて1つの文を言い、試験用紙にもその文があります。 ステートメントが正しいか間違っているかを選択する必要があります。",
+            "titleRU": "Вы можете прослушать запись дважды. Каждое предложение будет содержать одного человека, читающего сначала разговор, а затем второй человек произнесет одно предложение на основе этого разговора, на экзаменационном листе также будет это предложение. Вам нужно будет выбрать, верно ли утверждение или нет.",
+            "isLock": true,
+            "idType": 1
+          },
+          {
+            "idKind": "310004",
+            "nameShowVN": "Hội thoại trung",
+            "nameDesVN": "Nghe hội thoại trung và Trả lời câu hỏi",
+            "titleVN": "Mỗi câu nghe 2 lần. Mỗi câu là 1 đoạn hội thoại của 2 người (khoảng 4-5 câu), người thứ ba căn cứ vào đoạn hội thoại đua ra câu hỏi, trên giấy thi sẽ đưa ra 3 phương án, thí sinh căn cứ vào nội dung nghe được chọn ra đáp án đúng nhất.",
+            "titleEN": "You are allowed to listen twice. Each sentence is a conversation between two people (4-5 sentences), the third person gives the question based on the conversation, on the test paper you will see 3 answers, choose the correct answer based on what you hear.",
+            "titleFR": "Pour chaque question, vous allez écouter deux fois. Chaque question est une conversation entre deux personnes (4-5 phrases). La troisième personne se base sur le dialogue pour poser une question. Sur la feuille de test il y a 3 réponses, vous devez vous baser sur ce que vous entendez pour choisir la bonne réponse.",
+            "titleKO": "두 번 들을 수 있습니다. 각 문장은 두 사람의 대화(4~5문장)이고, 세 번째 사람은 대화를 바탕으로 질문을 하고, 시험지에서는 3개의 답을 보고, 들은 내용을 바탕으로 정답을 선택합니다.",
+            "titleJA": "あなたは二度聞くことが許されています。 各文は2人の会話（4〜5文）で、3人目は会話に基づいて質問をします。テスト用紙には3つの答えが表示され、聞いた内容に基づいて正しい答えを選択します。",
+            "titleRU": "Вы можете прослушать запись дважды. Каждое предложение представляет собой разговор между двумя людьми (4-5 предложений). Третье лицо задает вопрос на основе разговора, на экзаменационном листе вы увидите 3 варианта ответов. Выберите правильный ответ на основе того, что вы услышите.",
+            "isLock": true,
+            "idType": 1
+          }
+        ]
+      },
+      {
+        "type": "read",
+        "practiceObject": [
+          {
+            "idKind": "320001",
+            "nameShowVN": "Hỏi và trả lời",
+            "nameDesVN": "Đọc và Nối câu hỏi với câu trả lời",
+            "titleVN": "Phần này cung cấp 5 câu hỏi và đáp án tương ứng, thí sinh phải chọn ra đáp án phù hợp với từng câu.",
+            "titleEN": "This section provides 5 questions and 5 answers, you must choose the right answer for each question.",
+            "titleFR": "Cette section propose 5 questions et les réponses correspondantes, vous devez choisir la bonne réponse pour chaque question.",
+            "titleKO": "이 섹션은 5개의 질문과 5개의 답변을 제공하며 각 질문에 맞는 답을 선택해야 합니다.",
+            "titleJA": "このセクションでは、5つの質問と5つの回答を提供します。各質問に対して、正しい回答を選択する必要があります。",
+            "titleRU": "Этот раздел содержит 5 вопросов и 5 ответов. Вы должны выбрать правильный ответ на каждый вопрос.",
+            "isLock": false,
+            "idType": 2
+          },
+          {
+            "idKind": "320002",
+            "nameShowVN": "Điền vào chỗ trống",
+            "nameDesVN": "Đọc và Nối từ với câu",
+            "titleVN": "Đề bài sẽ cho 5 câu có chỗ trống và 5 từ cần điền. Thí sinh cần chọn từ tương ứng với chỗ trống.",
+            "titleEN": "Each question will give 5 sentences with blanks and 5 words to fill in. You need to choose the word that is suitable for the blank.",
+            "titleFR": "Cette section propose 5 questions et les réponses correspondantes, vous devez choisir la bonne réponse pour chaque question.",
+            "titleKO": "각 질문은 공백이 있는 5개의 문장과 5개의 단어로 채워질 것입니다. 당신은 공백에 적합한 단어를 선택해야 합니다.",
+            "titleJA": "各質問には、空白のある5つの文と、記入する5つの単語が表示されます。空白に適した単語を選択する必要があります。",
+            "titleRU": "Каждый вопрос будет содержать 5 предложений с пропусками и 5 слов для заполнения пропусков. Вам нужно выбрать слово, которое подходит для пропуска.",
+            "isLock": true,
+            "idType": 2
+          },
+          {
+            "idKind": "320003",
+            "nameShowVN": "Đoạn văn ngắn",
+            "nameDesVN": "Đọc đoạn văn và Chọn đáp án đúng",
+            "titleVN": "Đưa ra 10 đoạn văn ngắn. Mỗi đoạn văn sẽ mang một nội dung nhất định. Thí sinh cần lựa chọn đáp án chính xác trong 3 đáp án được đưa ra.",
+            "titleEN": "This section gives 10 short paragraphs. Each paragraph will have a certain content. You need to choose the correct answer among the 3 options given.",
+            "titleFR": "Cette section propose 5 questions et les réponses correspondantes, vous devez choisir la bonne réponse pour chaque question.",
+            "titleKO": "이 섹션은 10개의 짧은 단락을 제공합니다. 각 단락에는 특정 내용이 있습니다. 주어진 3가지 옵션 중 정답을 선택해야 합니다.",
+            "titleJA": "このセクションでは、10個の短い段落を示します。 各段落には特定の内容が含まれます。 与えられた3つのオプションから正しい答えを選択する必要があります。",
+            "titleRU": "Этот раздел содержит 10 коротких абзацев. Каждый абзац будет иметь определенное содержание. Вам нужно выбрать правильный ответ из трех предложенных вариантов.",
+            "isLock": true,
+            "idType": 2
+          }
+        ]
+      },
+      {
+        "type": "write",
+        "practiceObject": [
+          {
+            "idKind": "330001",
+            "nameShowVN": "Ghép từ thành câu",
+            "nameDesVN": "Đọc từ và Ghép từ thành câu",
+            "titleVN": "Mỗi câu sẽ có 1 vài từ cho trước, thí sinh căn cứ vào mấy từ cho trước viết thành câu hoàn chỉnh.",
+            "titleEN": "Each question will provide a few words, you need to write complete sentences based on those words.",
+            "titleFR": "Chaque question fournira un certain nombre de mots. Vous devez écrire une phrase complète en vous basant sur ces mots.",
+            "titleKO": "각 질문에는 몇 단어가 제공되며 해당 단어를 기반으로 완전한 문장을 작성해야 합니다.",
+            "titleJA": "各質問はいくつかの単語を提供します、あなたはそれらの単語に基づいて完全な文章を書く必要があります。",
+            "titleRU": "Каждый вопрос будет предоставлять несколько слов, вам нужно написать полные предложения на основе этих слов.",
+            "isLock": true,
+            "idType": 3
+          },
+          {
+            "idKind": "330002",
+            "nameShowVN": "Điền vào chỗ trống",
+            "nameDesVN": "Đọc câu và Viết từ vào chỗ trống",
+            "titleVN": "Mỗi câu đưa ra 1 câu tiếng Hán có ô trống, thí sinh phải tìm từ thích hợp điền vào chỗ trống.",
+            "titleEN": "Each question provides a Chinese sentence with a blank, you must write the appropriate word to fill in the blank.",
+            "titleFR": "Chaque question fournira un certain nombre de mots. Vous devez écrire une phrase complète en vous basant sur ces mots.",
+            "titleKO": "각 문항은 한문 문장을 빈칸으로 제공하므로 빈칸에 들어갈 알맞은 단어를 작성해야 합니다.",
+            "titleJA": "各質問は、空白のある中国語の文を提供します。空白を埋めるために適切な単語を書く必要があります。",
+            "titleRU": "Каждый вопрос предоставляет китайское предложение с пропуском, вы должны написать подходящее слово для заполнения пропуска.",
+            "isLock": true,
+            "idType": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "nameHSK": 4,
+    "types": [
+      {
+        "type": "listen",
+        "practiceObject": [
+          {
+            "idKind": "410001",
+            "nameShowVN": "Đúng hay Sai",
+            "nameDesVN": "Nghe đoạn văn - Đọc câu và Chọn đúng/sai",
+            "titleVN": "Mỗi câu nghe 1 lần. Mỗi câu là một đoạn văn do một người nói, một người khác sẽ căn cứ vào văn vừa đọc đưa ra một câu, thí sinh cần phán đoán câu đưa ra là đúng hay sai.",
+            "titleEN": "You are allowed to listen once. Each sentence is a conversation between two people, the third person based on the conversation and gives the question, on the test paper you will see 3 answers, choose the correct answer based on what you hear.",
+            "titleFR": "Écoutez chaque question une fois. Chaque question est un paragraphe prononcé par une personne. Une autre personne se basera sur le contenu du paragraphe pour donner une phrase. Vous devez juger si la phrase donnée est vraie ou fausse.",
+            "titleKO": "한 번만 들어도 됩니다. 각 문장은 두 사람 간의 대화이며, 3인칭 대화를 바탕으로 질문을 하고, 시험지에서 3개의 답을 보게 되고, 들은 것을 토대로 정답을 선택합니다.",
+            "titleJA": "一度聞くことができます。 各文は二人の間の会話であり、三人目は会話に基づいて質問をします。テスト用紙には3つの答えが表示され、聞いた内容に基づいて正しい答えを選択します。",
+            "titleRU": "Вы можете прослушать аудиозапись один раз. Каждое предложение - это разговор между двумя людьми, третье лицо исходит из беседы и задает вопрос. На тестовой бумаге вы увидите 3 варианта ответов, выберите правильный ответ на основе того, что услышите.",
+            "isLock": false,
+            "idType": 1
+          },
+          {
+            "idKind": "410002",
+            "nameShowVN": "Nghe hiểu trung",
+            "nameDesVN": "Nghe hội thoại và Trả lời câu hỏi",
+            "titleVN": "Mỗi câu được phép nghe 1 lần. Mỗi câu là 1 đoạn hội thoại giữa hai người, người thứ ba sẽ căn cứ vào đoạn hội thoại đưa ra một câu hỏi, trên giấy thi sẽ đưa ra 4 đáp án,thí sinh cần căn cứ vào nội dung nghe được để chọn ra đáp án đúng nhất.",
+            "titleEN": "You are allowed to listen once. Each sentence is a conversation between two people, the third person gives the question based on the conversation, on the test paper you will see 4 answers, choose the correct answer based on what you hear.",
+            "titleFR": "Pour chaque question, vous allez écouter une fois. Chaque question est une conversation entre deux personnes. La troisième personne se base sur le dialogue pour poser une question. Sur la feuille de test il y a 4 réponses, vous devez vous baser sur ce que vous entendez pour choisir la bonne réponse.",
+            "titleKO": "한 번만 들어도 됩니다. 각 문장은 두 사람의 대화이고, 세 번째 사람은 대화를 기반으로 질문을 하고, 시험지에서는 4개의 답을 보고, 들은 것을 기반으로 정답을 선택합니다.",
+            "titleJA": "一度聞くことができます。 各文は二人の会話で、三人目は会話に基づいて質問をします。テスト用紙には4つの答えが表示され、聞いたことに基づいて正しい答えを選択します。",
+            "titleRU": "You are allowed to listen once. Each sentence is a conversation between two people, and the third person asks a question based on the conversation. On the test paper, you will see 4 answers, choose the correct one based on what you hear.",
+            "isLock": true,
+            "idType": 1
+          },
+          {
+            "idKind": "410003",
+            "nameShowVN": "Nghe hiểu dài",
+            "nameDesVN": "Nghe hội thoại hoặc đoạn văn và Trả lời câu hỏi",
+            "titleVN": "Mỗi câu cũng chỉ được phép nghe 1 lần. Mỗi câu cũng là một đoạn hội thoại hoặc đoạn văn dài khoảng 4-5 câu sau đó sẽ có 1 - 2 câu hỏi được đưa ra, trên giấy thi sẽ đưa ra 4 đáp án, thí sinh căn cứ vào nội dung nghe được để chọn ra đáp án chính xác nhất.",
+            "titleEN": "You are allowed to listen once. Each sentence is a conversation or a paragraph about 4-5 sentences long, then 1-2 questions will be given, on the test paper you will see 4 answers, choose the correct answer based on what you hear.",
+            "titleFR": "Pour chaque question, vous allez écouter une fois. Chaque question est une conversation entre deux personnes (4-5 phrases). Une à deux questions seront posées. Sur la feuille de test il y a 4 réponses, vous devez vous baser sur ce que vous entendez pour choisir la bonne réponse.",
+            "titleKO": "한 번만 들어도 됩니다. 각 문장은 대화 또는 약 4-5 문장 길이의 단락입니다. 그런 다음 1-2 질문이 주어지고 시험지에 4 개의 답변이 표시되고 들은 것을 기반으로 정답을 선택합니다.",
+            "titleJA": "一度聞くことができます。 各文は約4〜5文の会話または段落で、1〜2の質問が出されます。テスト用紙には、4つの答えが表示されます。聞いた内容に基づいて、正しい答えを選択してください。",
+            "titleRU": "Вы можете прослушать один раз. Каждое предложение - это разговор или абзац примерно из 4-5 предложений, затем будет дано 1-2 вопроса, на тестовой бумаге вы увидите 4 варианта ответа, выберите правильный вариант исходя из услышанного.",
+            "isLock": true,
+            "idType": 1
+          }
+        ]
+      },
+      {
+        "type": "read",
+        "practiceObject": [
+          {
+            "idKind": "420001",
+            "nameShowVN": "Điền từ vào chỗ trống",
+            "nameDesVN": "Đọc và Nối từ với câu",
+            "titleVN": "Đề bài sẽ cho 5 câu có chỗ trống và 5 từ cần điền. Thí sinh cần chọn từ tương ứng với chỗ trống.",
+            "titleEN": "Each question will give 5 sentences with blanks and 5 words to fill in. You need to choose the word that is suitable for the blank.",
+            "titleFR": "Chaque question donnera 5 phrases avec des cases vides et 5 mots à compléter. Vous devez choisir le mot approprié  à mettre dans chaque case vide.",
+            "titleKO": "각 질문은 공백이 있는 5개의 문장과 5개의 단어로 채워질 것입니다. 당신은 공백에 적합한 단어를 선택해야 합니다.",
+            "titleJA": "各質問には、空白のある5つの文と、記入する5つの単語が表示されます。空白に適した単語を選択する必要があります。",
+            "titleRU": "Каждый вопрос будет содержать 5 предложений с пропусками и 5 слов для заполнения. Вам нужно выбрать подходящее слово для пропуска.",
+            "isLock": false,
+            "idType": 2
+          },
+          {
+            "idKind": "420002",
+            "nameShowVN": "Sắp xếp câu theo thứ tự",
+            "nameDesVN": "Đọc câu và Sắp xếp câu theo thứ tự",
+            "titleVN": "Mỗi câu có 3 câu tiếng Hán, thí sinh cần sắp xếp 3 câu theo đúng thứ tự.",
+            "titleEN": "Each question has 3 Chinese sentences, you need to arrange 3 sentences in the correct order.",
+            "titleFR": "Chaque question contient 3 phrases en chinois, vous devez mettre 3 phrases dans le bon ordre.",
+            "titleKO": "각 문제에는 3개의 중국어 문장이 있으며 3개의 문장을 올바른 순서로 배열해야 합니다.",
+            "titleJA": "各質問には3つの中国語の文があり、3つの文を正しい順序で並べる必要があります。",
+            "titleRU": "Каждый вопрос содержит 3 китайских предложения, вам нужно расставить их в правильном порядке.",
+            "isLock": true,
+            "idType": 2
+          },
+          {
+            "idKind": "420003",
+            "nameShowVN": "Đoạn văn ngắn",
+            "nameDesVN": "Đọc đoạn văn và Trả lời câu hỏi",
+            "titleVN": "Trong phần này mỗi câu sẽ có một đoạn văn ngắn và mỗi đoạn văn sẽ có 1 - 2 câu hỏi, thí sinh cần lựa chọn ra 1 đáp án chính xác từ 4 đáp án cho trước.",
+            "titleEN": "In this section, each question will have a short passage and each passage will have 1 - 2 questions, you need to choose 1 correct answer from 4 given answers.",
+            "titleFR": "Dans cette partie, chaque question aura un court paragraphe et chaque paragraphe aura 1 à 2 questions. Vous devez choisir 1 bonne réponse parmi 4 réponses données.",
+            "titleKO": "이 섹션에서는 각 질문에 짧은 구절이 있고 각 구절에는 1 - 2개의 질문이 있습니다. 주어진 4개의 답변에서 1개의 정답을 선택해야 합니다.",
+            "titleJA": "このセクションでは、各質問に短いパッセージがあり、各パッセージには1〜2の質問があります。与えられた4つの回答から1つの正解を選択する必要があります。",
+            "titleRU": "В этом разделе каждый вопрос будет содержать краткий отрывок, и каждый отрывок будет иметь 1-2 вопроса, на которые вам нужно выбрать 1 правильный ответ из 4 предложенных вариантов.",
+            "isLock": true,
+            "idType": 2
+          }
+        ]
+      },
+      {
+        "type": "write",
+        "practiceObject": [
+          {
+            "idKind": "430001",
+            "nameShowVN": "Ghép từ thành câu",
+            "nameDesVN": "Đọc từ và Ghép từ thành câu",
+            "titleVN": "Mỗi câu sẽ có 1 vài từ cho trước, thí sinh căn cứ vào mấy từ cho trước viết thành câu hoàn chỉnh.",
+            "titleEN": "Each question will provide a few words, you need to write complete sentences based on those words.",
+            "titleFR": "Chaque question fournira un certain nombre de mots. Vous devez écrire une phrase complète en vous basant sur ces mots.",
+            "titleKO": "각 질문에는 몇 단어가 제공되며 해당 단어를 기반으로 완전한 문장을 작성해야 합니다.",
+            "titleJA": "各質問はいくつかの単語を提供します、あなたはそれらの単語に基づいて完全な文章を書く必要があります。",
+            "titleRU": "Каждый вопрос предоставит несколько слов, вам нужно будет написать полные предложения на основе этих слов.",
+            "isLock": true,
+            "idType": 3
+          },
+          {
+            "idKind": "430002",
+            "nameShowVN": "Đặt câu",
+            "nameDesVN": "Xem ảnh - Đọc từ và Đặt câu",
+            "titleVN": "Mỗi câu đưa ra 1 bức tranh và 1 từ tiếng Hán, thí sinh dựa vào bức tranh và từ cho trước để viết thành 1 câu.",
+            "titleEN": "Each question gives a picture and a Chinese word, and you write a sentence based on that information.",
+            "titleFR": "Chaque question fournira une image et un mot chinois. Vous devez utiliser l'image et le mot donné pour écrire une phrase.",
+            "titleKO": "각 문제는 그림과 한자어를 제공하고, 그 정보를 바탕으로 문장을 작성합니다.",
+            "titleJA": "それぞれの質問は絵と中国語の単語を与え、あなたはその情報に基づいて文章を書きます。",
+            "titleRU": "Каждый вопрос предоставляет изображение и китайское слово, и вы пишете предложение на основе этой информации.",
+            "isLock": true,
+            "idType": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "nameHSK": 5,
+    "types": [
+      {
+        "type": "listen",
+        "practiceObject": [
+          {
+            "idKind": "510001",
+            "nameShowVN": "Nghe hiểu ngắn",
+            "nameDesVN": "Nghe hội thoại và Chọn đáp án đúng",
+            "titleVN": "Mỗi câu được phép nghe 1 lần. Mỗi câu là 1 đoạn hội thoại giữa hai người, người thứ ba sẽ căn cứ vào đoạn hội thoại đưa ra một câu hỏi, trên giấy thi sẽ đưa ra 4 đáp án,thí sinh cần căn cứ vào nội dung nghe được để chọn ra đáp án đúng nhất.",
+            "titleEN": "You are allowed to listen once. Each sentence is a conversation between two people, the third person gives a question based on the conversation, on the test paper you will see 4 answers, choose the correct answer based on what you hear.",
+            "titleFR": "Pour chaque question, vous allez écouter une fois. Chaque question est une conversation entre deux personnes. La troisième personne se base sur le dialogue pour poser une question. Sur la feuille de test il y a 4 réponses, vous devez vous baser sur ce que vous entendez pour choisir la bonne réponse.",
+            "titleKO": "한 번만 들어도 됩니다. 각 문장은 두 사람의 대화이고, 세 번째 사람은 대화를 기반으로 질문을 하고, 시험지에서는 4개의 답변을 보고, 들은 것을 바탕으로 정답을 선택합니다.",
+            "titleJA": "一度聞くことができます。 各文は二人の会話で、三人目は会話に基づいて質問をします。テスト用紙には4つの答えが表示され、聞いたことに基づいて正しい答えを選択します。",
+            "titleRU": "Вы можете прослушать запись один раз. Каждое предложение представляет собой разговор между двумя людьми, третье лицо задает вопрос на основе беседы. На тестовой бумаге вы увидите 4 варианта ответов, выберите правильный ответ в соответствии с тем, что вы услышите.",
+            "isLock": false,
+            "idType": 1
+          },
+          {
+            "idKind": "510002",
+            "nameShowVN": "Nghe hiểu trung - dài",
+            "nameDesVN": "Nghe hội thoại hoặc đoạn văn ngắn và Trả lời câu hỏi",
+            "titleVN": "Mỗi câu cũng chỉ được phép nghe 1 lần. Mỗi câu cũng là một đoạn hội thoại hoặc đoạn văn dài khoảng 4-5 câu sau đó sẽ có 1 - 3 câu hỏi được đưa ra, trên giấy thi sẽ đưa ra 4 đáp án, thí sinh căn cứ vào nội dung nghe được để chọn ra đáp án chính xác nhất.",
+            "titleEN": "You are allowed to listen once. Each sentence is a conversation or a paragraph about 4-5 sentences long, then 1-3 questions will be given, on the test paper you will see 4 answers, choose the correct answer based on what you hear.",
+            "titleFR": "Pour chaque question, vous allez écouter une fois. Chaque question est une conversation entre deux personnes (4-5 phrases). Une à trois questions seront posées. Sur la feuille de test il y a 4 réponses, vous devez vous baser sur ce que vous entendez pour choisir la bonne réponse.",
+            "titleKO": "한 번만 들어도 됩니다. 각 문장은 두 사람의 대화이고, 세 번째 사람은 대화를 기반으로 질문을 하고, 시험지에서는 4개의 답변을 보고, 들은 것을 바탕으로 정답을 선택합니다.",
+            "titleJA": "一度聞くことができます。 各文は約4〜5文の会話または段落で、1〜3の質問が出されます。テスト用紙には、4つの答えが表示されます。聞いた内容に基づいて、正しい答えを選択してください。",
+            "titleRU": "Вы можете прослушать запись один раз. Каждое предложение представляет собой разговор или абзац длиной около 4-5 предложений, затем будет задано 1-3 вопроса. На тестовой бумаге вы увидите 4 варианта ответов, выберите правильный ответ в соответствии с тем, что вы услышите.",
+            "isLock": true,
+            "idType": 1
+          }
+        ]
+      },
+      {
+        "type": "read",
+        "practiceObject": [
+          {
+            "idKind": "520001",
+            "nameShowVN": "Điền vào chỗ trống",
+            "nameDesVN": "Đọc đoạn văn và Điền từ vào chỗ trống",
+            "titleVN": "Đưa ra vài đoạn văn, trong mỗi đoạn văn sẽ có vài chỗ trống. Mỗi ô trống sẽ điền 1 từ hoặc 1 câu, và mỗi ô trống đưa ra 4 đáp án, thí sinh phải tìm ra đáp án chính xác nhất.",
+            "titleEN": "This section will give several paragraphs, in each paragraph there will be some blanks. Each blank box will need to be filled in 1 word or 1 sentence, and each blank box has 4 answers, you must find the most correct ones.",
+            "titleFR": "Chaque question aura plusieurs paragraphes. Dans chaque paragraphe, il y aura une ou plusieurs cases vides. Chaque case vide sera remplie avec 1 mot ou 1 phrase. Pour chaque case vide il y aura 4 réponses. Vous devez trouver la réponse la plus correcte.",
+            "titleKO": "이 섹션은 여러 단락을 제공하며 각 단락에는 공백이 있습니다. 각 빈 상자는 1단어 또는 1문장으로 채워야 하며 각 빈 상자에는 4개의 답변이 있으므로 가장 정확한 답을 찾아야 합니다.",
+            "titleJA": "このセクションではいくつかの段落を示しますが、各段落にはいくつかの空白があります。 各空白のボックスは1単語または1文で入力する必要があり、各空白のボックスには4つの回答があり、最も正しいものを見つける必要があります。",
+            "titleRU": "Этот раздел предоставит несколько абзацев, в каждом из которых будут пропуски. Каждый пропуск требуется заполнить одним словом или одним предложением, и для каждого пропуска будет предложено 4 варианта ответов. Вам необходимо выбрать наиболее правильные.",
+            "isLock": false,
+            "idType": 2
+          },
+          {
+            "idKind": "520002",
+            "nameShowVN": "Đoạn văn ngắn",
+            "nameDesVN": "Đọc đoạn văn ngắn và Chọn nội dung phù hợp",
+            "titleVN": "Mỗi câu có một đoạn văn và 4 lựa chọn, thí sinh căn cứ vào nội dung đoạn văn để tìm ra đáp án có nội dung giống với đoạn văn cho trước.",
+            "titleEN": "Each question has a passage and 4 options, you based on the content of the passage to find the answer with the same meaning as the given passage.",
+            "titleFR": "Chaque question aura un paragraphe et 4 choix de réponse. Vous devez vous baser sur le contenu du paragraphe pour trouver la réponse qui correspond au mieux au contenu du paragraphe.",
+            "titleKO": "각 질문에는 구절과 4가지 옵션이 있으며, 주어진 구절과 같은 의미의 답을 찾기 위해 구절의 내용을 기반으로 합니다.",
+            "titleJA": "各質問にはパッセージと4つのオプションがあり、パッセージの内容に基づいて、特定のパッセージと同じ意味の答えを見つけます。",
+            "titleRU": "Каждый вопрос содержит отрывок и 4 варианта ответов. Вы должны выбрать ответ, который имеет тот же смысл, что и данный отрывок.",
+            "isLock": true,
+            "idType": 2
+          },
+          {
+            "idKind": "520003",
+            "nameShowVN": "Đoạn văn dài",
+            "nameDesVN": "Đọc đoạn văn và Trả lời câu hỏi",
+            "titleVN": "Trong phần này mỗi câu sẽ có một đoạn văn và mỗi đoạn văn sẽ có 4 câu hỏi, thí sinh cần lựa chọn ra đáp án chính xác từ 4 đáp án cho trước.",
+            "titleEN": "In this part, each question will have a paragraph and each paragraph will have 4 questions, you need to choose the correct answer from 4 given answers.",
+            "titleFR": "Dans cette partie, chaque question aura un paragraphe et chaque paragraphe aura 4 questions. Vous devez choisir la bonne réponse parmi 4 réponses données.",
+            "titleKO": "이 부분에서 각 질문에는 단락이 있고 각 단락에는 4개의 질문이 있으므로 4개의 주어진 답변에서 정답을 선택해야 합니다.",
+            "titleJA": "このパートでは、各質問に1つの段落があり、各段落には4つの質問があります。与えられた4つの回答から正しい答えを選択する必要があります。",
+            "titleRU": "В этой части каждый вопрос будет содержать абзац, а каждый абзац будет иметь 4 вопроса. Вам нужно выбрать правильный ответ из 4 предложенных вариантов.",
+            "isLock": true,
+            "idType": 2
+          }
+        ]
+      },
+      {
+        "type": "write",
+        "practiceObject": [
+          {
+            "idKind": "530001",
+            "nameShowVN": "Ghép từ thành câu",
+            "nameDesVN": "Đọc từ và ghép từ thành câu",
+            "titleVN": "Mỗi câu sẽ có 1 vài từ cho trước, thí sinh căn cứ vào mấy từ cho trước viết thành câu hoàn chỉnh.",
+            "titleEN": "Each question will provide a few words, you need to write complete sentences based on those words.",
+            "titleFR": "Chaque question fournira un certain nombre de mots. Vous devez écrire une phrase complète en vous basant sur ces mots.",
+            "titleKO": "각 질문에는 몇 단어가 제공되며 해당 단어를 기반으로 완전한 문장을 작성해야 합니다.",
+            "titleJA": "各質問はいくつかの単語を提供します、あなたはそれらの単語に基づいて完全な文章を書く必要があります。",
+            "titleRU": "Каждый вопрос будет содержать несколько слов, вам нужно написать полные предложения на основе этих слов.",
+            "isLock": true,
+            "idType": 3
+          },
+          {
+            "idKind": "530002",
+            "nameShowVN": "Viết đoạn văn theo từ vựng",
+            "nameDesVN": "Đọc từ và Viết đoạn văn",
+            "titleVN": "Đề bài đưa ra một số từ, yêu cầu thí sinh dùng những từ cho trước này để viết thành những đoạn văn ngắn khoảng 80 chữ.",
+            "titleEN": "The question provides a number of words, and you need to use these words to write short paragraphs of about 80 words.",
+            "titleFR": "Chaque question fournira un certain nombre de mots. Vous devez écrire un court paragraphe d'environ 80 mots en vous basant sur ces mots.",
+            "titleKO": "질문은 여러 단어를 제공하며 이 단어를 사용하여 약 80단어의 짧은 단락을 작성해야 합니다.",
+            "titleJA": "質問にはいくつかの単語が含まれています。これらの単語を使用して、約80語の短い段落を書く必要があります。",
+            "titleRU": "Вопрос предоставляет определенное количество слов, и вам нужно использовать эти слова, чтобы написать короткие абзацы примерно по 80 слов в каждом.",
+            "isLock": true,
+            "idType": 3
+          },
+          {
+            "idKind": "530003",
+            "nameShowVN": "Viết đoạn văn theo tranh",
+            "nameDesVN": "Xem tranh và Viết đoạn văn",
+            "titleVN": "Đề bài đưa ra một bức tranh và yêu cầu thí sinh viết một đoạn văn khoảng 80 chữ có nội dung liên quan đến bức tranh cho trước.",
+            "titleEN": "The question provides a picture and you need to write a paragraph of about 80 words with content related to the given picture.",
+            "titleFR": "La question donnera une image et vous devez écrire un paragraphe d'environ 80 mots avec un contenu lié à l'image donnée.",
+            "titleKO": "질문은 그림을 제공하며 주어진 그림과 관련된 내용으로 약 80단어의 단락을 작성해야 합니다.",
+            "titleJA": "質問は写真を提供し、あなたは与えられた写真に関連する内容で約80語の段落を書く必要があります。",
+            "titleRU": "Вопрос предоставляет изображение, и вам нужно написать абзац примерно из 80 слов с содержанием, связанным с данным изображением.",
+            "isLock": true,
+            "idType": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "nameHSK": 6,
+    "types": [
+      {
+        "type": "listen",
+        "practiceObject": [
+          {
+            "idKind": "610001",
+            "nameShowVN": "Hội thoại",
+            "nameDesVN": "Nghe hội thoại và Chọn đáp án đúng",
+            "titleVN": "Mỗi câu được phép nghe 1 lần. Và mỗi câu sẽ phát 1 đoạn hội thoại, trên giấy thi sẽ đưa ra 4 đáp án,thí sinh cần căn cứ vào nội dung nghe được để chọn ra đáp án có nội dung giống với nội dung đã nghe.",
+            "titleEN": "You are allowed to listen once. Each question will play a conversation, you will see 4 answers on the test paper, you need to choose an answer which have the similar meaning with that conversation.",
+            "titleFR": "Pour chaque question, vous allez écouter une fois. Chaque question est une conversation. Sur la feuille de test il y a 4 réponses, vous devez vous baser sur ce que vous entendez pour choisir la réponse qui correspond au mieux au contenu de la conversation.",
+            "titleKO": "한 번만 들어도 됩니다. 각 질문은 대화를 재생합니다. 시험지에 4개의 답변이 표시됩니다. 해당 대화와 비슷한 의미를 가진 답변을 선택해야 합니다.",
+            "titleJA": "一度聞くことができます。 各質問は会話を再生します。テスト用紙に4つの回答が表示されます。その会話と同様の意味を持つ回答を選択する必要があります。",
+            "titleRU": "Вы можете прослушать аудиозапись один раз. Каждый вопрос представляет разговор, на листе с заданиями вы увидите 4 варианта ответов, вам нужно выбрать ответ, который имеет схожий смысл с этим разговором.",
+            "isLock": false,
+            "idType": 1
+          },
+          {
+            "idKind": "610002",
+            "nameShowVN": "Phỏng vấn",
+            "nameDesVN": "Nghe đoạn phỏng vấn và Trả lời câu hỏi",
+            "titleVN": "Mỗi câu cũng chỉ được phép nghe 1 lần. Trong phần này sẽ phát liên tục 3 đoạn phỏng vấn và mỗi đoạn phỏng vấn sẽ kèm theo 5 câu hỏi,trên giấy thi sẽ đưa ra 4 đáp án, thí sinh căn cứ vào nội dung nghe được để chọn ra đáp án chính xác nhất.",
+            "titleEN": "You are allowed to listen once. In this section, 3 interviews will be played continuously and each interview will have 5 questions. On the test paper, 4 answers will be given. You need to choose the most correct answer based on what you hear.",
+            "titleFR": "Pour chaque question, vous allez écouter une fois. Dans cette section, il y aura 3 entretiens consécutifs et 5 questions seront posées pour chaque entretien. Sur le papier de test, 4 réponses seront données. Vous devez choisir la réponse la plus correcte en fonction de ce que vous entendez .",
+            "titleKO": "한 번만 들어도 됩니다. 이 섹션에서는 3개의 인터뷰가 계속 진행되며 각 인터뷰에는 5개의 질문이 있습니다. 시험지에는 4개의 답이 나옵니다. 들은 내용을 바탕으로 가장 정확한 답을 선택해야 합니다.",
+            "titleJA": "一度聞くことができます。 このセクションでは、3つのインタビューが継続的に行われ、各インタビューには5つの質問があります。 試験紙には4つの答えが出題されます。 あなたはあなたが聞いたことに基づいて最も正しい答えを選ぶ必要があります。",
+            "titleRU": "Вы можете прослушать запись один раз. В этом разделе будут последовательно воспроизводиться 3 интервью, и каждое интервью будет содержать 5 вопросов. На тестовом листе будут представлены 4 варианта ответов. Вам нужно выбрать наиболее правильный ответ на основе того, что вы услышите.",
+            "isLock": true,
+            "idType": 1
+          },
+          {
+            "idKind": "610003",
+            "nameShowVN": "Hội thoại/Đoạn văn dài",
+            "nameDesVN": "Nghe hội thoại dài và Trả lời câu hỏi",
+            "titleVN": "Mỗi câu cũng chỉ được phép nghe 1 lần. Mỗi câu cũng là một đoạn hội thoại hoặc đoạn văn dài khoảng 4-5 câu sau đó sẽ có 3 câu hỏi được đưa ra, trên giấy thi sẽ đưa ra 4 đáp án, thí sinh căn cứ vào nội dung nghe được để chọn ra đáp án chính xác nhất.",
+            "titleEN": "You are allowed to listen once. Each question have a conversation or paragraph about 4-5 sentences long, then there will be 3 questions given. On the test paper, you will see 4 answers. You need to choose the most correct answer based on what you hear.",
+            "titleFR": "Pour chaque question, vous allez écouter une fois. Chaque question est une conversation entre deux personnes (4-5 phrases). Trois questions seront posées. Sur la feuille de test il y a 4 réponses, vous devez vous baser sur ce que vous entendez pour choisir la bonne réponse.",
+            "titleKO": "한 번만 들어도 됩니다. 각 질문에는 약 4-5 문장 길이의 대화 또는 단락이 있으며 3개의 질문이 제공됩니다. 시험지에 4개의 답이 나옵니다. 들은 내용을 바탕으로 가장 정확한 답을 선택해야 합니다.",
+            "titleJA": "一度聞くことができます。 各質問には約4〜5文の会話または段落があり、3つの質問が与えられます。 テスト用紙には、4つの答えが表示されます。 あなたはあなたが聞いたことに基づいて最も正しい答えを選ぶ必要があります。",
+            "titleRU": "Вы можете прослушать запись один раз. Каждый вопрос содержит разговор или абзац примерно из 4-5 предложений, затем будет задано 3 вопроса. На тестовом листе будут представлены 4 варианта ответов. Вам нужно выбрать наиболее правильный ответ на основе того, что вы услышите.",
+            "isLock": true,
+            "idType": 1
+          }
+        ]
+      },
+      {
+        "type": "read",
+        "practiceObject": [
+          {
+            "idKind": "620001",
+            "nameShowVN": "Chọn câu sai",
+            "nameDesVN": "Chọn câu sai trong 4 đã cho",
+            "titleVN": "Mỗi câu sẽ đưa ra 4 câu tiếng Hán, yêu câu thí sinh tìm ra 1 câu sai trong số 4 câu đưa ra .",
+            "titleEN": "Each question will give 4 Chinese sentences, you need to find the wrong sentence out of 4 given sentences.",
+            "titleFR": "Chaque question donnera 4 phrases en chinois, vous devez trouver celle qui est fausse parmi les 4 phrases données.",
+            "titleKO": "각 문제는 4개의 중국어 문장을 제공합니다. 주어진 4개의 문장 중에서 잘못된 문장을 찾아야 합니다.",
+            "titleJA": "各質問は4つの中国語の文を与えます、あなたは4つの与えられた文から間違った文を見つける必要があります。",
+            "titleRU": "Каждый вопрос предоставит 4 китайских предложения, вам нужно найти неправильное предложение из 4 предложенных.",
+            "isLock": false,
+            "idType": 2
+          },
+          {
+            "idKind": "620002",
+            "nameShowVN": "Điền vào chỗ trống 1",
+            "nameDesVN": "Đọc đoạn văn và Chọn đáp án đúng",
+            "titleVN": "Mỗi câu sẽ có 1 đoạn văn ngắn, trong đó có từ 3-5 chỗ trống, yêu cầu thí sinh căn cứ vào nội dung và kết hợp với ngữ cảnh để tìm ra phương án đúng nhất trong số 4 phương án cho trước.",
+            "titleEN": "Each question will have a short paragraph, in which there are 3-5 blanks. Based on the content and context, you need to find the most correct answer among the 4 given options",
+            "titleFR": "Chaque question aura un court paragraphe, dans lequel il y a 3 à 5 cases vides. En fonction du contenu combiné avec le contexte, vous devez trouver la réponse la plus correcte parmi les 4 choix proposées.",
+            "titleKO": "각 질문에는 3-5개의 공백이 있는 짧은 단락이 있습니다. 내용과 맥락을 바탕으로 주어진 4가지 옵션 중에서 가장 정확한 답을 찾아야 합니다.",
+            "titleJA": "各質問には短い段落があり、そこには3〜5個の空白があります。 コンテンツとコンテキストに基づいて、与えられた4つのオプションの中から最も正しい答えを見つける必要があります",
+            "titleRU": "Каждый вопрос будет содержать короткий абзац, в котором будет 3-5 пропусков. Основываясь на содержании и контексте, вам нужно найти наиболее правильный ответ среди 4 предложенных вариантов.",
+            "isLock": true,
+            "idType": 2
+          },
+          {
+            "idKind": "620003",
+            "nameShowVN": "Điền vào chỗ trống 2",
+            "nameDesVN": "Đọc đoạn văn và Điền đáp án đã cho vào chỗ trống",
+            "titleVN": "Mỗi đoạn có 5 chỗ trống, thí sinh cần căn cứ vào ngữ cảnh để chọn ra câu đúng nhất từ 5 câu cho trước.",
+            "titleEN": "Each paragraph has 5 blanks. Base on the context, you need to choose the most correct sentence from the given 5 sentences.",
+            "titleFR": "Chaque paragraphe a 5 cases vides, vous devez vous baser sur le contexte pour choisir la phrase la plus correcte parmi les 5 phrases données.",
+            "titleKO": "각 단락에는 5개의 공백이 있습니다. 문맥에 따라 주어진 5개의 문장 중에서 가장 정확한 문장을 선택해야 합니다.",
+            "titleJA": "各段落には5つの空白があります。 文脈に基づいて、与えられた5つの文から最も正しい文を選択する必要があります。",
+            "titleRU": "Каждый абзац содержит 5 пропусков. Исходя из контекста, вам нужно выбрать наиболее подходящее предложение из предложенных 5.",
+            "isLock": true,
+            "idType": 2
+          },
+          {
+            "idKind": "620004",
+            "nameShowVN": "Đoạn văn dài",
+            "nameDesVN": "Đọc đoạn văn dài và Trả lời câu hỏi",
+            "titleVN": "Trong phần này mỗi câu sẽ có một đoạn văn ngắn và mỗi đoạn văn sẽ có 4 câu hỏi, thí sinh cần lựa chọn ra đáp án chính xác từ 4 đáp án cho trước.",
+            "titleEN": "In this part, each question will have a short paragraph and each paragraph will have 4 questions, you need to choose the correct answer from 4 given answers.",
+            "titleFR": "Dans cette partie, chaque question aura un court paragraphe et chaque paragraphe aura 4 questions. Vous devez choisir la bonne réponse parmi 4 réponses données.",
+            "titleKO": "이 부분에서 각 질문에는 짧은 단락이 있고 각 단락에는 4개의 질문이 있으므로 4개의 주어진 답변에서 정답을 선택해야 합니다.",
+            "titleJA": "このパートでは、各質問に短い段落があり、各段落に4つの質問があります。与えられた4つの回答から、正しい答えを選択する必要があります。",
+            "titleRU": "В этой части каждый вопрос будет иметь короткий параграф, и каждый параграф будет содержать 4 вопроса. Вам нужно выбрать правильный ответ из 4 предложенных вариантов.",
+            "isLock": true,
+            "idType": 2
+          }
+        ]
+      },
+      {
+        "type": "write",
+        "practiceObject": [
+          {
+            "idKind": "630001",
+            "nameShowVN": "Tóm tắt đoạn văn",
+            "nameDesVN": "Đọc đoạn văn và Viết tóm tắt",
+            "titleVN": "Đầu tiên thí sinh đọc đoạn văn khoảng 1000 từ trong khoảng thời gian 10 phút, sau đó viết lại một đoạn văn khoảng 400 từ tóm tắt nội dung của đoạn văn cho trước, thời gian là 35 phút. Tiêu đề có thể thay đổi. Chỉ cần tóm tắt lại nội dung của đoạn văn chứ không cần thêm ý kiến cá nhân.",
+            "titleEN": "You first read a passage of about 1000 words in 10 minutes, then rewrite a paragraph of about 400 words summarizing the content of the given passage, in 35 minutes. You can change the title, just summarize the content of the passage without adding personal opinions.",
+            "titleFR": "Vous lisez d'abord un paragraphe d'environ 1000 mots en 10 minutes, puis réécrivez un paragraphe d'environ 400 mots résumant le contenu du paragraphe donné, en 35 minutes. Le titre peut être changé. Il faut résumer simplement le contenu du paragraphe sans ajouter d'opinions personnelles.",
+            "titleKO": "먼저 10분 안에 약 1000단어의 구절을 읽은 다음, 주어진 구절의 내용을 요약하는 약 400단어의 단락을 35분 안에 다시 씁니다. 제목을 변경하고 개인적인 의견을 추가하지 않고 구절의 내용을 요약할 수 있습니다.",
+            "titleJA": "最初に10分で約1000語のパッセージを読み、次に35分で特定のパッセージの内容を要約した約400語の段落を書き直します。 タイトルを変更することができます。個人的な意見を追加することなく、パッセージの内容を要約するだけです。",
+            "titleRU": "Вы сначала читаете текст примерно в 1000 слов за 10 минут, затем переписываете параграф примерно в 400 слов, обобщая содержание данного текста, в течение 35 минут. Вы можете изменить заголовок, просто обобщите содержание текста, не добавляя личных мнений.",
+            "isLock": true,
+            "idType": 3
+          }
+        ]
+      }
+    ]
+  }
+]

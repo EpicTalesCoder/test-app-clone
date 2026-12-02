@@ -1,0 +1,512 @@
+一;one;Một được biểu diễn bởi <b>một</b> ngón tay
+二;two;Hai được biểu diễn bởi <b>hai</b> ngón tay
+三;three;Ba được biểu diễn bởi <b>ba</b> ngón tay
+四;four;Một hình chữ nhật thì có <b>bốn</b> góc
+五;five;Có thể làm chữ kanji với <b>năm</b> que diêm không?
+六;six;Đây là cách người trung quốc thể hiện <b>sáu</b> với những ngón tay của họ
+七;seven;Hai cộng với năm bằng <b>bảy</b>
+八;eight;Nó giống như chữ kantakana　ハ giống như là 八チ(<b>tám</b>).
+九;nine;Bạn có thể đếm đến mười? Bảy, tám, <b>chín </b> .. Không.
+十;ten;Kết hợp 2 ngón tay để tạo thành <b>mười</b>
+百;hundred;Quay số "<b> 100 </b>" 90 độ về bên phải và nó có vẻ như 百
+千;thousand;Thêm ノ đến 10 (十) để tạo ra <b> ngàn </b>, một số lượng lớn hơn.
+万;ten_thousand;10.000 (<b>vạn</b>) là một con số có 5 chữ số
+円;yen_circle;Đây là thể hiển của 1 <b>vòng tròn</b>
+口;mouth;Đây là thể hiện của một cái <b>mồm</b>
+目;eye;Đây là thể hiện của một cái <b>mắt</b>
+日;day_sun;Đây là thể hiện của <b>mặt trời</b>
+月;month_moon;Đây là thể hiện của  <b>mặt trăng</b>
+火;fire;Đây là thể hiện của một ngọn <b>lửa</b>
+水;water;<b>Nước</b> bắn rơi xung quanh
+木;tree;Đây là thể hiện của một cái <b>cây</b>
+金;gold;Mọi người nói rằng có <b>vàng</b> ở dưới núi
+土;soil;Một mầm nụ trồi ra từ <b>đất</b>
+曜;weekday;Bắt đầu của một <b>ngày</b>,những con chim hót "piyo-piyo"
+本;book_base;Đây là <b>gốc</b> của 1 cái cây..Hãy đánh đấu nó với "ー"
+人;person;Một <b>người</b> đang đứng với hai chân
+今;now;Bạn đang làm gì <b>bây giờ</b>?
+寺;temple;Nhìn kia,có một ngôi <b>đền</b> trên mặt đất
+時;time;Trong ngày,mọi người thường đánh chuông ở trong một cái đền để thông báo <b>thời gian</b>
+半;half;Hãy cắt 3 đoạn thẳng làm hai <b>nửa</b>,tuy nhiên chỉ đoạn thẳng đầu tiên bị đứt
+刀;sword;Đây là thể hiện của một thanh <b>kiếm</b>
+分;minute_to_divide;Hãy <b>chia</b> ra.Nó sẽ thành nửa với một con dao
+上;up;Đây là bên <b>trên</b> của một dòng
+下;down;Đây là bên <b>dưới</b> của một dòng
+中;middle_center;Đây là <b>giữa</b> của một vòng tròn
+外;outside;Bạn nên hút thuốc(トバコ) <b>bên ngoài</b>
+右;right;Tôi ăn với tay <b>phải</b> của tôi
+工;craft;Đây là hình dạng của cái thước của người thợ <b>thủ công</b>
+左;left;Tôi đo thước với tay <b>trái</b> của tôi
+前;before_front;Tôi chuẩn bị cho bữa tối <b>trước khi</b> mặt trăng lên
+後;back_after;Một người đang đi <b> trở lại </b> trên đường phố.
+午;noon;Chữ Kanji này có mười (十) và hai (二). Mười hai (十二) giờ là <b> trưa </b>.
+門;gate;Đây là thể hiện của cái cổng
+間;between;Chúng ta có thể thấy mặt trời(日) <b>giữa</b> cái cổng(門).
+東;east;Mặt trời (日) mọc phía <b>đông</b>.Có thể nhìn thấy mặt trời(日) dưới một cái cây(木).
+西;west;Một(一) trong bốn(四) góc thì là phía <b>tây</b>
+南;south;Hai cái cây trồng trong vườn hướng mặt về phía <b>nam</b>
+北;north;Hai người đang quay mặt nhau bởi vì trời lạnh ở phía <b>bắc</b>
+田;rice_field;Đây là thể hiện của một cánh <b>đồng</b>
+力;power;Một người đàn ông cơ bắt thì có <b>sức mạnh</b>.
+男;man;Một người <b>đàn ông</b> làm việc mạnh mẽ(力) trên cánh đồng(田).
+女;woman;Đây là thể hiện của người <b>đàn bà</b>
+子;child;Đây là thể hiện của một đứa <b>trẻ con</b>
+学;learning;Trẻ con(子) <b>học</b> trong trường.
+生;birth;Một cái cây <b>sinh</b> ra từ đất(土).
+先;ahead;Một người đang chạy <b>trước</b> những người khác.
+何;what;Một người đang mang cái gì đó."Đó là <b>cái gì</b>?"
+父;father;<b> Cha</b> tôi có một bộ ria mép.
+母;mother;Đây là thể hiện của một người <b>mẹ</b>
+年;year;Mất một <b>năm</b> để gặt lúa.
+去;past_toleave;Tôi sống trong <b>quá khứ</b>, bây giờ tôi đang bị chôn vùi trong lòng đất (土).
+毎;every;<b>Mỗi</b> người(人) có một người mẹ(母).
+王;king;Vị <b>vua</b> đang đứng
+国;country;Vị vua(王) với một viên ngọc sẽ cai quản <b>đất nước</b>
+見;see;Để <b>nhìn</b> nhiều thứ,bạn cần một đôi mắt(目) với hai cái chân
+行;to_go;Ở góc độ này,bạn phải quyết định <b>đi</b> đâu
+米;rice;Đây là thể hiện của một cây <b>lúa</b>
+来;come;Khi tháng mười <b>đến</b>,lúa(米) sẽ được thu hoạch.
+良;good_well;Mọi người cảm thấy  <b>tốt</b> với một cái dạ dày no
+食;eat;Cái làm tôi thấy tốt(良) ở nhà là <b>ăn</b>
+飲;drink;Bạn ăn(食) và <b>uống</b> với cái mồm rộng của bạn
+会;to_meet;Hai(二)chúng ta sẽ <b>gặp</b> nhau trong một ngôi nhà.
+耳;ear;Đây là thể hiện của một cái <b>tai</b>
+聞;listen;Một  người đang <b>nghe</b> ở cái cổng(門) với tai của họ(耳).
+言;say;Bạn <b>nói</b> một vài thứ với cái miệng (口) của bạn
+話;speak;Mọi người <b>nói</b> sử dụng một nghìn(千) từ.
+立;stand;Đây là thể hiện của một người đang <b>đứng</b>
+待;wait;Tôi sẽ <b>đợi</b> bạn trên con đường ở phía trước ngôi đền(寺)
+周;go_around;Những gì bạn ăn sẽ trở về với đất (土). Tất cả mọi thứ theo vòng <b> tuần hoàn</b>
+週;week;Mất một <b>tuần</b> để đi hết(周) con đường này.
+大;big;Khi bạn căng chân tay của bạn, bạn nhìn <b> lớn </b>
+小;small;Khi bạn uốn cong chân tay của bạn, bạn nhìn <b> nhỏ </b>
+高;high;Có một tòa tháp <b>cao</b> trên một ngôi nhà.
+安;cheap_ease;Người phụ nữ(女) trở nên <b>rẻ</b> mạt  trong ngôi nhà
+新;new;Để bắt đầu một cái gì đó <b> mới </b>, bạn đứng lên (立), và chặt gỗ (木) với một cái rìu.
+古;old;Khi bạn nghe một câu chuyện mười(十) lần,nó trở nên <b>cũ</b>
+元;origin;Nếu hai(二) người chạy cạnh nhau,họ sẽ trở nên <b>khỏe</b> hơn
+気;spirit;Nếu bạn thở nhiều,<b> hơi thở </b> của bạn  có thể đi ra.
+多;many_much;Có rất <b>nhiều</b>  "タ。".
+少;little;Khi bạn cắt một thứ nhỏ(小) ,bạn chỉ thu được <b>một ít</b>
+広;spacious;"Đây là ngôi nhà của tôi.<b>Rộng</b>,phải không nào?"
+早;early;Thật là <b>sớm</b> khi dậy vào lúc mười(十) giờ ngày chủ nhật(日）.
+長;long;Đây là thể hiện của một người với mái tóc <b>dài</b>.
+明;bright;Khi mặt trời(日) và mặt trăng(月) kết hợp.Nó trở nên <b>sáng</b>
+好;like;Người phụ nữ(女) <b>thích</b> trẻ con(子).
+友;friend;<b> Bạn bè </b> cho nhau một bàn tay giúp đỡ.
+入;enter;Một người đang chui <b>vào</b> cái lều.
+出;exit;<b>Ra</b> là theo lối này.
+市;city_market;Mọi người đi đến <b>chợ</b> để mua sắm.
+町;town;Sử dụng được ruộng lúa (田) và các tuyến đường trong <b>thị trấn</b>
+村;village;Có một <b>ngôi làng</b> bên ngoài cái cây
+雨;rain;Chữ kanji này được tạo ra từ mây và những giọt <b>mưa</b>
+電;electricity_lightning;Trời thì đang mưa(雨) và <b>sét</b> đánh lên trên cánh đồng(田).
+車;car;Đây là thể hiện của một cái <b>xe</b>
+馬;horse;Đây là thể hiện của một con <b>ngựa</b>
+駅;station;Có con ngựa(馬) và người đang vác đồ ở <b>nhà ga</b>
+社;company_shrine;Người cung cấp các thứ và cầu nguyện cho vụ mùa bội thu tại một cái <b> đền </b>
+校;school;Cha(父) tôi đến <b>trường</b> để đón tôi.
+店;shop;Ở <b>quầy hàng</b>,cà chua(トマト) đang được bày trên một cái hộp
+銀;silver;<b>Bạc</b> thì không tốt như vàng(金).
+病;sick;Một người <b>ốm</b> đang ngủ trong bệnh viện.
+院;institution;Họ đã khỏe (良) và rời bệnh viện (<b> tổ chức </b>) để về nhà.
+休;rest;Một người đang <b>nghỉ</b> dưới cái cây(木).
+走;run;Tôi <b> chạy </b> ngay cả khi tôi đang bị phủ đất (土).
+起;get_up;Tôi sẽ chạy(走) bởi vì tôi <b>thức dậy</b> muộn.
+貝;shellfish;Đây là hình dạng của <b> động vật có vỏ </b>
+買;buy;Chúng tôi sử dụng để sử dụng vỏ (贝) để <b> mua </b> các thứ, bây giờ chúng tôi sử dụng hóa đơn.
+売;sell;Một người đang <b>bán</b> một vài thứ.
+読;read;Anh ấy nói(言),"<b>Đọc</b> quyển sách bán(売) chạy nhất đi."
+書;write;Với một thanh cọ,tôi <b>viết</b> chữ kanji "日"
+帰;return;Chim nhạn <b>trở lại</b> với tổ của chúng
+勉;make_effort;Người đàn ông đang <b>làm lợi</b> với sức mạnh của ông ấy(強).
+弓;bow;Đây là thể hiện của một cái <b>cung</b>
+虫;insect;Đây là thể hiện của một con <b>bọ</b>
+強;strong;Cả hai loài bọ cánh cứng (虫) và mũi tên (弓) đều<b> mạnh mẽ </b>
+持;hold;Tôi đến chùa (寺) <b> tổ chức </b> cầu nguyện.
+名;name;<b>Tên</b> anh ấy là Taro(タロ).
+語;word_language;Họ nói(言) năm(五) <b>ngôn ngữ</b>.
+春;spring;Mùa <b>xuân</b> đã đến.Ba(三) người(人) nhìn về mặt trời(日).
+夏;summer;Trời rất nóng trong <b>mùa hè</b>. Một người sụp đổ trong cái bóng
+秋;autumn;Vào<b> mùa thu </b>, cây lúa và lá chuyển thành màu sắc của lửa (火)
+冬;winter;Trong <b> mùa đông </b>, nó thì trơn khi bạn đi bộ trên băng.
+朝;morning;Đó là <b>buổi sáng</b> của ngày 10 tháng 10(十月十日).
+昼;daytime;Chúng tôi trú mình trong bóng râm <b>ban ngày</b> khi mặt trời (日)lên cao
+夕;early_evening;Vào <b>hoàng hôn </b>, bạn nhìn thấy mặt trăng và các loài chim.
+方;direction_person;Hãy đi theo <b>hướng</b> của lá cờ
+晩;evening;Đứa trẻ vội vàng trở về nhà trước buổi <b>tối</b>
+夜;night;Vào <b>đêm</b>,một người với cái mũ dài đang ngắm mặt trăng và những đám mây
+心;heart;<b>Trái tim</b> của tôi đang đập.
+手;hand;Đây là thể hiện của bàn <b>tay</b>
+足;foot_leg;Căng <b> chân </b> của bạn lên và chạy.
+体;body;Khi <b>cơ thể</b> của bạn bị thương,hãy băng bó và nghỉ ngơi(休).
+首;neck_head;Đây là thể hiện của một người với cái <b>cổ</b> dài
+道;road;Một người đang vươn cái cổ(首) như kiểu đang đợi một ai đó trên <b>đường</b>
+山;mountain;Đây là thể hiện của một ngọn <b>núi</b>
+川;river;<b>Dòng sông</b> chạy qua nó
+林;small_forest;Hai cái cây (木) trở thành một <b>rừng nhỏ</b>
+森;forest;Ba cái cây(木) trở thành một cánh <b>rừng</b>
+空;sky;Mở cửa sổ và đo <b> bầu trời </b> với thước đo của người thợ thủ công
+海;sea;Chúng tôi đến <b>biển</b> và bơi mỗi(舞)ngày.
+化;change;Một người đứng lên và ngồi xuống.Anh ấy <b>thay đổi</b> vị trí của mình
+花;flower;Cỏ thay đổi (化) trong những bông <b>hoa</b>
+天;heaven;Tôi nghĩ về <b>thiên đường</b> với những cánh tay mở rộng
+赤;red;Bạn đưa đất (土) trên ngọn lửa để làm những viên gạch<b> đỏ </b>
+青;blue;Cỏ <b>xanh</b> và mặt trăng xanh(月).
+白;white;Có một tòa nhà màu  <b>trắng</b>
+黒;black;Cánh đồng(田) bị đốt cháy và đất trở nên(土) <b>đen</b>
+色;color;Đây là hình dạng của một vòng xoáy của hai <b> màu sắc </b>
+魚;fish;Đây là thể hiện của một con <b>cá</b>
+犬;dog;Đây là thể hiện của một con <b>chó</b>
+料;ingredient;Bạn đo gạo (米) và các <b> thành phần  </b> khác trên thang điểm.
+理;logic;Vị vua (王) nghĩ ra những điều <b> hợp lý </b> thực hiện chúng trên  những cánh đồng lúa (田).
+反;oppose;Tôi <b> phản đối </b> nó
+飯;meal_cookedrice;Họ phản đối (反) thói quen ăn uống (食) để nhiều <b> gạo </b>
+牛;cow;Đây là hình dạng của một một sừng <b> bò </b>
+豚;pig;Một con <b>lợn</b> đang nhìn về mặt trăng(月).
+鳥;bird;Đây là thể hiện của một con <b>chim</b>
+肉;meat;Đây là thể hiện của một miếng <b>thịt</b>
+茶;tea;Hai người đang uống <b>trà</b>
+予;advance;Một người mẹ (マザー) sắp xếp (アレンジ) một đứa trẻ trên <b> cao </b>
+野;field;Họ đi đến <b> lĩnh vực </b> đó trong sự tiến bộ (予).
+菜;vegetable;Bạn lấy <b>rau</b> từ cỏ và cây(予).
+切;cut;Bảy七) samurai đã <b>cắt</b> với thanh kiếm (刀)  của họ
+作;make;Một người với cái cưa đang <b>làm</b> gì đó.
+未;not_yet;Cái cây(木) này <b>không</b> phát triển <b>nữa</b>
+味;taste;Tôi không biết <b>mùi vị</b> của nó như thế nào ,bởi vì tôi chưa(未) ăn nó
+音;sound;Khi mặt trời(日) mọc,người đang đứng(立) và tạo ra <b>âm thanh</b>
+楽;fun_comfortable;Chúng ta hãy <b> vui vẻ </b> đánh những cái trống (白) trắng trên mảnh  gỗ(木) đứng
+歌;sing;Người (人) đang <b> hát</b> với cái miệng (口) mở rộng.
+自;self;Tại Nhật Bản, cử chỉ chỉ vào mũi của một người có nghĩa là "<b>chính tôi </b>"
+転;roll_over;Tôi bị rơi từ trên xe  (车) đang <b> lăn </b>
+乗;get on;Một người đứng 立 trên cây (木) để <b>leo lên</b> nhánh
+写;photograph;Đây là <b>bức ảnh</b> của người đàn ông vói cái mũ
+真;TRUE;Chiếc ti vi này trình diễn hình ảnh <b>chân thật</b>
+台;stand;Tôi thì đang <b>đứng</b>
+央;center;Người (人) là <b> trung tâm </b> của sơ đồ
+映;project;Trung tâm (央) sơ đồ của bộ phim thì được <b> chiếu</b> trên màn hình.
+画;picture;Vẽ một  <b>bức tranh </b> của một ruộng lúa (田) trên vải.
+羊;sheep;Đây là thể hiện của một con <b>cừu</b>
+洋;oversea;Cừu (羊) đã đến Nhật Bản từ <b>nước ngoài </b>
+服;clothes_submit;Dưới ánh trăng (月), bạn treo <b> quần áo </b> của bạn
+着;wear;Tôi nhìn thấy một con cừu (羊) <b> mặc </b> một chiếc áo len.
+家;house;Trước đây,mọi người giữ những con lợn ở trong <b>nhà</b>
+矢;arrow;Đây là hình dạng của một <b> mũi tên </b>
+族;family;Dưới lá cờ, người bảo vệ <b> gia đình </b>của họ với mũi tên  (矢) của họ
+親;parent;<b>Cha mẹ</b> đang đứng(立) trên đỉnh của cái cây(木) để nhìn(見) con của họ.
+兄;older_brother;<b>Anh trai</b> tôi dangđi với cái miệng (口) rộng
+姉;older_sister;<b>Chị gái </b> tôi  là người phụ nữ(女) sống ở một thành phố(市).
+弟;younger_brother;<b>Em trai </b> tôi đang chơi với cái cung(弓).
+妹;younger_sister;Người con gái(女) và cái cây chưa(未) phát triển.Nó nghĩa là  <b>em gái</b>" của tôi
+私;i_private;Đây là cây lúa được <b> tôi </b> chăm sóc
+夫;husband;<b>Chồng</b> tôi và tôi thì luôn là hai (二) người (人) bên nhau.
+妻;wife;Người phụ nữ (女) đang nắm giữ một cây chổi là  <b>vợ</b> của tôi
+主;main;Người đàn ông với cái mũ là ông chủ(người <b>chủ</b>).
+住;live;Người chủ(主) <b>sống</b> với một vài người
+糸;thread;Đây là hình dạng của các <b>đường thẳng  </b> trên một máy in.
+氏;surname;<b>Họ tên</b> của tôi thì trên thẻ tên.
+紙;paper;Viết tên họ của bạn (氏) trên<b> giấy  </b>, và đưa các chủ đề (糸) thông qua.
+教;teach;Một người già đang <b>dạy</b> một đứa trẻ(子).
+室;room;Tôi ở trong <b>phòng</b> của tôi vào thứ bảy (土).
+羽;wing;Đây là hình dạng của <b>đôi cánh</b>
+習;learn;Chim vỗ cánh (羽) trên một tòa nhà màu trắng (白) và <b> học </b> để bay.
+漢;chinese;Người chồng(夫)<b>Trung Quốc</b> băng qua sông với cỏ trên đầu
+字;letter_character;Đứa trẻ(子) học <b>chữ</b> trong nhà.
+式;ceremony_style;Đây là  <b> lễ </b>cưới của tôi
+試;try;Tại lễ (式): "Bạn sẽ theo anh ta miễn là  cả hai sẽ sống bên nhau" tôi đã nói (言) "Tôi sẽ <b> cố gắng </b>"
+験;examine;Trước khi trèo lên núi,một người(人) đã <b>luyện tập</b> con ngựa(馬).
+宿;inn;<b>Nhà trọ </b> này có thể phục vụ 100 (百) người.
+題;topic;Các nhà báo tìm một <b> chủ đề </b> sử dụng đầu của họ (头) và chân (足).
+文;letter_character;Một mô hình trên chiếc bình cũ đã trở thành một <b> nhân vật </b>
+英;english_excellent;Người đàn ông ở trung tâm (央) là một anh hùng (người<b> tuyệt vời </b>) sinh ra từ phong trào quần chúng.
+質;quality;Tôi cắt một vỏ lớn (贝) với hai cái rìu và kiểm tra <b> chất lượng</b> của nó
+問;question;Ở cái cổng(門),tôi hỏi những <b>câu hỏi</b>
+説;explain;Anh trai tôi (兄) đang <b> giải thích </b>
+遠;far;Vào thứ bày(土),tôi đi <b>xa</b>.
+近;near;Chặt cây bằng rìu và điểm đến của bạn sẽ trở nên <b> gần </b>hơn
+者;person;Mỗi <b>người </b> phát triển qua mỗi ngày(日).
+暑;hot;Một người(人) đứng dưới mặt trời(日) cảm thấy <b>nóng</b>
+寒;cold;Trong một ngày <b> lạnh </b>, tôi đến nhà bạn và để lại dấu chân trên tuyết.
+重;heavy;Một nghìn(千) quyển sách thì <b>nặng</b>
+軽;light;<b>Đèn</b> ô tô(車) sẽ bật nếu bạn đẩy nó bằng tay của bạn
+低;low;"Tại sao tôi lại bị gạch chân họ tên (氏)của tôi?". "Bởi vì mức của bạn là <b> thấp </b>"
+弱;weak;Những con chim nhỏ thì <b>yếu</b>
+悪;bad;Cảm xúc <b> tồi tệ </b>trong trái tim của họ (心).
+暗;dark;Ở trong bóng <b>tối</b> và bạn có thể nghe thấy âm thanh(音).
+太;thick;Đây là một bản ghi <b>dày</b>
+豆;bean;Nó là một cái cốc có chứa những <b>hạt đậu</b>
+短;short;Mũi tên (矢) và hạt đậu (豆) thì đều <b> ngắn </b>
+光;the_light;Đây là hình dạng của tia <b> ánh sáng </b>
+風;wind;Con bọ (虫) đang tránh  <b>gió </b> dưới cái lá
+運;transport;Một chiếc xe (车) <b> vận chuyển </b> một tấm nệm.
+動;move;Người đàn ông <b>di chuyển</b> những quyển sách nặng(重) với sức mạnh(力) của ông ấy
+止;stop;Đèn giao thông thì đỏ.<b>Dừng</b> lại
+歩;walk;Dừng(止) một chút(少) và sau đó <b>đi bộ</b> lại.
+使;use;Anh ấy <b>sử dụng</b> con người
+送;send;Có người <b>gửi</b> tôi một món quà
+洗;wash;Bác sĩ(先生) đi <b>rửa</b> tay của ông ấy.
+急;hurry;"Đồng ý.nếu tôi <b>vội vàng</b>,tôi vẫn sẽ ổn"
+開;open;Hai người <b>mở</b> cái cổng(門).
+閉;close;Một người <b>đóng</b> cái cổng(門).
+押;push;Tôi đã <b>đóng</b> dấu
+引;pull;Đây là một cung (弓) và một cái dây.Nó là cái dây mà bạn sẽ<b> kéo </b>
+思;think;Trên cánh đồng(田),tôi <b>nghĩ</b> về người tôi yêu từ trái tim(心).
+知;know;Một cái mồm(口) rộng(大)  <b>biết</b> mọi thứ.
+考;think_ideas;Tôi <b>nghĩ</b> về nguyên nhân con người trở nên già(老).
+死;death;"Có cuốn tiểu thuyết <b>Chết</b> ở Tahiti(タヒチ) không?"."Không."
+医;doctor_medicine;Một <b> bác sĩ </b> chữa trị cho một  bệnh nhân bị thương với một mũi tên (矢).
+始;begin;Khi tôi <b> bắt đầu </b> bài phát biểu của tôi trên một giá đỡ (立), một người phụ nữ (女) đã lắng nghe.
+終;end;Mối quan hệ của chúng tôi kéo dài trong một thời gian dài như một sợi dây (糸), nhưng nó đã <b> kết thúc </b> trong mùa đông (冬).
+石;stone;Đây là hình dạng của một vách đá và một hòn <b>đá</b>
+研;polish;Tôi <b> đánh bóng </b> một hòn đá (石), cái nằm trên một chiếc ghế.
+究;research;Tôi đã <b>nghiên cứu</b> trong ngôi nhà của tôi được chín(九) năm.
+留;stay;Tôi sẽ <b> ở</b> trên đồng(田),và gặt lúa với một cái dao(刀).
+有;exist;Mặt trăng(月) thì <b>tồn tại</b>,nhưng không ai có thể chạm vào nó
+産;produce;Tôi <b> sản xuất </b> rau trên cánh đồng của tôi.
+業;business;Tôi giữ những con cừu (羊) ở trong hàng rào.Nó là <b> công việc </b> của tôi.
+薬;medicine;Uống những viên <b>thuốc </b> thảo dược này để cảm thấy tốt hơn.Rồi chúng ta hãy vui chơi (楽).
+働;work;Mọi người di chuyển(動) và <b>làm việc</b>
+員;member;Một người trả tiền và được một thẻ<b> thành viên </b> tàu.
+士;warrior_samurai;Mười một (十一) samurai, <b> chiến binh </b>
+仕;serve;Một võ sĩ (士) <b> phục vụ </b> chủ mình.
+事;thing;Tôi sẽ viết ra mọi <b>thứ</b> để làm
+図;drawing;Có ai đó đang <b>vẽ</b>.Nó giống như là  ツ và メ
+官;government_offical;Một <b> viên chức chính phủ </b> thì làm  trong một ngôi nhà lớn.
+館;building;Quan chức chính phủ (庁) ăn (食) trong trong <b>tòa nhà</b> này
+昔;long_time_ago;Hai mươi mốt ngày (日) trước đây là <b>một thời gian dài </b>
+借;borrow;Cách đây một thời gian(昔),tôi đã <b>mượn</b> một vài thứ từ một vài người
+代;replace;"Tôi sẽ <b>thay đổi</b> vị trí của bạn"
+貸;lend;Thay vì (代) anh ấy, tôi sẽ  <b>cho vay</b> bạn tiền (cho bạn vay tiền)
+地;land;Trong vùng <b> đất </b> này, có một con bọ cạp dưới đất (土).
+世;world;Chữ hiragana せ giống như là せかい(<b>thế giới</b>),được làm từ chữ kanji này.
+界;boundary;Có một <b>ranh giới  </b> giữa ruộng lúa của bạn (田) và của tôi.
+度;degree;Tay của bạn sẽ cảm thấy ấm áp hơn khi 21 <b>độ</b> trong một ngôi nhà
+回;turning_around;Những thứ này thì <b> quay xung quanh </b>
+用;use1;Đây là hàng rào mà chúng ta <b> sử dụng </b>
+民;people1;<b>Con người</b> có một miệng (口) và họ tên (氏).
+注;pour;"Hãy cẩn thận, đừng <b> đổ </b> nước vào người ông chủ (主)".
+意;mind;Lắng nghe âm thanh(音) của trái tim(心) để biết <b>suy nghĩ</b> của bạn
+頭;head;<b> Đầu </b> tôi trông giống như một hạt đậu (豆)
+顔;face;Khi ông mất chiếc mũ của mình ra khỏi đầu mình, bạn sẽ tìm thấy những vết sẹo trên <b>khuôn mặt</b>
+声;voice;Một võ sĩ đạo (武) cất <b> tiếng nói </b> "ko-e (コエ)" ở cửa.
+特;special;Những con bò(牛) là  những động vật <b>đặc biệt</b> ở các đền (寺) Hindu
+別;separate;Chúng tôi <b> chia</b> thịt với một con dao  thành 10.000 (万) miếng.
+竹;bamboo;Đây là thể hiện của cây <b>tre</b>
+合;fit;Một cái hộp  và cái  nắp <b> phù hợp </b> tốt.
+琴;answer;<b> Câu trả lời </b>của chúng tôi phù hợp (会) giống như là cái hộp tre (竹) và nắp của nó.
+正;right1;Là <b>đúng</b> khi dừng(止) ở đèn đỏ
+同;same;Những người đến ở và những người đi ra ngoài đều  sử dụng <b> cùng </b> một cái cửa
+計;to_measure;"Hãy <b> đo</b> thời gian bằng cách đếm."
+京;capital;Những ngôi nhà được xây dựng trên ngọn đồi nhỏ (小)  và nó trở thành  <b> thủ đô</b>
+集;gather;Chim <b>tụ họp</b> trên cây
+不;non;Nó thì <b>không</b> T(đúng).
+便;convenient;Nếu thư đến trong một ngày (日), như thế thì<b> thuận tiện </b>
+以;starting_point;Đây là <b>vạch xuất phát</b>
+場;place;Đất(土) đai tốt và ánh mặt trời(日).Hãy lựa chọn <b>địa điểm</b> này
+戸;door;Đây là thể hiện của một cái <b>cửa</b>
+所;place1;Tôi đánh dấu cửa (戸) với một cái rìu để chỉ ra. Đây là một <b>địa điểm </b>
+屋;roof_shop;Mọi người cần đất (土) và một <b> mái nhà </b>
+堂;hall;Nó là một cái <b> phòng </b> lớn  trên đất (土).
+都;metropolis;Tại trạm xe buýt, một người (者) đang chờ một chiếc xe buýt của<b> đô thị lớn</b>
+県;prefecture;Chính phủ giữ một mắt (目) trên cái<b> quận </b> nhỏ (小)
+区;zone;<b>Khu</b> này được chia thành ba bức tường và hai con đường.
+池;pond;Có một con tôm trong<b> ao </b>
+発;to_start_to_reveal;Con người <b>bắt đầu</b> đi bộ với hai chân
+建;build;Trước khi <b>xây dựng</b> nó,bạn phải viết(書) một vài thứ và vẽ ra một bản kế hoạch
+物;things;Bò (牛) và cáo đều là những vật sống
+品;goods;Đây là thể hiện của ba <b>sản phẩm</b>
+旅;travel;Hai người đang đi <b>du lịch  </b> theo  hướng dẫn của một lá cờ.
+通;commute;Tôi <b>vượt qua</b> hàng rào để <b>thay đổi</b>
+進;advance;Con chim đang <b>lớn lên</b>
+丸;to_round;Tôi <b> cuộn</b> người mình
+熱;heat;Tôi cuộn tròn chính mình để giữ <b>hơi ấm</b> thoát ra
+冷;freezing;Một người run rẩy trong  gió.<b> lạnh </b>
+甘;sweet;<b>Kẹo</b> mật ong ở trong một cái nồi.
+汚;dirty;Một người đang uống nước <b>bẩn</b>.
+果;fruit;Nó là một cái cây(木) với <b>hoa quả</b> trên đó
+卵;egg;Hãy đập vớ <b>quả trứng</b>
+皿;plate;Có một cái bánh ở trên <b>đĩa</b>
+酒;alcohol;Nước tốt sẽ làm nên <b>rượu</b> tốt
+塩;salty;Thức ăn trên đĩa (皿) thì <b> mặn </b>
+付;attach;Tôi <b> đính kèm </b> một vài thứ cho một người.
+片;one_side;Đây là <b> một bên </b> của một cây.
+焼;burn;Tôi <b> đốt cháy </b> ba mươi cái gậy.
+消;to_turn_off_disappear;Mặt trăng(月) <b>không xuất hiện</b> vào mùa đông.
+固;hard;Các bức tường xung quanh một nhà thờ cũ (古) là rất <b> cứng </b> và chắc chắn.
+個;individual;Mỗi <b>cá nhân  </b> có một niềm tin vững vàng (固)
+笑;laugh;Một người (人)đang  <b>cười </b>  "Ke ke(ケケ)".
+泣;cry;Một người đang đứng(立) và <b>khóc</b>
+怒;angry;Người phụ nữ(女) <b>tức giận</b>  với tôi.
+幸;happy;Tôi có nhiều yên(円) dưới đất(土).Tôi rất <b>hạnh phúc</b>
+悲;sad;Trái tim tôi (心) thì <b> buồn </b> vì chàng trai ở phía sau quầy bar.
+苦;to_suffer;Nếu bạn ăn măng tây cũ(古),bạn sẽ  <b>chịu đau </b>
+痛;pain;Tôi vượt qua hàng rào của bệnh viện với sự  <b>đau đớn</b>
+恥;shame;Thật  là một sự  <b>xấu hổ </b> nếu bạn không lắng nghe tiếng nói từ trái tim của bạn (心).
+配;to_deliver;Một người quỳ xuống để <b> đạt được </b>  lợi ích (酒).
+困;trouble;Chúng tôi đang gặp <b> rắc rối </b> vì có một cây lớn (木).
+辛;painful_spicy;Đứng (立)trên một cái sào thì rất là  <b>đau</b>
+眠;to_sleep;Một người(民) thì đang<b> ngủ</b> với đôi mắt(目) đã khép.
+残;remain;Ba (三) người chết (死) và chỉ có vũ khí của họ vẫn <b> còn lại </b>
+念;thought;Bây giờ(今) ,tôi đang <b>nghĩ</b> về bạn.
+感;felt;Tôi  <b>cảm thấy </b> bị sốc khi nhìn thấy một người đàn ông với một vũ khí.
+情;feel;Tôi <b>cảm giác</b> màu xanh
+覚;memorize;Chúng tôi <b>nhớ</b> lại những gì chúng tôi đã nhìn(見) thấy ở trường
+忘;forget;Tôi <b>quên</b> xây dựng bức tường ở bên phải
+決;decide;Chúng tôi đã <b>quyết định</b> tiết kiệm nước
+定;to_fix;Hãy <b>chọn</b> ngày để chuyển nhà
+比;to_compare;Chúng đều là chữ kantakana　ヒ　?Hãy <b>so sánh</b> chúng.
+受;to_receive;Con người <b>nhận</b> các thứ từ tay đến tay
+授;to_instruct;Được <b> hướng dẫn </b> giống như  nhận (受) điều từ một người nào đó.
+練;elaborate;Theo hướng đông () tôi <b>luyện tập</b> xoay sợi dây
+徒;follow;Người <b>theo dõi</b> chạy (走) trên đường.
+復;repetition;Mọi người đi <b>lặp lại</b> trên những con đường tương tự mỗi ngày(日).
+表;to_express_surface;Cô <b> thể hiện </b> niềm vui của cô bởi vì cái cây phát triển tốt.
+卒;to_granduate;Mười(十) người (人) đã<b> tốt nghiệp</b>
+違;different;Các đường phố thì phức tạp.Tôi nghĩ rằng tôi đang trên một con đường<b> khác</b>
+役;duty;<b> Nhiệm vụ</b> của tôi  là để mang một hòn đá.
+皆;everyone;So sánh(比) mọi người ở trên tòa nhà trắng(白).<b>Mọi người</b> trông tương tự nhau.
+彼;he;Tôi đã cố gắng để nắm tay anh ta, nhưng <b> anh </b>ấy đi đi.
+全;all;Vua (王) quy định <b> tất cả </b> trên các ngọn núi.
+部;section;Một người đang đứng(立) ở <b>chỗ</b> nơi mà xe bus dừng
+必;surely;Tôi <b> chắc chắn </b> sẽ giành chiến thắng trái tim của bạn (心).
+要;necessary;Người phụ nữ(女) giữ những thứ <b>cần thiết</b> trong cặp của cô ấy
+荷;baggage;Tôi có thể thấy bó cỏ  gắn ngoài <b>hành lý </b>.Cái gì (何) trong đó?
+由;because;Không mở hộp này, <b> vì </b> có một cái gì đó đáng sợ có thể bật ra.
+届;to_deliver1;Một gói hàng được <b>giao</b> đến nhà tôi.
+利;profit;Chúng tôi cắt tai của bông lúa để làm </b>lợi</b>
+払;to_pay;Tôi sẽ <b>trả</b> tiền.
+濯;to_wash;Ngày(日) nào bạn <b>giặt</b> quần áo của bạn?
+寝;to_sleep1;Hai người thi đang <b>ngủ</b>
+踊;dance;Di chuyển chân của bạn (足) và <b> nhảy </b> trên hàng rào.
+活;active;Tôi uống rất nhiều nước và trở nên <b> nhanh nhẹn</b> hơn
+末;end1;Cái cây (木) thì đang ở thời kì <b>cuối</b> của sự sống
+宅;house1;Tôi thích sống trong <b>ngôi nhà</b> của tôi
+祭;festival;Vào ngày <b> lễ hội </b>, thịt được cung cấp trên một bàn thờ.
+平;flat_calm;Cái cưa bây giờ thì <b>bằng phẳng</b>
+和;peace;Bữa ăn của <b>người Nhật</b> đến từ gạo
+戦;war;Những loại thuốc độc khác nhau được sử dụng trong <b>chiến tranh</b>
+争;conflict;Người có vũ khí đã sẵn sàng cho một cuộc  <b>xung đột </b>
+政;government;<b> Chính phủ </b> nên làm những điều đúng (正).
+治;to_govern_cure;Tôi <b>quản lý</b> khu vực ven biển
+経;to_pass_through;Cày trên ruộng và quay sợi dây thì thời gian sẽ <b>đi qua</b>
+済;to_finish;Tôi đã <b>hoàn thành</b> viết các câu(文) trên tấm bảng
+法;law_method;Năm ngoái(去年) ,<b>luật</b> về nước đã được thực thi
+律;regulation;Tôi đã viết(書) ra các <b>quy định</b> giao thông
+際;occasion;Lễ hội (祭) là <b>dịp</b> đặc biệt cho mọi người
+関;to_relate;Tôi đã mang quà đến cái cổng(門) để có mối  <b>quan hệ</b> tốt
+係;to_connect;Mọi người đang <b> kết nối </b> với nhau như chủ đề (糸).
+義;rightenousnes;Chiến đấu với bầy cừu là <b>chính đáng</b>
+議;discuss;Họ đang <b> thảo luận </b> nếu nó là đúng (良) hay không.
+党;political_party;Anh trai tôi(兄) đã tham gia một <b>đảng chính trị</b>
+遊;to_play;Đứa trẻ (子) với cái cờ đi ra ngoài để <b>chơi</b>
+泳;to_swim;Tôi <b>bơi</b> trong nước
+疲;exhausted;Anh ấy (彼) đã <b>kiệt sức</b> và đã đi đến bệnh viện
+暖;warm;Khi bạn đưa tay năm lấy tay của những người bạn(友),you feel <b>ấm áp</b> hơn
+涼;cool;Mưa làm  <b>mát mẻ</b> cả thủ đô(京)</b>
+静;quiet;Sau khi chiến đấu(争),bầu trời trở nên xanh(青) và địa điểm trở nên <b>yên lặng</b>
+公;public;Phục vụ <b>cộng đồng</b> là một công việc khó
+園;park;Tôi đi đến <b>công viên</b> để nhày vào thứ bảy(土).
+込;crowd;Mọi người đang đi vào trong(入) .Bên trong trở nên <b>đông đúc</b> hơn.
+連;link;Họ đã lái xe (車) của họ trên con đường <b>dẫn(liên kết)</b> tới đích
+窓;window_counter;Hãy mở <b>cửa sổ</b> trái tim(心) bạn
+側;side;Tôi đưa tiền và một con dao ở <b>bên cạnh</b> tôi
+葉;leaves;Thể giới(世) được bao phủ bởi cỏ và <b>lá</b> cây(木)
+景;view;Vào một ngày nắng(日),bạn có thể kiếm một <b>chỗ</b> tốt ở thành phố(京).
+記;write_down;Tôi đã <b>viết ra</b> những gì bạn nói.
+形;shape;Tôi đang <b>định hình</b> một vài thứ
+吉;goodluck;Một người kiếm sĩ(士) hét lên "<b>Chúc may mắn</b>"
+結;to_tie;Tôi đã <b>gắn</b> các sợi dây (糸) và làm một cái bùa may mắn(吉)
+婚;marriage;Người phụ nữ(女) đã thay đổi họ tên(氏) của cô ấy sau  <b>đám cưới</b>
+共;together;Hãy cùng <b>kết hợp</b> lại.
+供;offer;Chúng tôi tụ tập (共) <b>cung cấp</b> cho bạn sự giúp đỡ.
+両;both;Một người bán rong mang hàng trên <b>cả</b> hai vai của anh ấy.
+若;young;Tôi ngắt những lá <b>non</b> với tay phải(左) của tôi.
+老;old_age;Một ông <b>già</b> có một cái gậy,và một bà <b>già</b> thì đang ngồi xuống.
+息;breathe;Để giữ cho nhịp đập trái tim(心) của chính(自) bạn,bạn phải <b>thở</b>
+娘;daughter;<b>Con gái</b> của tôi là  một cô gái(女) tốt(良)
+奥;back;Tôi để gạo(米) trong một cái hộp lớn(大) và đặt nó ở <b>phía sau</b>
+将;commander;<b>Người chỉ huy</b> đang suy nghĩ về tương lai.
+祖;ancestor;Mọi người thăm mộ  <b>tổ tiên</b> của họ và một số thứ khác.
+育;grew;Tôi  <b>lớn lên</b>,ngắm nhìn mặt trăng(月).
+性;sex_character;Bạn có thể nói về <b>giới tính</b> của một ai đó khi họ được sinh ra.
+招;invite;Tôi sẽ <b>mời</b> bạn một bữa ăn.
+取;take;Đừng có <b>cầm</b> tai của tôi.
+最;utmost;Để bắt （取）được mặt trời （日）là một điều <b>vô cùng</b> khó khăn
+初;first;Khi bạn làm kimono,bạn phải cắt quần áo với  một cái dao (刀) <b>đầu tiên</b>
+番;turn;Họ lần <b>lượt</b> thu hoạch lúa(米) ở trên đồng(田).
+歳;age;Hãy dừng(止) hỏi về <b>tuổi</b> của tôi.
+枚;sheet_of;Tôi làm những <b>tờ</b> giấy này từ cây(木).
+冊;counter for books;Bạn buộc nhiều trang giấy lại để tạo thành cuốn <b>sách</b>
+億;hundred_million;Một <b>trăm triệu</b> người có những suy nghĩ(意) khác nhau.
+点;point_dot;Bốn cái <b>chấm </b>đã được đóng dấu.
+階;floor;Mọi người(皆) đang ở <b>tầng  </b>trên của cái xe bus hai tầng.
+段;stair;Chúng tôi đang làm <b>bậc thang</b> bằng đá
+号;number;Hô to<b> số </b>của bạn
+倍;double;Người đàn ông cao cao hơn <b>hai lần</b> so với người đàn ông lùn.
+次;next;Một người kêu to với cái mồm mở rộng,"<b>tiếp tục</b>"
+々;symbol_of_repetition;Kí tự này chỉ là <b>sự lặp lại</b>.
+他;other;Tôi muốn có một con thú <b>khác</b> không phải là một con bọ cạp.
+勝;won;Tôi đã <b>chiến thắng</b> vào thứ hai(月),chứ không phải thứ ba(火).
+負;defeat;Người <b>thua</b> thì trả tiền.
+賛;praised;Chúng tôi <b>đánh giá</b> cao người chồng người đã mang lại động vât có vỏ(貝) lớn.
+成;accomplished;Tôi đã <b>thực hiện</b> nhiệm vụ với vũ khí.
+絶;discontinue;Màu sắc (色) của sợi dây(糸) bị <b>đứt đoạn</b>
+対;oppose;Tôi <b>phản đối</b> bạn.
+続;continue;Tôi <b>tiếp tục</b> bán(売) những sợi dây(糸) này.
+辞;word_toresign;Thật vất vả(辛) để tìm 1000(千) <b>từ</b> trong từ điển.
+投;to_throw;Tôi <b>ném</b> hòn đá với tay của tôi.
+選;choose;Hãy <b>lựa  chọn </b> nhà lãnh đạo chúng ta với nhau (共).
+約;to_promise_approximate;Hãy lấy <b>xấp xỉ</b> số lượng sợi dây(糸).
+束;bundle;Anh ấy đã đưa cho tôi một <b>bó</b> hoa.
+守;protect;Cái khoá này sẽ <b>bảo vệ</b> ngôi nhà của bạn.
+過;pass;Xin hãy <b>vượt qua</b> toà nhà to ở trên đường đó.
+夢;dream;Vào buổi tối(タ),tôi đã có một <b>giấc mơ</b> về cánh đồng.
+的;target;Nó là cái <b>đích</b> màu trắng (白)
+飛;fly;Những con chim <b>bay</b> với đôi cánh giang rộng.
+機;machine_occasion;Chúng tôi sử dụng <b>máy</b> bằng gỗ (木)để dệt vải từ các sợi dây(糸).
+失;lost;Chồng tôi bị  (衆) <b>mất</b> việc và anh ấy đang khóc
+鉄;iron;<b>Sắt</b> bị mất(失) giá trị của nó nếu so sánh với vàng(金).
+速;quickly;Tôi đã chuyển(束) bó hoa một cách <b>nhanh chóng</b>
+遅;late;Một trong những con cừu(羊) đã nghỉ lại và trở về <b>muộn</b>
+駐;to_stay;Ông chủ(主) và con ngựa(馬) của ông ấy <b>sống</b> ở đây.
+泊;to_stay_over;Chúng tôi đã <b>ở</b> cái khách sạn màu trắng(白) trên bờ biển.
+船;ship;Anh ấy nói rằng con <b>thuyền</b> đó có thể chứa được tám(八) người
+座;sit;Hai người(人)<b> ngồi</b> trên đất(土).
+席;seats;Có 21 <b>chỗ ngồi</b> trong cái quán này
+島;island;Một con chim (鳥) đậu trên một ngọn núi(山) trên một hòn  <b>đảo</b>.
+陸;land1;Trên <b>vùng đất</b>  này,bạn chỉ có thể nhìnthấy một trạm xe bus
+港;port;Hãy gặp nhau(共) ở <b>bến tàu</b>
+橋;bridge;Có một cái <b>cầu</b> gỗ(木)  và một toà nhà
+交;crossing;Bố tôi (父) thì đang  <b>băng qua</b> ngã tư.
+申;tell;Thunder đã <b>nói</b> với tôi rằng tên anh ấy là  "Thunder"
+神;god;Chúng tôi cống hiến sự hi sinh với tiếng sấm gọi từ <b>chúa</b>
+様;situation;Một cái cây(木),con cừu(羊) và nước(水) tạo nên một <b>tình hình</b> về đồng cỏ gia súc
+信;believe;Tôi <b>tin</b> những gì bạn nói(言).
+調;to_investigate_tone;Họ nói(言) họ sẽ <b>điều tra</b> xung quanh(周).
+査;inspect;Chúng tôi đã <b>kiểm tra</b> ngôi mộ ở dưới cái cây(木).
+相;each_other;Đặt đôi mắt của bạn (目) trên cây (木). Cái  cây và bạn đang <b>đối mặt</b> với nhau
+談;talk;Hãy làm một cuộc <b>nói chuyện</b> gần đống lửa(火).
+案;plan;Tôi dự trù đưa ra <b>kế hoạch</b> với những cái cây(木).
+内;inside;Một người(人) đang <b>ở trong</b> một cái hộp lớn
+君;lord;<b>Tướng</b> của tôi  cung cấp  các đơn đặt hàng với dùi cui và miệng (口).
+達;to_reach;Những con chiên (羊) mang theo đất (土) cuối cùng <b> đến</b> đích của nó.
+星;star;Bạn có nghĩ những <b>ngôi sao</b> được sinh ra  (生) từ mặt trời(日).
+雪;snow;"Mưa(雨)?"."Không,sờ đi.Nó là <b>tuyết</b>"
+降;get_off_to_descend;Chúng tôi <b>xuống</b> ở bến xe bus.
+直;fix_direct;"Nhìn kìa! Nó bị vỡ rồi.""Hãy <b>sửa</b> nó đi".
+危;dangerous;Nhìn hòn đá ở trên cái dốc dứng kìa.Người đó thì đang  <b>nguy hiểm</b>
+険;steep;Một người (人) đang tìm kiếm ở một <b> dốc </b> núi.
+拾;pickup;Tôi đã <b>tìm lại</b> được hoá đơn  10.000 yên từ thùng rác
+捨;throw_away;Tôi <b>bỏ</b> rác vào thùng vào các ngày thứ bảy(土).
+戻;to_return;Anh ấy đã trở nên to lớn(大) và đã <b>trở lại </b>.Bây giờ anh ấy đang ở cửa(戸).
+吸;inhale;Tôi <b>hít vào</b> khói thuốc
+放;release;Chúng tôi được <b>phóng thích</b> bên dưới lá cờ.
+変;change_weird;Anh ấy đang mặc bộ quần áo <b>kì quái</b>
+歯;tooth;Dừng(止) nói,và nhai cơm(米) kĩ với <b>răng</b> của bạn đi.
+髪;hair;Bạn(友) tôi có <b>tóc </b>dài(長)
+絵;picture1;Họ gặp (会) nhau và làm một <b>bức tranh</b> thêu
+横;beside;Bọn trẻ đang chơi bên trong một cái hộp <b>bên cạnh</b> một cái cây(木)
+当;to_hit;Một mũi tên  <b>đâm</b> vào đích
+伝;to_convey;Hai(二) người <b>truyền tải</b> một thông điệp
+細;thin;Những cây lúa trên cánh đồng(田) thì <b>mỏng</b> như sợi dây(糸).
+無;none;Ngôi nhà bị cháy và <b>không</b> có thứ gì qua khỏi

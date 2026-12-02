@@ -1,0 +1,41 @@
+[
+  {
+    "slug": "migii-all-in-one",
+    "name": "Migii All-in-One",
+    "bundleId": "com.rebuild.migiiallinone",
+    "targetDevice": "iPhone XS Max",
+    "targetOS": "16.1.1",
+    "rebuildVersion": "2.0.1",
+    "rebuildBuild": "3",
+    "originalSources": [
+      {
+        "track": "hsk",
+        "ipa": "IPA/test-app/Migii HSK-2.0.7.ipa",
+        "bundleId": "com.eup.migiihsk",
+        "version": "2.0.7",
+        "build": "123"
+      },
+      {
+        "track": "jlpt",
+        "ipa": "IPA/test-app/Migii JLPT-6.3.1.ipa",
+        "bundleId": "com.eup.mytest",
+        "version": "6.3.1",
+        "build": "450"
+      },
+      {
+        "track": "toeic",
+        "ipa": "IPA/test-app/Migii TOEIC®-2.0.0.ipa",
+        "bundleId": "com.eup.migiitoeic",
+        "version": "2.0.0",
+        "build": "105"
+      },
+      {
+        "track": "topik",
+        "ipa": "IPA/test-app/Migii TOPIK-1.8.32.ipa",
+        "bundleId": "eup.mobi.migiitopik",
+        "version": "1.8.32",
+        "build": "191"
+      }
+    ]
+  }
+]

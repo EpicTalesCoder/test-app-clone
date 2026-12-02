@@ -1,0 +1,679 @@
+{
+    "6": {
+        "610001": {
+            "tips": [
+                "Make sure to read through the answers before listening to the questions!",
+                "Focus on understanding the overall content of the passage!",
+                "If you notice any mentions of proper nouns, places, or times while reading the answers, pay closer attention to these details when listening!",
+                "Everyone, remember to listen carefully to the last sentence of the recording!"
+            ]
+        },
+        "610002": {
+            "tips": [
+                "Make sure to read through the answers before listening to the questions!",
+                "The questions posed by the MC may very well coincide with the questions in the test, so everyone pay attention!",
+                "Take notes as you listen (for written tests).",
+                "If you can't answer a question, just circle it and move on to read and answer the next one!"
+            ]
+        },
+        "610003": {
+            "tips": [
+                "Make sure to read through the answers before listening to the questions!",
+                "Focus on understanding the general content of the entire passage!",
+                "If you can't answer a question, just circle it and move on to read and answer the next one!"
+            ]
+        },
+        "620001": {
+            "tips": [
+                "Long sentences containing many new words are often not wrong, so you should think carefully before choosing!",
+                "If you find that there are more than 2 answers containing errors, choose the one with the more serious error!",
+                "Pay more attention to sentences containing the words \"避免\" and \"防止\".",
+                "Always remember that in a sentence with 2 negative elements, the sentence expresses an affirmative meaning, and with 3 negative elements, the sentence will express a negative meaning.",
+                "When reading a sentence, analyze and identify the main components of that sentence, you will quickly detect whether it is redundant or lacking in sentence components.",
+                "Remember that a complete sentence must always have complete subject, verb, and object!",
+                "Sentences with unrelated clauses or making the sentence illogical should be circled!",
+                "In terms of content, the correct logical order should be from before to after (time), from narrow to wide (space), from low to high (level of importance).",
+                "Any sentence that makes you understand in 2 or more ways is a semantic error!",
+                "In sentences wanting to indicate a decrease in quantity, do not use multiples!",
+                "Adverbs always come before verbs or adjectives, if they come after, it is a wrong sentence!",
+                "\"才\" + verb is used to indicate actions happening late, difficult.",
+                "\"就\" + verb is used to indicate actions happening early, easily.",
+                "\"再\" expresses repetition in the present, future.",
+                "\"又\" expresses repetition in the past.",
+                "The position of prepositions is before pronouns, nouns!",
+                "Prepositions cannot be used in duplicate form.",
+                "After prepositions, do not add aspect particles \"了、着、过\".",
+                "\"在... ...上\": Indicates on some aspect.",
+                "\"在... ...中\": Indicates in a certain scope, process, situation.",
+                "\"在... ...下\": Indicates in a condition, premise.",
+                "\"在... ...内\": Indicates within a certain time frame.",
+                "Aspect particles can come after a word, phrase, or sentence.",
+                "Remember the correct order of attributive layers: attributive indicating possession, indication, quantity, description (usually adjectives), classification.",
+                "Attributives always come before the headword!",
+                "Order of attributives: 属数动形名 (Scope - Quantity - Verb - Adjective - Noun)",
+                "In sentences using adverbial complements, if there are both a verb and an object, the verb must be repeated or the object must be placed at the beginning of the sentence.",
+                "In sentences using adverbial complements, adverbs indicating degree or descriptive adverbs are not added in front of the verb.",
+                "Result complements must be placed immediately after the verb.",
+                "The negative form of result complements is \"没(有)\".",
+                "Sentences with duration adverbial complements do not have a negative form.",
+                "Sentences with duration adverbial complements, if there is a separable verb, the adverbial complement will intervene between the separable verb.",
+                "Tendency adverbial complement \"下去\": Indicates an action starting and continuing (in the present and future) or indicates a \"bad\" state continuing.",
+                "Tendency adverbial complement \"下来\": Indicates an object being separated, leaving through an activity, and then converging, condensing; and continuous action from the past to the present.",
+                "Tendency adverbial complement \"下来\": Indicates an object being condensed, concentrated through an activity.",
+                "Tendency adverbial complement \"下来\": Indicates continuous action from the past to the present.",
+                "Tendency adverbial complement \"起来\": Indicates an action starting and currently progressing in a \"good\" state.",
+                "Tendency adverbial complement \"起来\": Indicates evaluation, judgment from a certain perspective.",
+                "Tendency adverbial complement \"起来\": Through activities, objects become concentrated from scattered.",
+                "Tendency adverbial complement \"出来\": Through actions, objects go from nonexistence to existence, from hidden to visible.",
+                "In tendency adverbial complements, the location always comes before \"来/去\", for example: 买回家来, ...",
+                "For cases where the verb is a separable verb, the structure \"V + 起 + N + 来\" is used, for example: 吵起架来, 下起雨来, ...",
+                "\"Verb + 得/不 + 起\": Indicates whether there is enough economy to do something?",
+                "\"Verb + 得/不 + 下\": Indicates whether there is enough space?",
+                "Ability adverbials cannot appear in the complement of the word \"把\".",
+                "Negative adverbs must be placed before the word \"把\".",
+                "Verbs that do not indicate change or transformation are not used in the sentence structure \"把\": 是, 有, 在, 像, 等于, ...",
+                "Verbs that do not indicate sensation or perception are not used in the sentence structure \"把\": 知道, 认识, 觉得, 故意, 听见, 听, 懂, ...",
+                "Verbs that do not indicate psychological activity are not used in the sentence structure \"把\": 怕, 喜欢, 愿意, 希望, ...",
+                "Verbs that do not indicate beginning or ending are not used in the sentence structure \"把\": 开始, 继续, 出发, ...",
+                "Verbs that do not indicate trend are not used in the sentence structure \"把\": 进, 出, 上, 下, 走, 过, 回来, 去, ...",
+                "Verbs that do not indicate stative state are not used in the sentence structure \"把\": 坐, 立, 站, 躺, 睡, ...",
+                "Use voluntary verbs when expressing permission, ability due to subjectivity that can or cannot be done.",
+                "Use ability adverbials when describing ability influenced by objective factors, so the subject may or may not be able to do something.",
+                "When the sentence indicates \"should not\", \"not allowed\", the voluntary verb \"不能\" must be used instead of the ability adverbial.",
+                "Ability adverbials are usually not used with descriptive adverbials in the sentence.",
+                "Ability adverbials are usually not used with the sentence structures \"把\", \"被\".",
+                "Ability adverbials are usually not used with conjunctive sentence structures.",
+                "The subject of the sentence structure \"被\" must be a clearly defined subject.",
+                "When using prepositions \"叫\", \"让\" in passive sentences, the object must not be omitted.",
+                "When using the preposition \"被\" in passive sentences, the object can be omitted.",
+                "Verbs that indicate actions of body parts such as: 举（手）, 抬, 踢, 睁, ... are not used in passive sentences.",
+                "Negative adverbs must be placed before the word \"被\" in passive sentences.",
+                "The object used in present tense sentences is often indefinite, so it often carries quantifiers or descriptions.",
+                "In a complex sentence, if the subjects of the two clauses are the same, the conjunction will come after the subject.",
+                "In a complex sentence, if the subjects of the two clauses are different, the conjunction will come before the subject.",
+                "Temporal adverbs usually come before spatial adverbs.",
+                "Check the additional meaningful elements in the sentence as adverbials or attributives to see if their positions are correct grammatically.",
+                "Missing sentence components indicate an incomplete sentence structure, lacking some constituents of the sentence.",
+                "Duplicated elements will often appear side by side. Therefore, when reading the question, pay attention to whether the meanings of nearby words are completely identical.",
+                "When you see a frequently used structure in a sentence, think more carefully, observe whether the structure is confused.",
+                "Inappropriate logical order is a very common error.",
+                "The correct logical order should be from earlier to later (time), narrower to wider (space), and from lower to higher (level of importance).",
+                "A sentence with ambiguous meaning is a sentence with unclear meaning, easily causing misunderstanding.",
+                "Identify the Subject, Verb, Object of the sentence, and then check whether these components combine properly.",
+                "Identify the auxiliary elements in the sentence, including Additional Meaningful Word and Headword, to see if these two elements can be combined.",
+                "In comparative sentences, if the comparison result is adjectives, there are no degree words such as \"很\", \"太\", \"非常\" in front of it.",
+                "In comparative sentences, the object of comparison can be omitted after the word \"比\", but not before it.",
+                "Let's leave this part till the end of the session!"
+            ]
+        },
+        "620002": {
+            "tips": [
+                "You should use the elimination method to choose the answer.",
+                "If you don't know which word to fill in the blank, try filling in another blank first.",
+                "Reading with your eyes will be faster than reading aloud.",
+                "In the answer choices, if there are quantifiers, you should first determine which quantifier is correct and then consider the other options.",
+                "Don't just see one correct word and choose that whole answer!"
+            ]
+        },
+        "620003": {
+            "tips": [
+                "You don't need to try to understand every detail of the passage.",
+                "You just need to grasp the general meaning of the paragraph.",
+                "For explanatory passages, you need to understand the subject and the sequence of explanations.",
+                "For narrative passages, you need to understand the identities, relationships between characters, main points of the plot, and especially pay attention to the chronological order of events in the story.",
+                "For narrative passages, don't focus too much on grammar to choose answers, but focus on the relationships between characters and plot details.",
+                "For argumentative passages, you need to understand the arguments and evidence.",
+                "Pay close attention to sentences using rhetorical devices such as leverage, parallelism, etc., in the argumentative passages!",
+                "Especially in passages containing historical elements, if you see many new words, don't panic, stay calm and analyze the sentence structure to make accurate judgments!",
+                "First, quickly read and understand the options to differentiate them!",
+                "Remember to read the sentence immediately before and after the blank!",
+                "Use the process of elimination method to answer!",
+                "Reading with your eyes will be faster than reading aloud.",
+                "When encountering a difficult blank, move on to another one first, leave that one for last and come back to it later!"
+            ]
+        },
+        "620004": {
+            "tips": [
+                "If the passage is too long or contains too many new words, don't panic!",
+                "Make sure to carefully read the questions first, then skim through the options for each question.",
+                "You don't need to try to read every detail of the entire passage from beginning to end.",
+                "Skim through the passage to locate the part containing the content of the question!",
+                "Skim through to identify verbs and subjects to grasp the general content of the question.",
+                "Reading with your eyes will be faster than reading aloud.",
+                "Remember to read the beginning and ending of the passage carefully!"
+            ]
+        },
+        "630001": {
+            "Notes on reading and memorizing passages": [
+                "Try to remember key points such as timeframes, locations, characters, causes, developments, outcomes, and any morals drawn from the story (if applicable)!",
+                "Be sure to read the opening sentence of each paragraph carefully!",
+                "Allocate the first 3 minutes to skim through the passage to understand the general content. Then spend the next 4 minutes reading carefully to grasp details such as time, location, characters, arguments, causes, developments, outcomes. Finally, spend the last 3 minutes reading again to eliminate redundant content, reinforce the main content needed for summarization, and remember key words.",
+                "If the first and last sentences of a passage are not too long, try to memorize them!",
+                "Make sure to remember words or phrases that appear multiple times in the passage!",
+                "For unknown words, try to guess the meaning and then find simpler words to remember!",
+                "For machine exams, if you encounter new words, you can guess and type the word according to pinyin!",
+                "If you can't guess the pinyin, you can use the following trick: type 'u' + the components of the word. For example, the word '哨' is typed as 'ukouxiao'."
+            ],
+            "Notes on summarizing": [
+                "The safe range is 400-430 words, maximum 450 words!",
+                "The title of the summary should be a noun phrase.",
+                "The title should encompass the entire content of the passage!",
+                "The title should be around 7 words or less!",
+                "Keywords in the title may appear in the first or last paragraph of the passage.",
+                "After reading the passage, proceed to write the title immediately!",
+                "Remember to summarize according to the chronological order of time and space in the passage!",
+                "Absolutely do not create fictional storylines.",
+                "Absolutely do not add personal opinions or thoughts!",
+                "Remember that each paragraph in the summary must have at least 2 sentences.",
+                "The summary should be clearly divided into: Introduction (1 paragraph), Body (about 2-3 small paragraphs), Conclusion (1 paragraph).",
+                "Try to avoid common errors such as missing basic components in sentences, or errors in combining words or phrases.",
+                "If writing long compound sentences risks grammatical errors, consider breaking them into shorter sentences with correct grammar.",
+                "Adding 4-character phrases, idioms, or key phrases to the summary is a plus.",
+                "Cleverly applying advanced grammar structures will elevate the quality of your exam!",
+                "Limit the use or quotation of dialogues or conversations while summarizing.",
+                "If you can't remember the names of characters, you can use '先生' or '他' for male characters, '女士' or '她' for female characters as substitutes!"
+            ],
+            "Notes on presentation": [
+                "Don't forget to indent 2 cells at the beginning of each paragraph.",
+                "If you're taking a written exam, each punctuation mark should be written in a separate cell.",
+                "Allocate the last 5 minutes to review your work!"
+            ]
+        },
+        "review": {
+            "tips": [
+                "Take advantage of adding more vocabulary, phrases, 4-character phrases, idioms as much as possible.",
+                "When learning new words, don't just learn the word itself, learn it in the context of a sentence, you'll remember it better.",
+                "When practicing listening exercises at home, set the speed to 1.25x.",
+                "For the first time, listen to the entire passage to guess the content.",
+                "For the second time, listen carefully to each sentence, then repeat it, and then go back and summarize and categorize the new words you encounter.",
+                "When correcting errors, especially errors in combining words, make a list and memorize them.",
+                "When practicing reading comprehension, diligently review and categorize all new words you encounter.",
+                "The more practice, the better.",
+                "For beginners in writing exercises, you can translate the passage into Vietnamese first, then summarize it in Chinese.",
+                "Try to shorten the time spent reading passages as much as possible.",
+                "You should practice with difficult exercises such as those in the 'Tinh giảng tinh luyện' book, etc., to be better prepared for the exam!",
+                "If you're taking a written exam, focus on practicing writing during your exam preparation!"
+            ]
+        }
+    },
+    "5": {
+        "510001": {
+            "tips": [
+                "Make sure to read through the answers before listening to the questions to determine the main topic!",
+                "Pay attention to the keywords in the answers while listening!",
+                "When quickly reading through the answers, pay attention to the verbs and nouns in the answers.",
+                "Listen carefully to the first and last sentences!",
+                "If the conversation expresses a wish or request, pay attention!",
+                "For questions about locations, the question will often ask about where the speaker or someone mentioned in the conversation has been or plans to go.",
+                "For questions about time, the question will often ask about the number of hours, weeks, holidays, birthdays, seasons, etc.",
+                "When listening, pay attention to words indicating earlier or later timing.",
+                "For questions about numbers, pay attention not to mistake similar sounding numbers like 1 and 7, 4 and 10, etc.",
+                "For questions about identity, the recording will mention characteristics related to the profession, identity of the person mentioned in the recording.",
+                "For questions about relationships between people, pay attention to the speakers' tone and how they address each other!",
+                "If two people in the conversation call each other '宝贝,' they likely have a romantic relationship.",
+                "If two people in the conversation call each other '师傅/先生/小姐,' they might be strangers.",
+                "If two people in the conversation directly call each other by their names like '小王,' they could be friends, colleagues.",
+                "For questions about tone, pay attention to understand the general content of the entire passage to make an accurate judgment!",
+                "For questions about cause and effect, remember the adverbials of result: V + 好/完/对/错/到/在/成",
+                "The following sentences with negations or words indicating a turning point often represent the speaker's actual decision or plan.",
+                "Wherever you listen, take notes (for writing exams)."
+            ]
+        },
+        "510002": {
+            "tips": [
+                "It's advisable to go through the answers before listening to the questions!",
+                "For radio-style questions, the recording often broadcasts weather forecasts or announcements (train, plane, shopping center, lost and found, etc.).",
+                "For radio-style questions, listen carefully to the beginning of the recording to guess the topic of that segment.",
+                "For philosophical story-type questions, you need to grasp the time, place, characters, causes, events, results, and philosophy contained within the story.",
+                "The last sentence of the passage could likely summarize the philosophical essence of the story.",
+                "For problem-solving question types, listen carefully to the beginning of the segment to understand the main overarching issue in the passage.",
+                "By paying attention to connective words (such as 于是, 最后, 到后来, 如此, 原来), listen carefully to passages that show results in the problem-solving question type.",
+                "For philosophical story-type questions, pay attention to turning words such as 但是, 可是, 不过, 而, 却, 实际上, 其实.",
+                "For questions you can't solve, just circle them and move on to read and do a new question!",
+                "Wherever you listen, take notes (for writing exams)."
+            ]
+        },
+        "520001": {
+            "tips": [
+                "Reading visually will be faster than reading aloud.",
+                "When unsure about selecting an answer, we can: Put each answer into the blank, rely on intonation to judge right or wrong.",
+                "Remember to read carefully the surrounding parts of the blank!",
+                "Questions 46-60 mainly test the ability of learners to distinguish words, meanings, and usage of those words.",
+                "Distinguishing real words is based on 'word combinations,' 'meaning,' and 'usage scope.'",
+                "Distinguishing fake words is based on 'usage,' 'combined objects.'",
+                "Read the entire sentence containing the blank, identify the adjective needed to fill in.",
+                "If the answer to be filled is a sentence, determine the logic of the sentence, pay attention to conjunctions, prepositions, etc."
+            ]
+        },
+        "520002": {
+            "tips": [
+                "You should only read the first and last sentences of the passage and the answer choices to save time.",
+                "If reading the first and last sentences of the passage is still not enough to judge the answers, then it's time to reread the entire passage.",
+                "Reading visually will be faster than reading aloud.",
+                "When you see that the answers contain two completely identical subject sentences, most of the answers will go into those two sentences.",
+                "Everyone, be careful not to be deceived by negating words like \"不\" and \"没有\"!",
+                "When you see that the answers contain two completely identical object sentences, most of the answers will go into those two sentences.",
+                "Determine whether the question is testing learners on \"specific content details\" or \"finding the theme of the sentence\".",
+                "Determine whether the question is testing learners on \"specific content details\".",
+                "Some questions are often placed at the beginning or end of the sentence."
+            ]
+        },
+        "520003": {
+            "tips": [
+                "The passage is too long or contains too many new words, so don't panic!",
+                "Students need to clarify the structure and flow of the text.",
+                "Encounter a simple sentence to find the structure, encounter a complex sentence to find the relationship, correlation between two sentences.",
+                "\"Narrative writing\" requires clarity: time, progression, location, outcome, characters, sentiments.",
+                "\"Argumentative writing\" requires clarity in logical thinking sequence: issue - analysis - problem-solving.",
+                "Read through the passage to find the position containing the question content!",
+                "Remember to read carefully the first and last sentences of the paragraphs!",
+                "Everyone be careful not to be deceived by negating words \"不\", \"没有\"!",
+                "Reading visually will be faster than reading aloud.",
+                "\"Everyday content writing\" often deals with fables, historical events, idiomatic stories, philosophical tales.",
+                "Students need to understand and grasp demonstrative pronouns, which could be words, sentences, or paragraphs.",
+                "Students need to understand the content of the sentence based on finding the position of the main components such as: subject, object...",
+                "Sentences containing the corresponding themes of the passages will vary: first sentence, last sentence, finding the summary, synthesis.",
+                "\"Introduction writing\" often deals with general scientific, cultural, and customary topics.",
+                "The difficulty increases, the content is usually divided into 3 parts: \"introduction writing\", \"everyday content writing\", \"scientific-social knowledge writing\"."
+            ]
+        },
+        "530001": {
+            "tips": [
+                "Arrange your sentences into two types: Finding Sentence Components and Special Sentence Types.",
+                "For Finding Sentence Components, we need to arrange in order: Verb - Subject - Object.",
+                "For Special Sentence Types, we need to arrange based on the characteristics of that special sentence, pay attention to the subject-verb relationship.",
+                "In a sentence, the structure 'preposition + object' should come before the verb.",
+                "In a sentence, time and place always come before the action.",
+                "Modal verbs always precede the place.",
+                "When using a duration complement containing a compound verb, the complement will be inserted between the compound verb.",
+                "Particles can come after a word, a phrase, or a sentence.",
+                "For sentences with the word '被', students need to understand: Subject position, verb, object, and negative adverbs.",
+                "For sentences with the word '把', students need to understand: Subject position, verb, object, and negative adverbs.",
+                "For comparative sentences, students need to grasp: The objects being compared, adjectives.",
+                "For sentences with adjuncts, students need to grasp: The position of '让，叫，使，令', the position of pronouns.",
+                "For causative sentences, students need to grasp: Sentence structure, accompanying verbs.",
+                "Do not add or subtract words. Writing more or less will not be scored.",
+                "How to find verbs: Based on adverbs '在，正在', repeated verb forms, auxiliary verbs, complements.",
+                "In a sentence, the main purpose of the object is to serve the noun.",
+                "Adverbs usually come after the verb.",
+                "Adverbs typically come after the subject and before the verb or adjective.",
+                "When encountering figurative sentences, look for: Degree adverbs, adjectives, subjects.",
+                "Compound-complex sentences with independent relationships '... ...，也... ...': ..., also...",
+                "Compound-complex sentences with independent relationships '又... ...，又... ...': both..., and...",
+                "Compound-complex sentences with independent relationships '一边... ...，一边... ...': while..., then...",
+                "Compound-complex sentences with independent relationships '一面... ...，一面... ...': on one hand..., on the other hand...",
+                "Compound-complex sentences with independent relationships '不是... ..., 而是... ...': not only..., but also...",
+                "Compound-complex sentences with independent relationships '既... ...，又... ...': both..., and...",
+                "Compound-complex sentences with consecutive relationships '... ...，就... ...': ..., then...",
+                "Compound-complex sentences with consecutive relationships '... ...，才... ...': ..., only then...",
+                "Compound-complex sentences with consecutive relationships '... ...，又... ...': ..., then...",
+                "Compound-complex sentences with consecutive relationships '... ...，然后... ...': ..., then...",
+                "Compound-complex sentences with consecutive relationships '一... ...，就... ...': once..., then...",
+                "Compound-complex sentences with consecutive relationships '... ...，于是... ...': ..., thus...",
+                "Compound-complex sentences with alternative choices '或者... ...，或者... ...': either..., or...",
+                "Compound-complex sentences with alternative choices '要么... ...，要么... ...': either..., or...",
+                "Compound-complex sentences with alternative choices '是... ...，还是... ...': whether..., or...",
+                "Compound-complex sentences with alternative choices '不是... ...，就是... ...': not so much..., as...",
+                "Compound-complex sentences with alternative choices '与其... ...，不如... ...': rather than..., it's better to...",
+                "Compound-complex sentences with alternative choices '宁可... ...，也、绝不... ...': rather than..., never...",
+                "Compound-complex sentences with progressive relationships '不但、不仅、不光... ...，而且... ...': not only..., but also...",
+                "Compound-complex sentences with progressive relationships '不但... ...，也、还... ...': not only..., but also...",
+                "Compound-complex sentences with progressive relationships '连... ...，也、都... ...何况... ...': even..., let alone...",
+                "Compound-complex sentences with progressive relationships '... ...，甚至... ...': ..., even...",
+                "Main-subordinate sentences with causal relationships '因为... ...，所以... ...': because..., therefore...",
+                "Main-subordinate sentences with causal relationships '由于... ...，所以（因此）... ...': due to..., therefore...",
+                "Main-subordinate sentences with causal relationships '之所以... ...，是因为... ...': the reason why..., is because...",
+                "Main-subordinate sentences with causal relationships '既然... ...，就、那么... ...': since..., then...",
+                "Main-subordinate sentences with conditional relationships '只有... ...，才... ...': only if..., then...",
+                "Main-subordinate sentences with conditional relationships '只要... ...，就... ...': as long as..., then...",
+                "Main-subordinate sentences with conditional relationships '无论... ...，都... ...': regardless of..., all...",
+                "Main-subordinate sentences with conditional relationships '不管... ...，也、都... ...': no matter..., all...",
+                "Main-subordinate sentences with conditional relationships '除非... ...，才... ...': unless..., then...",
+                "Main-subordinate sentences with conditional relationships '即使... ...，也... ...': even if..., still...",
+                "Main-subordinate sentences with hypothetical relationships '如果... ...的话，就... ...': if..., then...",
+                "Main-subordinate sentences with hypothetical relationships '要是... ...，就... ...': if..., then...",
+                "Main-subordinate sentences with hypothetical relationships '假如... ...，那么... ...': suppose..., then...",
+                "Main-subordinate sentences with hypothetical relationships '倘若... ...': if...",
+                "Main-subordinate sentences with transitional relationships '... ...，只是... ...': ..., just...",
+                "Main-subordinate sentences with transitional relationships '... ...，不过... ...': ..., however...",
+                "Main-subordinate sentences with transitional relationships '虽然... ...，但是... ...': although..., but...",
+                "Main-subordinate sentences with transitional relationships '... ...，可是... ...': ..., but...",
+                "Main-subordinate sentences with transitional relationships '... ...，却... ...': ..., yet...",
+                "Main-subordinate sentences with transitional relationships '... ...，然而... ...': ..., however...",
+                "Main-subordinate sentences with transitional relationships '尽管... ...，但是、但、可是、然而... ...': despite..., however...",
+                "Main-subordinate sentences with transitional relationships '固然... ...，也... ...': admittedly..., also...",
+                "Main-subordinate sentences with transitional relationships '就是... ...，也... ...': even if..., still...",
+                "Main-subordinate sentences with transitional relationships '哪怕... ...，也... ...': even if..., still...",
+                "The structure of the '把' sentence: Subject + '把' + noun (object) + verb + other elements.",
+                "Passive sentence structure: Subject + '被、叫、让' + noun (object) + verb + other elements.",
+                "The structure of the durative sentence: Place + verb + '着' + person/object.",
+                "The structure of the durative sentence: Place + '有' + person/object.",
+                "The structure of the durative sentence: Place + verb + durative adjunct + person/object.",
+                "The structure of the durative sentence: Place/noun indicating time + verb + '了' + person/object.",
+                "Comparative sentence: A + '比' + B + comparison result.",
+                "A + 比 + B... = A跟B差不多",
+                "In a comparative sentence, if the comparison result is adjectives, there should not be intensity modifiers like '很', '太', '非常' before it.",
+                "In a comparative sentence, the object of comparison can be abbreviated after the word '比', but not before the word '比'.",
+                "Negative adverbs must be placed before the word '被' in a passive sentence.",
+                "Negative adverbs must be placed before the word '把'.",
+                "In directional adjuncts, the place always precedes '来/去', for example: 买回家来, ...",
+                "For verbs with separable complements, the structure is 'V + 起 + N + 来', for example: 吵起架来, 下起雨来, ...",
+                "Remember the correct order of attributive layers: possessive attributive, demonstrative, quantifier, descriptive (usually adjectives), category.",
+                "The attributive always comes before the head noun.",
+                "Remember the correct order of adverbial layers: time adverbial; scope, frequency, relation, mood adverbial; location, subject describing adverbial of action; spatial, directional; purpose, basis, object; descriptive of action.",
+                "Be careful not to miss or mistype punctuation marks: comma, dash, ellipsis, etc."
+            ]
+        },
+        "530002": {
+            "tips": [
+                "Everyone should write on a clear topic!",
+                "Identify the parts of speech and usage of 5 vocabulary words.",
+                "Don't forget to use all 5 given words!",
+                "You don't have to write the 5 words in the order given in the prompt.",
+                "If you don't know a word, you can predict its part of speech, then write a simple sentence to conclude the passage.",
+                "If you don't know a word, you can predict its part of speech and make a simple sentence!",
+                "For any unknown words, leave them for later!",
+                "The safe writing range is 80-100 characters, everyone.",
+                "Everyone, pay attention to using conjunctions to make the paragraph flow smoothly and logically!",
+                "Make sure not to miss or incorrectly type punctuation marks: commas, periods, everyone.",
+                "At the beginning of a paragraph, don't forget to indent by 2 spaces!",
+                "For machine exams, if you encounter a new word, you can guess and type the word in pinyin!",
+                "If you can't guess the pinyin, you can type using the following trick: type 'u' + the components of the word. For example, the word '哨' will be typed as 'ukouxiao'.",
+                "Take some time to review your work, everyone.",
+                "Try not to make sentences too long, exceeding 20 characters might lead to grammatical errors. In short, 'write long - write wrong - write short'."
+            ]
+        },
+        "530003": {
+            "tips": [
+                "Your writing topic must be related to the picture!",
+                "For pictures with signs, you can briefly describe the sign first and then discuss its significance in daily life.",
+                "For pictures with signs, you can address issues related to the picture, discuss the causes, ways to solve the problem, and the reason for choosing that approach.",
+                "For pictures with objects, you can relate to themes of moral principles in life, hot topics in life, or introduce the effects and personal experiences with the object in the picture.",
+                "For pictures with people, you can write in descriptive essay style, storytelling, introducing knowledge, or arguments.",
+                "The safe writing range is 80-100 characters, everyone.",
+                "Don't forget to add opening and closing sentences!",
+                "Write simply, no need to use complex grammar in long sentences.",
+                "It's great to cleverly add four-character words or idioms to your paragraphs!",
+                "Make sure not to miss or incorrectly type punctuation marks: commas, periods, everyone.",
+                "At the beginning of a paragraph, don't forget to indent by 2 spaces!",
+                "Take some time to review your work, everyone."
+            ]
+        },
+        "review": {
+            "tips": [
+                "Take advantage of adding vocabulary, phrases, four-character idioms, and idioms as much as possible.",
+                "When learning new words, don't just learn the word itself, learn it in the context of forming sentences, you will remember the word better that way.",
+                "When practicing listening exercises at home, you should set the speed to 1.25x.",
+                "For the first time, listen to the entire passage to guess the content.",
+                "For the second time, listen carefully to each sentence, then proceed to repeat, and then go back to review and list the new words encountered.",
+                "When practicing reading sections, diligently review and list all the new words you encounter.",
+                "The more exercises you do, the better.",
+                "Read as many sample essays as possible for reference.",
+                "You should practice various difficult exercises such as those in the Tinh Giảng Tinh Luyện book to be more confident in the exam!",
+                "If you are taking a writing test, make sure to practice writing diligently during your exam preparation!"
+            ]
+        }
+    },
+    "4": {
+        "410001": {
+            "tips": [
+                "Take the opportunity to quickly skim through the answers before listening and identify the main keywords!",
+                "When listening, focus on the main keywords in the answers that you have identified!",
+                "If you don't know how to do a question, just randomly select an answer and then skip it to move on to reading and doing a new question!"
+            ]
+        },
+        "410002": {
+            "tips": [
+                "It's a good idea to quickly skim through the answers first, everyone.",
+                "When listening to this part, remember to focus on information such as names, times, and locations!",
+                "If you don't know how to do a question, just randomly select an answer and then skip it to move on to reading and doing a new question!"
+            ]
+        },
+        "410003": {
+            "tips": [
+                "It's a good idea to quickly skim through the answers first, everyone.",
+                "While listening, take notes of numbers or important information you hear (if taking a writing test)!",
+                "If you don't know how to do a question, just randomly select an answer and then skip it to move on to reading and doing a new question!"
+            ]
+        },
+        "420001": {
+            "tips": [
+                "You don't need to fill in the blanks sequentially from top to bottom, choose the easier and more certain questions first!",
+                "Apply the process of elimination to solve this type of question!"
+            ]
+        },
+        "420002": {
+            "tips": [
+                "First, quickly read through the answers for the article!",
+                "Pay attention to the conjunctions appearing in the sentences to arrange them beforehand!"
+            ]
+        },
+        "420003": {
+            "tips": [
+                "Make sure to carefully read the questions first, then quickly skim through the answers for the questions.",
+                "There's no need to try to read all the details of the passage from start to finish.",
+                "Skim through the passage to find the location containing the content of the question!",
+                "In a sentence, the structure of \"preposition + object\" will come before the verb.",
+                "In a sentence, time and place always come before the action.",
+                "Modal verbs always come before the location.",
+                "Sentences with duration adjuncts without separable verbs will have the adjunct placed between the separable verb.",
+                "Particles can come after a word, a phrase, or a sentence.",
+                "Resultative adjuncts must be placed immediately after the verb.",
+                "The position of a preposition is before pronouns and nouns!",
+                "Complex compound sentences - independent relations \"... ...，也... ...\": ..., also...",
+                "Complex compound sentences - independent relations \"又... ...，又... ...\": both..., and...",
+                "Complex compound sentences - independent relations \"一边... ...，一边... ...\": while..., ...",
+                "Complex compound sentences - independent relations \"一面... ...，一面... ...\": on one hand..., on the other hand...",
+                "Complex compound sentences - independent relations \"不是... ..., 而是... ...\": not only..., but also...",
+                "Complex compound sentences - independent relations \"既... ...，又... ...\": not only..., but also...",
+                "Complex compound sentences - antecedent-consequent relations \"... ...，就... ...\": ..., then...",
+                "Complex compound sentences - antecedent-consequent relations \"... ...，才... ...\": only when..., then...",
+                "Complex compound sentences - antecedent-consequent relations \"... ...，又... ...\": not only..., but also...",
+                "Complex compound sentences - antecedent-consequent relations \"... ...，然后... ...\": ..., then...",
+                "Complex compound sentences - antecedent-consequent relations \"一... ...，就... ...\": as soon as..., then...",
+                "Complex compound sentences - antecedent-consequent relations \"... ...，于是... ...\": ..., therefore...",
+                "Complex compound sentences - alternative relations \"或者... ...，或者... ...\": either..., or...",
+                "Complex compound sentences - alternative relations \"要么... ...，要么... ...\": either..., or...",
+                "Complex compound sentences - alternative relations \"是... ...，还是... ...\": whether..., or...",
+                "Complex compound sentences - alternative relations \"不是... ...，就是... ...\": if not..., then...",
+                "Complex compound sentences - alternative relations \"与其... ...，不如... ...\": rather than..., better...",
+                "Complex compound sentences - alternative relations \"宁可... ...，也、绝不... ...\": would rather..., than...",
+                "Complex compound sentences - additive relations \"不但、不仅、不光... ...，而且... ...\": not only..., but also...",
+                "Complex compound sentences - additive relations \"不但... ...，也、还... ...\": not only..., but also...",
+                "Complex compound sentences - additive relations \"连... ...，也、都... ...何况... ...\": not only..., but even...",
+                "Complex compound sentences - additive relations \"... ...，甚至... ...\": ..., even...",
+                "Complex subordinate sentences - cause-effect relations \"因为... ...，所以... ...\": because..., so...",
+                "Complex subordinate sentences - cause-effect relations \"由于... ...，所以（因此）... ...\": due to..., so...",
+                "Complex subordinate sentences - cause-effect relations \"之所以... ...，是因为... ...\": the reason why..., is because...",
+                "Complex subordinate sentences - cause-effect relations \"既然... ...，就、那么... ...\": since..., then...",
+                "Complex subordinate sentences - conditional relations \"只有... ...，才... ...\": only if..., then...",
+                "Complex subordinate sentences - conditional relations \"只要... ...，就... ...\": as long as..., then...",
+                "Complex subordinate sentences - conditional relations \"无论... ...，都... ...\": regardless of..., still...",
+                "Complex subordinate sentences - conditional relations \"不管... ...，也、都... ...\": no matter..., still...",
+                "Complex subordinate sentences - conditional relations \"除非... ...，才... ...\": unless..., then...",
+                "Complex subordinate sentences - conditional relations \"即使... ...，也... ...\": even if..., still...",
+                "Complex subordinate sentences - hypothetical relations \"如果... ...的话，就... ...\": if..., then...",
+                "Complex subordinate sentences - hypothetical relations \"要是... ...，就... ...\": if..., then...",
+                "Complex subordinate sentences - hypothetical relations \"假如... ...，那么... ...\": suppose that..., then...",
+                "Complex subordinate sentences - hypothetical relations \"倘若... ...\": if...",
+                "Complex subordinate sentences - contrast relations \"... ...，只是... ...\": ..., but only...",
+                "Complex subordinate sentences - contrast relations \"... ...，不过... ...\": ..., but...",
+                "Complex subordinate sentences - contrast relations \"虽然... ...，但是... ...\": although..., but...",
+                "Complex subordinate sentences - contrast relations \"... ...，可是... ...\": ..., however...",
+                "Complex subordinate sentences - contrast relations \"... ...，却... ...\": ..., however...",
+                "Complex subordinate sentences - contrast relations \"... ...，然而... ...\": ..., however...",
+                "Complex subordinate sentences - contrast relations \"尽管... ...，但是、但、可是、然而... ...\": although..., however...",
+                "Complex subordinate sentences - contrast relations \"固然... ...，也... ...\": although..., also...",
+                "Complex subordinate sentences - contrast relations \"就是... ...，也... ...\": even if..., still...",
+                "Complex subordinate sentences - contrast relations \"哪怕... ...，也... ...\": even if..., still...",
+                "The structure of the sentence with \"把\": Subject + \"把\" + Object (direct object) + Verb + Following element.",
+                "The structure of the passive sentence: Subject + \"被、叫、让\" + Object (direct object) + Verb + Other element.",
+                "The structure of the progressive sentence: Place + Verb + \"着\" + Person/object.",
+                "The structure of the progressive sentence: Place + \"有\" + Person/object.",
+                "The structure of the progressive sentence: Place + Verb + Trend adjunct + Person/object.",
+                "The structure of the progressive sentence: Place/noun indicating time + Verb + \"了\" + Person/object.",
+                "Comparative sentence: A + \"比\" + B + comparative result.",
+                "A + 比 + B... = A跟B差不多",
+                "Comparative inferior sentence: A + 没有 + B + (这么/那么) + comparative result.",
+                "A + 不如 + B =A没有B好",
+                "Equal comparison sentence: A + 跟 + B + 一样 + (specific comparison element)",
+                "Negation adverbs must be placed before the word \"被\" in passive sentences.",
+                "Negation adverbs must be placed before the word \"把\".",
+                "In trend adjuncts, the location always comes before \"来/去\", for example: 买回家来, ...",
+                "For separable verb cases, we have the structure \"V + 起 + N + 来\", for example: 吵起架来, 下起雨来, ...",
+                "Remember the correct order of attributive layers: attributive expressing possession, demonstrative, quantity, description (usually adjectives), classification.",
+                "Attributives always come before the central word!",
+                "Remember the correct order of adverbial elements: adverb of time; scope, frequency, relation, mood; location, adverb describing the subject of the action; spatial, directional adverbs; purpose, basis, object; description of actions."
+            ]
+        },
+        "430001": {
+            "tips": [
+                "The whole family can use the verb as the center to arrange the remaining components, you know!",
+                "Please be careful not to miss or type incorrectly punctuation marks like commas, quotation marks, or periods, everyone in the family."
+            ]
+        },
+        "430002": {
+            "tips": [
+                "Keep your sentences simple and grammatically correct, no need to be too fancy.",
+                "Your sentences must contain the given words, okay?",
+                "Please be careful not to miss or type incorrectly punctuation marks like commas, quotation marks, or periods, everyone.",
+                "If you don't know a word, you can predict its part of speech and form a simple sentence.",
+                "Use \"他\" or \"她\" appropriately according to the gender of the person in the picture.",
+                "For machine tests, if you encounter new words, you can guess and type the word according to pinyin.",
+                "If you can't guess the pinyin, you can type using the following trick: type u + components in the word. For example, the word \"哨\" will be typed as \"ukouxiao\".",
+                "In a sentence, the structure of \"preposition + object\" will come before the verb.",
+                "In a sentence, time and place always come before the action.",
+                "Modal verbs always come before the location.",
+                "Sentences with duration adjuncts without separable verbs will have the adjunct placed between the separable verb.",
+                "Particles can come after a word, a phrase, or a sentence.",
+                "Resultative adjuncts must be placed immediately after the verb.",
+                "The position of a preposition is before pronouns and nouns!",
+                "Complex compound sentences - independent relations \"... ...，也... ...\": ..., also...",
+                "Complex compound sentences - independent relations \"又... ...，又... ...\": both..., and...",
+                "Complex compound sentences - independent relations \"一边... ...，一边... ...\": while..., ...",
+                "Complex compound sentences - independent relations \"一面... ...，一面... ...\": on one hand..., on the other hand...",
+                "Complex compound sentences - independent relations \"不是... ..., 而是... ...\": not only..., but also...",
+                "Complex compound sentences - independent relations \"既... ...，又... ...\": not only..., but also...",
+                "Complex compound sentences - antecedent-consequent relations \"... ...，就... ...\": ..., then...",
+                "Complex compound sentences - antecedent-consequent relations \"... ...，才... ...\": only when..., then...",
+                "Complex compound sentences - antecedent-consequent relations \"... ...，又... ...\": not only..., but also...",
+                "Complex compound sentences - antecedent-consequent relations \"... ...，然后... ...\": ..., then...",
+                "Complex compound sentences - antecedent-consequent relations \"一... ...，就... ...\": as soon as..., then...",
+                "Complex compound sentences - antecedent-consequent relations \"... ...，于是... ...\": ..., therefore...",
+                "Complex compound sentences - alternative relations \"或者... ...，或者... ...\": either..., or...",
+                "Complex compound sentences - alternative relations \"要么... ...，要么... ...\": either..., or...",
+                "Complex compound sentences - alternative relations \"是... ...，还是... ...\": whether..., or...",
+                "Complex compound sentences - alternative relations \"不是... ...，就是... ...\": if not..., then...",
+                "Complex compound sentences - alternative relations \"与其... ...，不如... ...\": rather than..., better...",
+                "Complex compound sentences - alternative relations \"宁可... ...，也、绝不... ...\": would rather..., than...",
+                "Complex compound sentences - additive relations \"不但、不仅、不光... ...，而且... ...\": not only..., but also...",
+                "Complex compound sentences - additive relations \"不但... ...，也、还... ...\": not only..., but also...",
+                "Complex compound sentences - additive relations \"连... ...，也、都... ...何况... ...\": not only..., but even...",
+                "Complex compound sentences - additive relations \"... ...，甚至... ...\": ..., even...",
+                "Complex subordinate sentences - cause-effect relations \"因为... ...，所以... ...\": because..., so...",
+                "Complex subordinate sentences - cause-effect relations \"由于... ...，所以（因此）... ...\": due to..., so...",
+                "Complex subordinate sentences - cause-effect relations \"之所以... ...，是因为... ...\": the reason why..., is because...",
+                "Complex subordinate sentences - cause-effect relations \"既然... ...，就、那么... ...\": since..., then...",
+                "Complex subordinate sentences - conditional relations \"只有... ...，才... ...\": only if..., then...",
+                "Complex subordinate sentences - conditional relations \"只要... ...，就... ...\": as long as..., then...",
+                "Complex subordinate sentences - conditional relations \"无论... ...，都... ...\": regardless of..., still...",
+                "Complex subordinate sentences - conditional relations \"不管... ...，也、都... ...\": no matter..., still...",
+                "Complex subordinate sentences - conditional relations \"除非... ...，才... ...\": unless..., then...",
+                "Complex subordinate sentences - conditional relations \"即使... ...，也... ...\": even if..., still...",
+                "Complex subordinate sentences - hypothetical relations \"如果... ...的话，就... ...\": if..., then...",
+                "Complex subordinate sentences - hypothetical relations \"要是... ...，就... ...\": if..., then...",
+                "Complex subordinate sentences - hypothetical relations \"假如... ...，那么... ...\": suppose that..., then...",
+                "Complex subordinate sentences - hypothetical relations \"倘若... ...\": if...",
+                "Complex subordinate sentences - contrast relations \"... ...，只是... ...\": ..., but only...",
+                "Complex subordinate sentences - contrast relations \"... ...，不过... ...\": ..., but...",
+                "Complex subordinate sentences - contrast relations \"虽然... ...，但是... ...\": although..., but...",
+                "Complex subordinate sentences - contrast relations \"... ...，可是... ...\": ..., however...",
+                "Complex subordinate sentences - contrast relations \"... ...，却... ...\": ..., however...",
+                "Complex subordinate sentences - contrast relations \"... ...，然而... ...\": ..., however...",
+                "Complex subordinate sentences - contrast relations \"尽管... ...，但是、但、可是、然而... ...\": although..., however...",
+                "Complex subordinate sentences - contrast relations \"固然... ...，也... ...\": although..., also...",
+                "Complex subordinate sentences - contrast relations \"就是... ...，也... ...\": even if..., still...",
+                "Complex subordinate sentences - contrast relations \"哪怕... ...，也... ...\": even if..., still...",
+                "The structure of the sentence with \"把\": Subject + \"把\" + Object (direct object) + Verb + Following element.",
+                "The structure of the passive sentence: Subject + \"被、叫、让\" + Object (direct object) + Verb + Other element.",
+                "The structure of the progressive sentence: Place + Verb + \"着\" + Person/object.",
+                "The structure of the progressive sentence: Place + \"有\" + Person/object.",
+                "The structure of the progressive sentence: Place + Verb + Trend adjunct + Person/object.",
+                "The structure of the progressive sentence: Place/noun indicating time + Verb + \"了\" + Person/object.",
+                "Comparative sentence: A + \"比\" + B + comparative result.",
+                "A + 比 + B... = A跟B差不多",
+                "Comparative inferior sentence: A + 没有 + B + (这么/那么) + comparative result.",
+                "A + 不如 + B =A没有B好",
+                "Equal comparison sentence: A + 跟 + B + 一样 + (specific comparison element)",
+                "Negation adverbs must be placed before the word \"被\" in passive sentences.",
+                "Negation adverbs must be placed before the word \"把\".",
+                "In trend adjuncts, the location always comes before \"来/去\", for example: 买回家来, ...",
+                "For separable verb cases, we have the structure \"V + 起 + N + 来\", for example: 吵起架来, 下起雨来, ...",
+                "Remember the correct order of attributive layers: attributive expressing possession, demonstrative, quantity, description (usually adjectives), classification.",
+                "Attributives always come before the central word!",
+                "Remember the correct order of adverbial elements: adverb of time; scope, frequency, relation, mood; location, adverb describing the subject of the action; spatial, directional adverbs; purpose, basis, object; description of actions."
+            ]
+        }
+    },
+    "3": {
+        "310001": {
+            "tips": [
+                "Make sure to observe the picture before listening!"
+            ]
+        },
+        "310002": {
+            "tips": [
+                "Take a quick look at the answers before listening and identify the keywords!",
+                "When listening, focus on the keywords in the answers you have identified!",
+                "If you hear a question twice and still don't know the answer, just randomly select an answer and move on to read and answer a new question!"
+            ]
+        },
+        "310003": {
+            "tips": [
+                "Take a quick look at the answers before listening, everyone.",
+                "If you hear a question twice and still don't know the answer, just randomly select an answer and move on to read and answer a new question!"
+            ]
+        },
+        "310004": {
+            "tips": [
+                "Take a quick look at the answers before listening, everyone.",
+                "While listening, jot down any numbers or important information you hear (if it's a written test)!",
+                "If you hear a question twice and still don't know the answer, just randomly select an answer and move on to read and answer a new question!"
+            ]
+        },
+        "320001": {
+            "tips": [
+                "Read all 5 questions above first, then go down to answer each question below, it'll be faster!"
+            ]
+        },
+        "320002": {
+            "tips": [
+                "No need to fill in sequentially from top to bottom, choose easier and certain questions first!",
+                "Apply the process of elimination to answer this type of question!",
+                "Remember to eliminate the answer choices provided in the example part!"
+            ]
+        },
+        "320003": {
+            "tips": [
+                "Read the questions carefully first, then skim through the answer choices for the question.",
+                "Skim the passage to find the location containing the content of the question!"
+            ]
+        },
+        "330001": {
+            "tips": [
+                "The whole family can use the verb as the center to arrange the remaining components, you know!",
+                "Adjectives always come before the central noun of the sentence.",
+                "Adverbs usually come before the verb.",
+                "Complements often come after the verb.",
+                "Objects are usually nouns or pronouns and come after the verb or preposition.",
+                "Please be careful not to miss or type incorrectly punctuation marks like commas, quotation marks, or periods, everyone."
+            ]
+        },
+        "330002": {
+            "tips": [
+                "For machine tests, if you encounter new words, you can guess and type the word according to pinyin.",
+                "If you can't guess the pinyin, you can type using the following trick: type u + components in the word. For example, the word \"哨\" will be typed as \"ukouxiao\"."
+            ]
+        }
+    }
+}

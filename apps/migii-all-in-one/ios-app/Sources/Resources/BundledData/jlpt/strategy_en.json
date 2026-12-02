@@ -1,0 +1,96 @@
+[
+  {
+    "type": "before",
+    "tips": [
+      {
+        "title": "Taking your time to review before the exam day.",
+        "tip": "Whether you've reviewed many times or haven't studied at all, you had better go through your books at least once before the exam day, or even right before the exam.\nWhen the exam comes close, the more knowledge you can retain, the better it is because it might just come up on your test."
+      },
+      {
+        "title": "Getting sufficient sleep before the exam day",
+        "tip": "It is crucial for you to sleep well in order that your physical and mental health is in the best condition.\nAn adequate sleep helps you improve concentration and reflection during the exam."
+      },
+      {
+        "title": "Charging sufficient power to stay alert",
+        "tip": "Before the exam, you need to take in enough energy to maintain alertness.\nYou can also have an energy drink before the test, but do not overuse as it may harm your health. "
+        
+      },
+      {
+        "title": "Taking a watch with you",
+        "tip": "You need to bring a watch (mechanical only, not a smartwatch) into the exam room to manage your time effectively."
+      },
+      {
+        "title": "Powering off your phone or leaving it at home",
+        "tip": "Turning your phone off completely, but leaving it at home is the best option. A few alarms still go off even though the phones are turned off, which may cause disturbances or violate exam regulations. "
+        
+      }
+    ]
+  },
+  {
+    "type": "during",
+    "tips": [
+      {
+        "title": "Allocating your time wisely",
+        "tip": "You have to distribute your time appropriately among sections: Kanji - vocabulary, grammar, reading comprehension, and listening comprehension, and try to stick to the plan.\nDo not spend too much time on one certain part and have no time for others."
+      },
+      {
+        "title": "Consistently staying alert.",
+        "tip": "Although intense concentration can cause physical fatigue, you still need to maintain alertness to avoid negative impact on your performance."
+      },
+      {
+        "title": "Solving the questions you’re confident about first.",
+        "tip": "You should answer easy questions you’re confident about first to secure points.\nDo not spend too much time on difficult questions; save them for later after completing the easier ones."
+        
+      },
+      {
+        "title": "Exclusion method",
+        "tip": "When you're unsure about your answer, you can use exclusion method to cross out unreasonable ones. Then you need to stay focus on the others to find out the correct answer."
+      },
+      {
+        "title": "Completing the Kanji - vocabulary section quickly",
+        "tip": "If you have a great grasp of knowledge, you may not need to read the whole sentence, just look at the answers and you can determine the correct one.\nQuickly completing similar questions to save time for other parts."
+      },
+      {
+        "title": "Giving priority to Reading comprehension in the grammar - Reading section",
+        "tip": "You ought to do the reading comprehension in advanced, then spend the last 25 - 30 minutes on grammar."
+      },
+      {
+        "title": "Priority in Reading comprehension",
+        "tip": "Do the information retrieval first.\nThen the short text, the long text, and the medium one."
+      },
+      {
+        "title": "Reading comprehension strategies",
+        "tip": "You need to read the whole questions first and underline keywords.\nThen you find the information that matches the questions in the passage.\nWith short texts, pay attention to the first or last sentence; with medium and long texts, pay attention to sentences with the structure \"many people may think that... but in fact...\"."
+      },
+      {
+        "title": "Previewing the listening section if possible",
+        "tip": "When a \"legal\" opportunity comes, glimpse the listening section for preparation.\nMany questions in the listening section include images, so a quick glance can help you recall related vocabulary or keywords.\nNote that this room's rules should be adhered to, do not \"treat\" without permission."
+      },
+      {
+        "title": "Listening Comprehension Strategies",
+        "tip": "Concentrate fully and ignore unchangeable distractions.\nBeware of \"traps\" in the questions, do not choose an answer just because it similar to what you heard."
+      },
+      {
+        "title": "Accurate and quick note-taking in Listening section",
+        "tip": "Take notes in any languages (Vietnamese, English, Japanese...) as long as you write quickly and understand when looking back."
+      },
+      {
+        "title": "Rather kill mistakenly than to miss an enemy",
+        "tip": "Fill in the answer as you go, double-check to see if you have filled in the correct circle.\nIf you are unsure, choose the most \"suspicious\" answer or choose randomly, do not leave it blank."
+      },
+      {
+        "title": "Don't forget double-check",
+        "tip": "Try to complete your exam 5 minutes before the end of the session.\nTake the time to check your answers, see if you have circled them all, if there are any mistakes or if you need to correct any answers."
+      }
+    ]
+  },
+  {
+    "type": "after",
+    "tips": [
+      {
+        "title": "Stay healthy and let your hair down after the exam",
+        "tip": "Intense concentration can make you feel fatigued, so you should take a rest and chill out to get recovery after the exam."
+      }
+    ]
+  }
+]

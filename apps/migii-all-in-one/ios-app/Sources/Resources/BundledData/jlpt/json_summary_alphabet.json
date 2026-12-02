@@ -1,0 +1,410 @@
+[
+  {
+    "stt": 1,
+    "text_ques": "あ",
+    "kana_ques": "ア",
+    "romaji_ques": "a",
+    "url_audio": "",
+    "row": "1"
+  },
+  {
+    "stt": 2,
+    "text_ques": "い",
+    "kana_ques": "イ",
+    "romaji_ques": "i",
+    "url_audio": "",
+    "row": "1"
+  },
+  {
+    "stt": 3,
+    "text_ques": "う",
+    "kana_ques": "ウ",
+    "romaji_ques": "u",
+    "url_audio": "",
+    "row": "1"
+  },
+  {
+    "stt": 4,
+    "text_ques": "え",
+    "kana_ques": "エ",
+    "romaji_ques": "e",
+    "url_audio": "",
+    "row": "1"
+  },
+  {
+    "stt": 5,
+    "text_ques": "お",
+    "kana_ques": "オ",
+    "romaji_ques": "o",
+    "url_audio": "",
+    "row": "1"
+  },
+  {
+    "stt": 6,
+    "text_ques": "か",
+    "kana_ques": "カ",
+    "romaji_ques": "ka",
+    "url_audio": "",
+    "row": "2"
+  },
+  {
+    "stt": 7,
+    "text_ques": "き",
+    "kana_ques": "キ",
+    "romaji_ques": "ki",
+    "url_audio": "",
+    "row": "2"
+  },
+  {
+    "stt": 8,
+    "text_ques": "く",
+    "kana_ques": "ク",
+    "romaji_ques": "ku",
+    "url_audio": "",
+    "row": "2"
+  },
+  {
+    "stt": 9,
+    "text_ques": "け",
+    "kana_ques": "ケ",
+    "romaji_ques": "ke",
+    "url_audio": "",
+    "row": "2"
+  },
+  {
+    "stt": 10,
+    "text_ques": "こ",
+    "kana_ques": "コ",
+    "romaji_ques": "ko",
+    "url_audio": "",
+    "row": "2"
+  },
+  {
+    "stt": 11,
+    "text_ques": "さ",
+    "kana_ques": "サ",
+    "romaji_ques": "sa",
+    "url_audio": "",
+    "row": "3"
+  },
+  {
+    "stt": 12,
+    "text_ques": "し",
+    "kana_ques": "シ",
+    "romaji_ques": "shi",
+    "url_audio": "",
+    "row": "3"
+  },
+  {
+    "stt": 13,
+    "text_ques": "す",
+    "kana_ques": "ス",
+    "romaji_ques": "su",
+    "url_audio": "",
+    "row": "3"
+  },
+  {
+    "stt": 14,
+    "text_ques": "せ",
+    "kana_ques": "セ",
+    "romaji_ques": "se",
+    "url_audio": "",
+    "row": "3"
+  },
+  {
+    "stt": 15,
+    "text_ques": "そ",
+    "kana_ques": "ソ",
+    "romaji_ques": "so",
+    "url_audio": "",
+    "row": "3"
+  },
+  {
+    "stt": 16,
+    "text_ques": "た",
+    "kana_ques": "タ",
+    "romaji_ques": "ta",
+    "url_audio": "",
+    "row": "4"
+  },
+  {
+    "stt": 17,
+    "text_ques": "ち",
+    "kana_ques": "チ",
+    "romaji_ques": "chi",
+    "url_audio": "",
+    "row": "4"
+  },
+  {
+    "stt": 18,
+    "text_ques": "つ",
+    "kana_ques": "ツ",
+    "romaji_ques": "tsu",
+    "url_audio": "",
+    "row": "4"
+  },
+  {
+    "stt": 19,
+    "text_ques": "て",
+    "kana_ques": "テ",
+    "romaji_ques": "te",
+    "url_audio": "",
+    "row": "4"
+  },
+  {
+    "stt": 20,
+    "text_ques": "と",
+    "kana_ques": "ト",
+    "romaji_ques": "to",
+    "url_audio": "",
+    "row": "4"
+  },
+  {
+    "stt": 21,
+    "text_ques": "な",
+    "kana_ques": "ナ",
+    "romaji_ques": "na",
+    "url_audio": "",
+    "row": "5"
+  },
+  {
+    "stt": 22,
+    "text_ques": "に",
+    "kana_ques": "ニ",
+    "romaji_ques": "ni",
+    "url_audio": "",
+    "row": "5"
+  },
+  {
+    "stt": 23,
+    "text_ques": "ぬ",
+    "kana_ques": "ヌ",
+    "romaji_ques": "nu",
+    "url_audio": "",
+    "row": "5"
+  },
+  {
+    "stt": 24,
+    "text_ques": "ね",
+    "kana_ques": "ネ",
+    "romaji_ques": "ne",
+    "url_audio": "",
+    "row": "5"
+  },
+  {
+    "stt": 25,
+    "text_ques": "の",
+    "kana_ques": "ノ",
+    "romaji_ques": "no",
+    "url_audio": "",
+    "row": "5"
+  },
+  {
+    "stt": 26,
+    "text_ques": "は",
+    "kana_ques": "ハ",
+    "romaji_ques": "ha",
+    "url_audio": "",
+    "row": "6"
+  },
+  {
+    "stt": 27,
+    "text_ques": "ひ",
+    "kana_ques": "ヒ",
+    "romaji_ques": "hi",
+    "url_audio": "",
+    "row": "6"
+  },
+  {
+    "stt": 28,
+    "text_ques": "ふ",
+    "kana_ques": "フ",
+    "romaji_ques": "fu",
+    "url_audio": "",
+    "row": "6"
+  },
+  {
+    "stt": 29,
+    "text_ques": "へ",
+    "kana_ques": "ヘ",
+    "romaji_ques": "he",
+    "url_audio": "",
+    "row": "6"
+  },
+  {
+    "stt": 30,
+    "text_ques": "ほ",
+    "kana_ques": "ホ",
+    "romaji_ques": "ho",
+    "url_audio": "",
+    "row": "6"
+  },
+  {
+    "stt": 31,
+    "text_ques": "ま",
+    "kana_ques": "マ",
+    "romaji_ques": "ma",
+    "url_audio": "",
+    "row": "7"
+  },
+  {
+    "stt": 32,
+    "text_ques": "み",
+    "kana_ques": "ミ",
+    "romaji_ques": "mi",
+    "url_audio": "",
+    "row": "7"
+  },
+  {
+    "stt": 33,
+    "text_ques": "む",
+    "kana_ques": "ム",
+    "romaji_ques": "mu",
+    "url_audio": "",
+    "row": "7"
+  },
+  {
+    "stt": 34,
+    "text_ques": "め",
+    "kana_ques": "メ",
+    "romaji_ques": "me",
+    "url_audio": "",
+    "row": "7"
+  },
+  {
+    "stt": 35,
+    "text_ques": "も",
+    "kana_ques": "モ",
+    "romaji_ques": "mo",
+    "url_audio": "",
+    "row": "7"
+  },
+  {
+    "stt": 36,
+    "text_ques": "や",
+    "kana_ques": "ヤ",
+    "romaji_ques": "ya",
+    "url_audio": "",
+    "row": "8"
+  },
+  {
+    "stt": 37,
+    "text_ques": "",
+    "kana_ques": "",
+    "romaji_ques": "",
+    "url_audio": "",
+    "row": "8"
+  },
+  {
+    "stt": 38,
+    "text_ques": "ゆ",
+    "kana_ques": "ユ",
+    "romaji_ques": "yu",
+    "url_audio": "",
+    "row": "8"
+  },
+  {
+    "stt": 39,
+    "text_ques": "",
+    "kana_ques": "",
+    "romaji_ques": "",
+    "url_audio": "",
+    "row": "8"
+  },
+  {
+    "stt": 40,
+    "text_ques": "よ",
+    "kana_ques": "ヨ",
+    "romaji_ques": "yo",
+    "url_audio": "",
+    "row": "8"
+  },
+  {
+    "stt": 41,
+    "text_ques": "ら",
+    "kana_ques": "ラ",
+    "romaji_ques": "ra",
+    "url_audio": "",
+    "row": "9"
+  },
+  {
+    "stt": 42,
+    "text_ques": "り",
+    "kana_ques": "リ",
+    "romaji_ques": "ri",
+    "url_audio": "",
+    "row": "9"
+  },
+  {
+    "stt": 43,
+    "text_ques": "る",
+    "kana_ques": "ル",
+    "romaji_ques": "ru",
+    "url_audio": "",
+    "row": "9"
+  },
+  {
+    "stt": 44,
+    "text_ques": "れ",
+    "kana_ques": "レ",
+    "romaji_ques": "re",
+    "url_audio": "",
+    "row": "9"
+  },
+  {
+    "stt": 45,
+    "text_ques": "ろ",
+    "kana_ques": "ロ",
+    "romaji_ques": "ro",
+    "url_audio": "",
+    "row": "9"
+  },
+  {
+    "stt": 46,
+    "text_ques": "わ",
+    "kana_ques": "ワ",
+    "romaji_ques": "wa",
+    "url_audio": "",
+    "row": "10"
+  },
+  {
+    "stt": 47,
+    "text_ques": "",
+    "kana_ques": "",
+    "romaji_ques": "",
+    "url_audio": "",
+    "row": "10"
+  },
+  {
+    "stt": 48,
+    "text_ques": "",
+    "kana_ques": "",
+    "romaji_ques": "",
+    "url_audio": "",
+    "row": "10"
+  },
+  {
+    "stt": 49,
+    "text_ques": "",
+    "kana_ques": "",
+    "romaji_ques": "",
+    "url_audio": "",
+    "row": "10"
+  },
+  {
+    "stt": 50,
+    "text_ques": "を",
+    "kana_ques": "ヲ",
+    "romaji_ques": "wo",
+    "url_audio": "",
+    "row": "10"
+  },
+  {
+    "stt": 51,
+    "text_ques": "ん",
+    "kana_ques": "ン",
+    "romaji_ques": "n",
+    "url_audio": "",
+    "row": "11"
+  }
+]

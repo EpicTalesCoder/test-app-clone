@@ -1,0 +1,135 @@
+{
+    "N1": {
+        "Vocabulary": [
+            "Kanji reading",
+            "Paraphrases",
+            "Contextually-defined expressions",
+            "Usage"
+        ],
+        "Grammar": [
+            "Grammar form",
+            "Sentence composition",
+            "Text grammar"
+        ],
+        "Read": [
+            "Short passages",
+            "Mid-size passages",
+            "Long passages",
+            "Reading comprehension",
+            "Thematic comprehension",
+            "Information retrieval"
+        ],
+        "Listen": [
+            "Task-based comprehension", 
+            "Comprehension of key points",
+            "Comprehension of general outline",
+            "Quick response",
+            "Listening comprehension"
+        ]
+    },
+    "N2": {
+        "Vocabulary": [
+            "Kanji reading",
+            "Orthography",
+            "Word formation",
+            "Paraphrases",
+            "Contextually-defined expressions",
+            "Usage"
+        ],
+        "Grammar": [
+            "Grammar form",
+            "Sentence composition",
+            "Text grammar"
+        ],
+        "Read": [
+            "Short passages",
+            "Mid-size passages",
+            "Reading comprehension",
+            "Thematic comprehension",
+            "Information retrieval"
+        ],
+        "Listen": [
+            "Task-based comprehension",
+            "Comprehension of key points",
+            "Comprehension of general outline",
+            "Quick response",
+            "Listening comprehension"
+        ]
+    },
+    "N3": {
+        "Vocabulary": [
+            "Kanji reading",
+            "Orthography",
+            "Paraphrases",
+            "Contextually-defined expressions",
+            "Usage"
+        ],
+        "Grammar": [
+            "Grammar form",
+            "Sentence composition",
+            "Text grammar"
+        ],
+        "Read": [
+            "Short passages",
+            "Mid-size passages",
+            "Long passages",
+            "Information retrieval"
+        ],
+        "Listen": [
+            "Task-based comprehension",
+            "Comprehension of key points",
+            "Comprehension of general outline",
+            "Verbal expressions",
+            "Quick response"
+        ]
+    },
+    "N4": {
+        "Vocabulary": [
+            "Kanji reading",
+            "Orthography",
+            "Paraphrases",
+            "Contextually-defined expressions",
+            "Usage"
+        ],
+        "Grammar": [
+            "Grammar form",
+            "Sentence composition",
+            "Text grammar"
+        ],
+        "Read": [
+            "Short passages",
+            "Mid-size passages",
+            "Information retrieval"
+        ],
+        "Listen": [
+            "Task-based comprehension",
+            "Comprehension of key points",
+            "Verbal expressions",
+            "Quick response"
+        ]
+    },
+    "N5": {
+        "Vocabulary": [
+            "Kanji reading",
+            "Orthography",
+            "Paraphrases",
+            "Contextually-defined expressions"
+        ],
+        "Grammar": [
+            "Grammar form",
+            "Sentence composition",
+            "Text grammar"
+        ],
+        "Read": [
+            "Short passages",
+            "Mid-size passages",
+            "Information retrieval"
+        ],
+        "Listen": [
+            "Task-based comprehension",
+            "Comprehension of key points",
+            "Verbal expressions",
+            "Quick response"
+        ]
+    }
+}

@@ -1,0 +1,155 @@
+[
+  {
+    "type": "Vocabulary",
+    "general_tips": [],
+    "private_tips": [
+      {
+        "kind": "Cách đọc kanji",
+        "tips": [
+          "Kanji có âm Hán Việt tận cùng là ~NG, ~NH thì hay có trường âm\nVí dụ: Trung Quốc 中国―ちゅうごく、Thanh niên 青年―せいねん. Do đó trong quá trình học Kanji việc nhớ được âm Hán Việt của Kanji cũng hết sức quan trọng.\nNgoài ra cũng có một số trường hợp đặc biệt thì không còn cách nào khác là học thuộc lòng các bạn nha.",
+          "Một lưu ý nhỏ với âm đục\nChữ Hán bắt đầu hàng「は」, khi đứng sau chữ Hán kết thúc bằng âm 「つ」 thì 「つ」 sẽ biến thành「っ」, âm hàng 「は」 sẽ biến thành âm hàng 「ぱ」.\nVí dụ “lập pháp” - 立(りつ)＋法(ほう) -りっぽう、“ngày tháng” - 月(がつ)＋日(ひ) - がっぴ",
+          "Mẹo nhỏ về phần âm ngắt đó\nNếu âm sau cùng của chữ Hán thứ nhất là 「く」, chữ đầu tiên của chữ Hán thứ hai thuộc hàng 「か」thì 「く」sẽ biến thành âm「っ」nhỏ. \nVí dụ “trường học” - 学(がく)＋校(こう) - がっこう、“quốc gia” - 国(こく)＋家(か) -こっか"
+        ]
+      },
+      {
+        "kind": "Cách viết từ",
+        "tips": [
+          "Bạn nghĩ là sẽ có Mẹo ư, không có đâu, bất ngờ chưa.\nPhần này chỉ có chăm chỉ đi học lý thuyết thôi ạ hihi"
+        ]
+      },
+      {
+        "kind": "Hình thành từ",
+        "tips": [
+          "Mondai 3 là mondai dạng bài khá khó, thường là những cụm danh từ, cụm động từ ghép và khi không biết nghĩa thì thực sự rất khó để làm được. \nBạn hãy tận dụng tối đa lượng từ vựng của mình để phân tích những từ đơn nằm trong từ ghép đó để đoán. "
+        ]
+      },
+      {
+        "kind": "Điền từ theo văn cảnh",
+        "tips": [
+          "<b>Chú ý những cụm từ ghép hay những từ hay đi với nhau nhé</b>\nVì bài yêu cầu bạn phải hiểu nghĩa của câu mới làm được nên trong quá trình học từ mới, bạn hãy đặt câu cho từ đó thì sẽ dễ nhớ và nhớ từ lâu hơn đó.",
+          "<b>Lưu ý một vài từ vựng đi theo cụm </b>\nVí dụ như 電話をかけます (gọi điện thoại)、会社をやめます(nghỉ việc)、役に立ちます(giúp ích) … để gặp trong bài thi không bị phân vân khi không biết chọn đáp án nào."
+        ]
+      },
+      {
+        "kind": "Thay đổi cách nói",
+        "tips": [
+          "<b>Chú ý một vài cách diễn đạt khác nhau mà có cùng ý nghĩa</b> \nVí dụ như cách nói trực tiếp - gián tiếp, mẫu câu với 「あげます、もらいます、くれます」,… Hay chú ý đến các từ, cụm từ khác nhau mà diễn đạt cùng một ý nghĩa.",
+          "<b>Lưu ý các từ vốn đồng nghĩa với nhau </b>\nĐể khi nhìn thấy từ gạch chân là chọn ngay được đáp án không cần đọc cả câu (điều này bạn phải ghi nhớ trong quá trình học từ mới, hãy xem phần Chi tiết từ trong phần Lý thuyết của Migii để nắm được cả từ đồng nghĩa và trái nghĩa). \nNhưng với những từ mang nhiều nghĩa (tùy vào từng văn cảnh mà ý nghĩa của từ mang nghĩa khác) bạn cần đọc hiểu nghĩa của cả câu."
+        ]
+      },
+      {
+        "kind": "Ứng dụng từ",
+        "tips": [
+          "<b>Nắm được ý nghĩa của từ đôi khi là chưa đủ </b>\nĐó là chưa kể đến việc nếu không biết được ý nghĩa của từ, thì đến cả việc … đoán mò cũng khá khó.\nVậy nên ở phần này bạn có thể đọc các đáp án và thử tìm từ khác với từ gạch chân, thay thế vào câu văn xem có phù hợp không, nếu có từ khác phù hợp thì đáp án đó có thể là đáp án sai đấy, vì câu đúng khó có thể tìm được từ thay thế."
+        ]
+      }
+    ]
+  },
+  {
+    "type": "Grammar",
+    "general_tips": [],
+    "private_tips": [
+      {
+        "kind": "Lựa chọn ngữ pháp",
+        "tips": [
+          "<b>Tìm và xác định mẫu ngữ pháp được sử dụng trong câu hỏi. </b>\nChú ý xem mẫu ngữ pháp đó được kết hợp với các loại từ (danh từ, động từ, tính từ, phó từ…) như thế nào. \nVới cách làm này, có những câu hỏi bạn không cần đọc và hiểu nghĩa cả câu vẫn có thể chọn được đáp án đúng.\n\nVí dụ:\n私(わたし)はてんぷらを（　　）たいです。\n1．食(た)べる       ２．食(た)べて     ３． 食(た)べ        ４．食(た)べます\nTa thấy trong câu có 「たい」, nhớ đến cấu trúc Vますたい (muốn ~) và sẽ tìm được luôn đáp án đúng là ３． 食(た)べ  mà không phải đọc hết cả câu.\n\n<b>Ngoài ra, hãy chú ý đến 1 số thông tin sau:</b>\n1. Xác định xem câu trả lời là mang nghĩa Phủ định hay Khẳng định\n2. Với những câu lựa chọn kính ngữ: chú ý những từ trong câu có mang sắc thái kính ngữ, trang trọng hay không?\n3. Câu chọn động từ bị động/chủ động: chú ý các trợ từ, chủ ngữ để xác định rõ động từ…\n\n* Lưu ý: Mẹo nghe nguy hiểm vậy thôi nhưng đừng quên là vẫn phải học hết ngữ pháp mới làm được bạn nhé hihi."
+        ]
+      },
+      {
+        "kind": "Lắp ghép câu",
+        "tips": [
+          "<b>Căn cứ quan trọng nhất </b>\nđể bạn sắp xếp đúng thứ tự và chọn được đáp án chính xác chính là tìm ra cấu trúc ngữ pháp được sử dụng. \nThông thường, trong mỗi câu sẽ có 1 đến 3 cấu trúc ngữ pháp, các thành phần của cấu trúc có thể ở đáp án hoặc trong câu hỏi.\n\nSau khi tìm ra được cấu trúc trong câu và kết hợp suy luận thứ tự trước sau của danh từ, động từ, tính từ, trợ từ,…và ý nghĩa của câu, bạn sẽ có “manh mối” để tìm ra được thứ tự đúng.\n\nVí dụ: vị trí đầu tiên là を thì sau đó chắn chắn là động từ, hay trước danh từ chỉ có thể là の hay mệnh đề định ngữ… \n- Chú ý vị trí của dấu Sao nhé, vì rất có thể tìm được thứ tự đúng nhưng vì vội vàng, bạn lại khoanh nhầm đáp án đó.\n\n<b>Ngoài ra, hãy để ý thông tin sau:</b>\n- Chú ý đến từ gần chỗ trống đầu tiên và cuối cùng nhất, sau đó bạn sẽ lựa chọn được 2 từ phù hợp tương ứng ở vị trí đầu và cuối.\n- Còn 2 từ ở giữa bạn chú ý sắp xếp ngữ pháp, ý nghĩa là sẽ hoàn thành được câu.\n\n* Lưu ý: Mẹo nghe nguy hiểm vậy thôi nhưng đừng quên là vẫn phải học hết ngữ pháp mới làm được bạn nhé hihi."
+        ]
+      },
+      {
+        "kind": "Ngữ pháp theo đoạn văn",
+        "tips": [
+          "<b>Đây là dạng bài gây nhiều khó khăn nhất trong phần Ngữ pháp.</b>\nMột số câu có thể dựa ngay vào cấu trúc ngữ pháp để tìm ra đáp án đúng, nhưng một số câu thì bạn cần thiết phải đọc câu liền trước hoặc liền sau. Nhưng một số câu thì bạn cần thiết phải đọc câu liền trước hoặc liền sau, thậm chí ở N3, N2, bạn cần phải đọc cả đoạn mới tìm được đáp án.\n\nBởi vậy không còn cách nào khác là nắm vững từ vựng, ngữ pháp và đi kèm với luyện tập thường xuyên liên tục."
+        ]
+      }
+    ]
+  },
+  {
+    "type": "Read",
+    "general_tips": [
+      "<b>Với dạng câu hỏi gạch dưới</b>\nNhững câu hỏi có nội dung liên quan đến phần có gạch dưới thì gợi ý thường sẽ xuất hiện ngay trước hoặc sau đoạn gạch dưới đó. Vì thế bạn nên đọc kỹ xung quanh phần gạch dưới để tìm đáp án được dễ dàng hơn.",
+      "<b>Lưu ý những cụm từ quan trọng</b>\nNhững cụm từ như: Nhất định là, chắc chắn là, chẳng phải là, tôi nghĩ, tôi cho rằng…thì thường đằng sau đấy là những nội dung quan trọng, cần chú ý.",
+      "<b>Câu mang từ nối có nghĩa ngược</b>\nNhững câu mà có từ nối giữa các cụm như là “tuy nhiên”, “nhưng”… thì đáp án thường xuất hiện ngay sau từ nối đó. Bạn ghi nhớ nhé!",
+      "<b>Từ được lặp lại nhiều lần chính là từ khóa. </b>\nChính vì thế, đoạn văn chứa từ khóa đa số là giải thích về từ khóa hoặc là quan điểm của tác giả nên tuyệt đối không được bỏ qua những đoạn văn như thế.",
+      "<b>Để ý phần ví dụ</b>\nNếu trong bài có phần ví dụ kèm theo thì bạn nên chú ý xem qua phần đó, tránh chủ quan bỏ qua vì rất có thể bạn sẽ hiểu sai ý của người ra đề đấy.",
+      "<b>Thứ tự đọc nội dung</b>\n1. Đọc câu hỏi\n2. Đọc nội dung đoạn văn\n3. Đoạn đáp án, loại trừ các đáp án ko hợp lý trước.",
+      "<b>Dạng câu hỏi “định nghĩa”</b>\nMột số dạng câu văn mang dạng định nghĩa (chú giải ý nghĩa về một sự vật hiện tượng nào đó) thì bạn cũng nên để ý cẩn thận, vì có cái là định nghĩa theo tư duy tác giả, có cái là định nghĩa theo từ điển.",
+      "<b>Dạng câu nghi vấn, phủ định kiểu “Chẳng phải là…hay sao?”</b>\nDạng câu này thường thể hiện ý kiến, quan điểm của người nói một cách nhẹ nhàng và khéo léo. Ví dụ như:\nCô ấy rất cố gắng giảm cân nhưng chẳng phải là vóc dáng vẫn không thay đổi gì hay sao?\n=> Tôi nghĩ cô ấy giảm cân không hiệu quả.\nVới dạng câu như thế, cách nói khéo léo đó đã mang quan điểm thực sự của tác giả.",
+      "<b>Các làm dạng câu hỏi Đúng – Sai</b>\nVới kiểu câu này bạn cần sử dụng phương pháp loại suy, tức là loại trừ đi những phần trả lời sai, cái còn lại chính là đáp án.",
+      "<b>Dạng câu phân biệt, so sánh</b>\nVới kiểu câu so sánh như “B thì hơn A”, B “đúng hơn/tốt hơn A” hoặc phân biệt như “thà là B hơn là A”, “nên chọn B hơn chọn A” v.v… thì người nói đang mượn sự vật A để làm nổi bật cho sự vật B. \nTức là sự vật B mới là cái thể hiện quan điểm, nhấn mạnh của tác giả, do đó ta nên đọc hiểu kỹ về B trong đoạn văn."
+    ],
+    "private_tips": [
+      {
+        "kind": "Đoạn văn ngắn",
+        "tips": []
+      },
+      {
+        "kind": "Tìm thông tin",
+        "tips": [
+          "",
+          "<b>Chú ý đọc câu hỏi trước</b>\nTìm những nội dung liên quan và thực hiện phương pháp loại trừ để chọn đáp án chính xác nhất.\nLoại bài số 6 này thường nằm cuối đề thi Đọc hiểu và thường khá dễ lấy điểm nhưng dễ bị cuống khi chọn đáp án \n bạn nên làm đầu tiên trong phần thi Đọc hiểu.",
+          ""
+        ]
+      },
+      {
+        "kind": "Đọc hiểu tổng hợp",
+        "tips": []
+      },
+      {
+        "kind": "Đọc hiểu chủ đề",
+        "tips": []
+      },
+      {
+        "kind": "Đoạn văn vừa",
+        "tips": []
+      },
+      {
+        "kind": "Đoạn văn dài",
+        "tips": [
+          "<b>Câu hỏi cuối cùng</b> thường là câu hỏi bao quát nội dung: đoạn văn ấy nói về cái gì? Hay tác giả muốn nói gì?\nNhững câu hỏi còn lại thì thường tương ứng với thứ tự của đoạn văn:\nVD: câu 1 thường liên quan đến đoạn đầu, nên bạn chú ý vừa đọc câu hỏi vừa đọc đoạn văn và vừa trả lời"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "Listen",
+    "general_tips": [
+      "<b>Các kiểu câu thuộc dạng tình huống</b>\nNếu câu hỏi đặt bạn trong 1 tình huống nhất định và yêu cầu bạn đối đáp, hãy chú ý đến âm điệu, ngữ điệu, biểu cảm, cách dùng kính ngữ v.v…có trong đoạn hội thoại, vì qua đó sẽ giúp bạn tìm được câu trả lời chính xác.",
+      "<b>Dạng câu xoay quanh việc nhân vật trong đoạn nghe sẽ làm gì sau đó</b>\nVới dạng này, bạn nên chú ý đến các từ như まず、このあと và cả hành động trước đó của nhân vật để phán đoán.",
+      "<b>Dạng câu có các từ để hỏi như: ai, ở đâu, cái gì, làm sao, như thế nào…</b>\nThông thường với những câu này bạn cần để ý các từ khóa chính giúp giải đáp được vấn đề đó là có thể chọn ngay ra đáp án."
+    ],
+    "private_tips": [
+      {
+        "kind": "Nghe hiểu chủ đề",
+        "tips": []
+      },
+      {
+        "kind": "Nghe hiểu điểm chính",
+        "tips": [
+          "Bạn sẽ được nghe câu hỏi trước, do đó cần hiểu chính xác nội dung câu hỏi: hỏi về cái gì? Hay hỏi ai?\nVD: Dạng này hay có câu hỏi: Nhân vật nữ/nam “ngay sau đó” sẽ làm gì ?...\nNên bạn cần chú ý xác định, câu hỏi là nam hay nữ? và nghe chọn lọc thông tin “ngay sau đó” là hành động gì?..."
+        ]
+      },
+      {
+        "kind": "Nghe hiểu khái quát",
+        "tips": []
+      },
+      {
+        "kind": "Nghe hiểu diễn đạt",
+        "tips": []
+      },
+      {
+        "kind": "Trả lời nhanh",
+        "tips": []
+      },
+      {
+        "kind": "Nghe hiểu tổng hợp",
+        "tips": []
+      }
+    ]
+  }
+]

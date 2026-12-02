@@ -1,0 +1,135 @@
+{
+    "N1": {
+        "Vocabulary": [
+            "Cách đọc kanji",
+            "Đồng nghĩa",
+            "Biểu hiện từ",
+            "Cách dùng từ"
+        ],
+        "Grammar": [
+            "Dạng ngữ pháp",
+            "Thành lập câu",
+            "Ngữ pháp theo đoạn văn"
+        ],
+        "Read": [
+            "Đoạn văn ngắn",
+            "Đoạn văn trung bình",
+            "Đoạn văn dài",
+            "Đọc hiểu tổng hợp",
+            "Đọc hiểu chủ đề",
+            "Tìm thông tin"
+        ],
+        "Listen": [
+            "Nghe hiểu chủ đề",
+            "Nghe hiểu điểm chính",
+            "Nghe hiểu khái quát",
+            "Trả lời nhanh",
+            "Nghe hiểu tổng hợp"
+        ]
+    },
+    "N2": {
+        "Vocabulary": [
+            "Cách đọc kanji",
+            "Cách đọc Hiragana",
+            "Cấu tạo từ",
+            "Đồng nghĩa",
+            "Biểu hiện từ",
+            "Cách dùng từ"
+        ],
+        "Grammar": [
+            "Dạng ngữ pháp",
+            "Thành lập câu",
+            "Ngữ pháp theo đoạn văn"
+        ],
+        "Read": [
+            "Đoạn văn ngắn",
+            "Đoạn văn trung bình",
+            "Đọc hiểu tổng hợp",
+            "Đọc hiểu chủ đề",
+            "Tìm thông tin"
+        ],
+        "Listen": [
+            "Nghe hiểu chủ đề",
+            "Nghe hiểu điểm chính",
+            "Nghe hiểu khái quát",
+            "Trả lời nhanh",
+            "Nghe hiểu tổng hợp"
+        ]
+    },
+    "N3": {
+        "Vocabulary": [
+            "Cách đọc kanji",
+            "Cách đọc Hiragana",
+            "Đồng nghĩa",
+            "Biểu hiện từ",
+            "Cách dùng từ"
+        ],
+        "Grammar": [
+            "Dạng ngữ pháp",
+            "Thành lập câu",
+            "Ngữ pháp theo đoạn văn"
+        ],
+        "Read": [
+            "Đoạn văn ngắn",
+            "Đoạn văn trung bình",
+            "Đoạn văn dài",
+            "Tìm thông tin"
+        ],
+        "Listen": [
+            "Nghe hiểu chủ đề",
+            "Nghe hiểu điểm chính",
+            "Nghe hiểu khái quát",
+            "Nghe hiểu diễn đạt",
+            "Trả lời nhanh"
+        ]
+    },
+    "N4": {
+        "Vocabulary": [
+            "Cách đọc kanji",
+            "Cách đọc Hiragana",
+            "Đồng nghĩa",
+            "Biểu hiện từ",
+            "Cách dùng từ"
+        ],
+        "Grammar": [
+            "Dạng ngữ pháp",
+            "Thành lập câu",
+            "Ngữ pháp theo đoạn văn"
+        ],
+        "Read": [
+            "Đoạn văn ngắn",
+            "Đoạn văn trung bình",
+            "Tìm thông tin"
+        ],
+        "Listen": [
+            "Nghe hiểu chủ đề",
+            "Nghe hiểu điểm chính",
+            "Nghe hiểu diễn đạt",
+            "Trả lời nhanh"
+        ]
+    },
+    "N5": {
+        "Vocabulary": [
+            "Cách đọc kanji",
+            "Cách đọc Hiragana",
+            "Đồng nghĩa",
+            "Biểu hiện từ"
+        ],
+        "Grammar": [
+            "Dạng ngữ pháp",
+            "Thành lập câu",
+            "Ngữ pháp theo đoạn văn"
+        ],
+        "Read": [
+            "Đoạn văn ngắn",
+            "Đoạn văn trung bình",
+            "Tìm thông tin"
+        ],
+        "Listen": [
+            "Nghe hiểu chủ đề",
+            "Nghe hiểu điểm chính",
+            "Nghe hiểu diễn đạt",
+            "Trả lời nhanh"
+        ]
+    }
+}

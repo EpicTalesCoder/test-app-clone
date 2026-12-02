@@ -1,0 +1,682 @@
+{
+    "6": {
+        "610001": {
+            "tips": [
+                "Nên tranh thủ đọc qua đáp án trước khi nghe câu hỏi nhé!",
+                "Nên tập trung nghe hiểu nội dung khái quát của cả đoạn nha!",
+                "Nếu khi đọc qua đáp án thấy có đề cập đến tên riêng, địa điểm, thời gian thì khi nghe cần để ý hơn đến những chi tiết này nhé!",
+                "Cả nhà nhớ nghe kỹ câu cuối cùng của đoạn ghi âm nha!"
+            ]
+        },
+        "610002": {
+            "tips": [
+                "Nên tranh thủ đọc qua đáp án trước khi nghe câu hỏi nhé!",
+                "Các câu hỏi của MC đặt ra rất có thể sẽ trùng với câu hỏi trong đề đó, cả nhà nhớ lưu ý nha!",
+                "Nghe tới đâu, ghi chú tới đó (với thi viết).",
+                "Câu nào không làm được thì khoanh bừa và bỏ qua luôn để sang đọc và làm câu mới nha!"
+            ]
+        },
+        "610003": {
+            "tips": [
+                "Nên tranh thủ đọc qua đáp án trước khi nghe câu hỏi nhé!",
+                "Nên tập trung nghe hiểu nội dung khái quát của cả đoạn nha!",
+                "Câu nào không làm được thì khoanh bừa và bỏ qua luôn để sang đọc và làm câu mới nha!"
+            ]
+        },
+        "620001": {
+            "tips": [
+                "Những câu dài mà chứa rất nhiều từ mới thường không sai đâu, bạn nên suy xét kỹ trước khi chọn nha!",
+                "Nếu bạn phát hiện ra có nhiều hơn 2 đáp án chứa lỗi sai thì hãy chọn đáp án có lỗi sai nghiêm trọng hơn nhé!",
+                "Chú ý hơn đến những câu có chứa từ \"避免\" và \"防止\".",
+                "Hãy luôn nhớ rằng trong câu có 2 yếu tố phủ định thì câu thể hiện ý nghĩa khẳng định, 3 yếu tố phủ định câu sẽ biểu thị ý nghĩa phủ định.",
+                "Khi đọc một câu hãy tiến hành phân tích và xác định các thành phần chủ yếu trong câu đó, bạn sẽ dễ phát hiện ra nó thừa hay thiếu thành phần câu nhanh hơn đó.",
+                "Hãy nhớ là một câu hoàn chỉnh luôn phải có đầy đủ chủ, vị, tân nha!",
+                "Các vế trong không liên quan gì đến nhau hoặc khiến câu không có sự logic thì khoanh ngay câu đó nhé!",
+                "Về nội dung, thứ tự logic đúng phải là từ trước tới sau (thời gian), từ hẹp đến rộng (không gian), từ thấp tới cao (trình độ).",
+                "Câu nào khiến bạn hiểu theo 2 hoặc nhiều nghĩa thì câu đó phạm lỗi tối nghĩa nha!",
+                "Trong câu muốn biểu thị số lượng giảm thì không được dùng bội số nhé!",
+                "Phó từ luôn đứng trước động từ hoặc tính từ, nó mà ở sau thì đó là câu sai nhé!",
+                "\"才\" + động từ là để chỉ hành động xảy ra muộn, khó khăn. ",
+                "\"就\" + động từ là để chỉ hành động xảy ra sớm, dễ dàng.",
+                "\"再\" biểu thị sự lặp lại trong hiện tại, tương lai.",
+                "\"又\" biểu thị sự lặp lại trong quá khứ.",
+                "Vị trí của giới từ là đứng trước đại từ, danh từ nhé!",
+                "Giới từ không thể sự dụng dưới dạng trùng điệp.",
+                "Sau giới từ không được thêm trợ từ động thái \"了、着、过\"",
+                "\"在... ...上\": biểu thị trên một phương diện nào đó.",
+                "\"在... ...中\": biểu thị trong một phạm vi, quá trình, hoàn cảnh nào đó.",
+                "\"在... ...下\": biểu thị trong 1 điều kiện, tiền đề nào đó.",
+                "\"在... ...内\": biểu thị trong 1 phạm vi thời gian nào đó.",
+                "Trợ từ có thể đứng sau 1 từ, 1 cụm từ hoặc 1 câu.",
+                "Hãy nhớ trật tự đúng của các tầng định ngữ là: định ngữ biểu thị quan hệ sở hữu, chỉ thị, số lượng, miêu tả (thường là tính từ), chủng loại.",
+                "Định ngữ luôn đứng trước trung tâm ngữ nhé!",
+                "Thứ tự định ngữ: 属数动形名 (Phạm vi - Số lượng từ - Động từ - Tính từ - Danh từ)",
+                "Trong câu dùng bổ ngữ trạng thái, nếu có cả động từ và tân ngữ thì động từ phải được lặp lại hoặc vị trí của tân ngữ phải ở đầu câu.",
+                "Trong câu dùng bổ ngữ trạng thái, phía trước động từ không thêm các phó từ chỉ mức độ hoặc trạng ngữ miêu tả.",
+                "Bổ ngữ kết quả phải đặt ngay sau động từ.",
+                "Hình thức phủ định của bổ ngữ kết quả là \"没(有)\"",
+                "Câu mang bổ ngữ thời lượng không có dạng phủ định đâu nhé.",
+                "Câu dùng bổ ngữ thời lượng có chưa động từ ly hợp thì bổ ngữ sẽ xen giữa động từ ly hợp nhé.",
+                "Bổ ngữ xu hướng \"下去\": Biểu thị hành động bắt đầu và tiếp tục (trong hiện tại và tương lai) hoặc biểu thị trạng thái “xấu” tiếp tục tiếp diễn.",
+                "Bổ ngữ xu hướng \"下来\" Biểu thị sự vật thông qua hoạt động bị chia rẽ, rời ra; thông qua hoạt động, sự vật được cố định lại, cô đọng lại; và động tác tiếp diễn từ quá khứ đến hiện tại.",
+                "Bổ ngữ xu hướng \"下来\": Biểu thị thông qua hoạt động, sự vật được cố định lại, cô đọng lại.",
+                "Bổ ngữ xu hướng \"下来\": Biểu thị động tác tiếp diễn từ quá khứ đến hiện tại.",
+                "Bổ ngữ xu hướng \"起来\": Biểu thị hoạt động bắt đầu và đang được tiến hành trong trạng thái “tốt” đang tiếp diễn.",
+                "Bổ ngữ xu hướng \"起来\": Biểu thị sự đánh giá, đoán định từ một góc độ, phương diện nào đó.",
+                "Bổ ngữ xu hướng \"起来\": Thông qua hoạt động, sự vật từ phân tán trở nên tập trung.",
+                "Bổ ngữ xu hướng \"出来\": Thông qua động tác, sự vật từ không thành có, từ ẩn thành hiện.",
+                "Trong bổ ngữ xu hướng thì địa điểm luôn đứng trước \"来/去\", ví dụ: 买回家来, ...",
+                "Với trường hợp động từ là động từ ly hợp thì ta có cấu trúc \"V + 起 + N + 来\", ví dụ: 吵起架来, 下起雨来, ...",
+                "\"Động từ + 得/不 + 起\": thể hiện có đủ kinh tế để làm gì đó không?",
+                "\"Động từ + 得/不 + 下\": thể hiện không gian có đủ chứa hay không?",
+                "Bổ ngữ khả năng không được xuất hiện trong thành phần sau của câu chữ \"把\".",
+                "Phó từ phủ định phải đặt trước chữ \"把\".",
+                "Các động từ không biểu thị sự biến hóa, thay đổi sẽ không được dùng trong câu chữ \"把\": 是, 有, 在, 像, 等于, ...",
+                "Các động từ không biểu thị cảm giác, tri giác sẽ không được dùng trong câu chữ \"把\": 知道, 认识, 觉得, 故意, 听见, 听, 懂, ...",
+                "Các động từ không biểu thị hoạt động tâm lý sẽ không được dùng trong câu chữ \"把\": 怕, 喜欢, 愿意, 希望, ...",
+                "Các động từ không biểu thị sự bắt đầu, kết thúc sẽ không được dùng trong câu chữ \"把\": 开始, 继续, 出发, ...",
+                "Các động từ không biểu thị xu hướng sẽ không được dùng trong câu chữ \"把\": 进, 出, 上, 下, 走, 过, 回来, 去, ...",
+                "Các động từ không biểu thị trạng thái tĩnh sẽ không được dùng trong câu chữ \"把\": 坐, 立, 站, 躺, 睡, ...",
+                "Dùng động từ năng nguyện khi biểu thị sự cho phép, khả năng do chủ quan mà có thể hoặc không thể thực hiện được một việc nào đó.",
+                "Dùng bổ ngữ khả năng khi diễn tả khả năng do khách quan ảnh hưởng nên chủ quan có thể hoặc không thể thực hiện được một việc nào đó.",
+                "Khi câu biểu thị ý nghĩa \"không nên\", \"không cho phép\" phải dùng động từ năng nguyện “不能” chứ không phải sử dụng bổ ngữ khả năng.",
+                "Bổ ngữ khả năng thường không dùng với loại câu mà trong câu có mang trạng ngữ miêu tả đâu.",
+                "Bổ ngữ khả năng thường không dùng với loại câu chữ \"把\", \"被\" đâu.",
+                "Bổ ngữ khả năng thường không dùng với loại câu liên động đâu.",
+                "Chủ ngữ của câu chữ \"被\" phải là chủ ngữ được xác định rõ ràng.",
+                "Khi sử dụng giới từ \"叫\", \"让\" trong câu bị động thì không được lược bỏ tân ngữ.",
+                "Khi sử dụng giới từ \"被\" trong câu bị động thì có thể lược bỏ tân ngữ.",
+                "Các động từ chỉ động tác các bộ phận cơ thể như: 举（手）, 抬, 踢, 睁, ...thì không được sử dụng trong câu bị động.",
+                "Phó từ phủ định phải đặt trước chữ \"被\" trong câu bị động.",
+                "Tân ngữ sử dụng trong câu tồn hiện thường không xác định, do đó nó thường mang định ngữ số lượng hoặc miêu tả.",
+                "Trong một câu phức, nếu chủ ngữ của 2 vế câu giống nhau, liên từ sẽ đặt sau chủ ngữ.",
+                "Trong một câu phức, nếu chủ ngữ của 2 vế câu khác nhau, liên từ sẽ đặt trước chủ ngữ.",
+                "Trạng ngữ chỉ thời gian thường đứng trước trạng ngữ chỉ địa điểm.",
+                "Kiếm tra thành phần bổ sung ý nghĩa trong câu là trạng ngữ hay định ngữ để xem vị trí của nó đã đúng ngữ pháp chưa.",
+                "Thiếu thành phần câu là chỉ kết cấu của câu không hoàn chỉnh, thiếu một số thành phần cấu tạo câu.",
+                "Hai thành phần trùng lặp sẽ thường xuất hiện ngay cạnh nhau. Vì thế khi đọc đề, các bạn cần chú ý ý nghĩa của những từ gần nhau có hoàn toàn tương đồng hay không.",
+                "Khi nhìn thấy trong câu có cấu trúc thường sử dụng, cần suy nghĩ kỹ hơn, quan sát xem liệu có bị lẫn lộn cấu trúc hay không.",
+                "Thứ tự logic không phù hợp là lỗi sai vô cùng phổ biến.",
+                "Thứ tự logic đúng phải là từ trước tới sau (thời gian), từ hẹp đến rộng (không gian), từ thấp tới cao (trình độ).",
+                "Câu bị tối nghĩa là câu có ý nghĩa không rõ ràng, dễ gây hiểu lầm.",
+                "Tìm ra Chủ ngữ, Vị ngữ, Tân ngữ của câu, sau đó kiểm tra xem các thành phần này kết hợp với nhau đã phù hợp chưa.",
+                "Tìm ra các thành phần phụ trong câu gồm Từ bổ sung ý nghĩa và Trung tâm ngữ, xem hai thành phần này có thể kết hợp được với nhau không.",
+                "Trong câu so sánh, nếu kết quả so sánh là các tính từ thì trước nó không có các từ chỉ mức độ như \"很\", \"太\", \"非常\".",
+                "Trong câu so sánh, có thể rút gọn đối tượng so sánh sau chữ \"比\", còn trước chữ \"比\" thì không được.",
+                "Nên để xuống cuối giờ rồi làm kỹ phần này nhé!"
+            ]
+        },
+        "620002": {
+            "tips": [
+                "Nên dùng phương pháp loại trừ để chọn đáp án nha.",
+                "Nếu chưa biết ô trống này điền từ nào thì đi làm ô trống khác chắc chắn hơn trước.",
+                "Đọc bằng mắt sẽ nhanh hơn khi đọc phát ra tiếng đó.",
+                "Trong các đáp án, nếu có xuất hiện lượng từ thì bạn nên thực hiện phán đoán lượng từ nào đúng trước rồi suy nghĩ đến các đáp án khác sau.",
+                "Bạn đừng thấy 1 từ đúng mà chọn cả đáp án ấy luôn đó nhé!"
+            ]
+        },
+        "620003": {
+            "tips": [
+                "Không cần cố đọc hiểu từng chi tiết cả bài văn đâu.",
+                "Bạn chỉ cần nắm được ý nghĩa đại khái của đoạn văn là được.",
+                "Đối với đoạn văn thuyết minh, bạn phải nắm được đối tượng và tuần tự thuyết minh.",
+                "Đối với đoạn văn tường thuật, bạn phải nắm được thân phận, quan hệ giữ các nhân vật, đại ý các tình tiết, và đặc biệt chú ý đến thứ tự trước sau trong câu chuyện.",
+                "Đối với đoạn văn tường thuật, bạn đừng tập trung quá nhiều vào ngữ pháp để chọn đáp án, mà nên tập trung vào quan hệ của các nhân vật và tình tiết câu chuyện.",
+                "Đối với đoạn văn nghị luận, bạn cần nắm được các luận điểm, luận cứ.",
+                "Hãy chú ý kỹ đến những câu sử dụng các biện pháp tu từ như đòn bẩy, song song,... trong đoạn văn nghị luận nhé!",
+                "Đặc biệt trong các đoạn văn chứa yếu tố lịch sử, nhìn thấy nhiều từ mới tuyệt đối đừng hoảng nha cả nhà, hãy bĩnh tĩnh và phân tích thành phần câu để đưa ra phán đoán chính xác nhé!",
+                "Trước tiên, bạn nên đọc hiểu nhanh các đáp án để phân biệt được chúng nhé!",
+                "Cả nhà nhớ phải đọc câu liền trước và liền sau chỗ trống nha!",
+                "Hãy sử dụng phương pháp loại trừ để làm bài nhé!",
+                "Đọc bằng mắt sẽ nhanh hơn khi đọc phát ra tiếng đó.",
+                "Gặp ô khó điền ta sang làm ô khác luôn, ô kia để cuối cùng rồi điền nhé!"
+            ]
+        },
+        "620004": {
+            "tips": [
+                "Bài văn quá dài hay xuất hiện quá nhiều từ mới trước hết đừng bị hoảng loạn nhé!",
+                "Nên đọc thật kỹ câu hỏi trước, rồi đọc lướt các đáp án của câu hỏi.",
+                "Không cần cố đọc hết chi tiết cả bài văn từ đầu đến cuối đâu.",
+                "Đọc lướt bài văn để tìm ra vị trí chứa nội dung câu hỏi nhé!",
+                "Đọc lướt tìm động từ, chủ ngữ để hiểu khái quát nội dung câu.",
+                "Đọc bằng mắt sẽ nhanh hơn khi đọc phát ra tiếng đó.",
+                "Nhớ đọc kỹ câu đầu đoạn và kết đoạn nha!"
+            ]
+        },
+        "630001": {
+            "Lưu ý khi đọc và ghi nhớ đoạn văn": [
+                "Hãy cố ghi nhớ các mốc thời gian, địa điểm, nhân vật, nguyên nhân, diễn biến, kết quả, đạo lý rút ra từ câu chuyện (nếu có) nhé!",
+                "Hãy đọc kỹ câu mở đầu mỗi đoạn nha!",
+                "Dành ra 3 phút đầu để đọc lướt bài văn để hiểu được nội dung khái quát.\n4 phút tiếp theo hãy tiến hành đọc kỹ để nắm bắt được các chi tiết như: thời gian, địa điểm, nhân vật, luận điểm, nguyên nhân, diễn biến, kết quả.\n3 phút cuối cùng hãy đọc lại 1 lần nữa để loại bỏ các nội dung thừa, củng cố lại nội dung chính cần có trong bài tóm tắt và nhớ các từ \"đắt\".",
+                "Câu đầu và câu cuối ở bài văn nếu không quá dài thì nên cố học thuộc luôn.",
+                "Nhất định phải nhớ được các từ/ cụm từ xuất hiện nhiều lần trong bài nhé!",
+                "Từ không biết thì bạn hãy đoán nghĩa rồi tìm từ đơn giản hơn để ghi nhớ nhé!",
+                "Riêng đối với thi máy, nếu gặp từ mới bạn có thể đoán và đánh từ theo pinyin nhé!",
+                "Nếu không đoán được pinyin có thể gõ theo mẹo sau: gõ u + các bộ trong từ. Ví dụ: từ \"哨\" sẽ gõ là \"ukouxiao\"."
+            ],
+            "Lưu ý khi tiến hành tóm tắt": [
+                "Phạm vi an toàn là 400-430 chữ, cùng lắm là 450 chữ thôi nha cả nhà!",
+                "Tiêu đề bài tóm tắt phải là cụm danh từ, thành ngữ.",
+                "Tiêu đề phải bao quát được toàn bộ nội dung bài nhé!",
+                "Tiêu đề nên viết tầm 7 chữ trở xuống thôi nha cả nhà!",
+                "Từ khóa trong tiêu đề rất có thể sẽ xuất hiện trong đoạn đầu hoặc cuối của đoạn văn đó.",
+                "Sau khi đọc đoạn văn xong hãy tiến hành viết tiêu đề luôn nhé!",
+                "Cả nhà nhớ tóm tắt lại theo đúng trật từ thời gian, không gian trong bài nha!",
+                "Tuyệt đối đừng tự ý sáng tạo tình tiết câu chuyện nha cả nhà.",
+                "Tuyệt đối đừng tự ý thêm quan điểm, cảm nghĩ cá nhân của mình vào nhé!",
+                "Nhớ là mỗi đoạn trong bài tóm tắt phải có ít nhất 2 câu văn nha.",
+                "Bài tóm tắt nên phân ra rõ ràng thành: Mở bài (1 đoạn), thân bài (tầm 2-3 đoạn nhỏ), kết bài (1 đoạn)",
+                "Cố gắng tránh các lỗi sai diễn đạt như thiếu thành phần cơ bản trong câu, lỗi kết hợp từ/ cụm từ nha.",
+                "Nếu viết câu ghép dài sợ sai ngữ pháp thì bạn nên tách thành các câu ngắn hơn nhưng đúng ngữ pháp nhé.",
+                "Thêm được các cụm từ 4 chữ, thành ngữ hoặc các cụm từ “đắt” trong bài là một điểm sáng đó.",
+                "Vận dụng khéo léo các cấu trúc ngữ pháp cao cấp cũng khiến cho bài thi được đánh giá cao hơn nhé!",
+                "Hạn chế dùng hoặc trích dẫn các câu đối thoại, hội thoại trong khi tóm tắt.",
+                "Nếu không nhớ được tên của nhân vật, bạn có thể dùng “先生”, “他” với nhân vật nam, “女士”, “她” với nhân vật nữ để thay thế nhé!"
+            ],
+            "Lưu ý khi trình bày": [
+                "Nhất định đừng quên đầu mỗi đoạn phải lùi vào 2 ô nha cả nhà.",
+                "Nếu bạn thi viết thì mỗi dấu câu cần viết trong 1 ô riêng đó nhá.",
+                "Nên dành ra 5 phút cuối để soát lại bài nhe cả nhà!"
+            ]
+        },
+        "review": {
+            "tips": [
+                "Hãy tranh thủ bổ sung từ vựng, cụm từ hay, cụm từ 4 chữ, thành ngữ càng nhiều càng tốt.",
+                "Học từ mới đừng học mỗi từ đó, hãy học từ theo cách đặt câu, bạn sẽ nhớ từ hơn đó.",
+                "Khi luyện đề nghe ở nhà, bạn nên để tốc độ 1.25x.",
+                "Lần 1 hãy nghe cả đoạn để đoán nội dung.",
+                "Lần 2 hãy nghe kỹ từng câu và tiến hành nhắc lại, sau đó đi tra và thống kê lại các từ mới.",
+                "Khi làm những câu chữa lỗi sai, đặc biệt là những câu có lỗi kết hợp từ bạn nên thống kê lại và học thuộc luôn.",
+                "Khi luyện phần đọc, hãy chăm chỉ tra và thống kê lại hết các từ mới bạn gặp nhé.",
+                "Làm càng nhiều đề càng tốt.",
+                "Mới luyện làm bài viết bạn có thể dịch nó ra rồi tóm tắt bằng tiếng Việt trước rồi dịch sang tiếng Trung sau.",
+                "Cố luyện đọc bài văn để rút ngắn thời gian đọc nhất có thể.",
+                "Bạn nên luyện các loại đề khó như đề trong quyển “Tinh giảng tinh luyện”,... để đi thi đỡ bỡ ngỡ nhé!",
+                "Nếu bạn thi viết thì trong quá trình ôn thi cần chăm chỉ luyện viết nhé!"
+            ]
+        }
+    },
+    "5": {
+        "510001": {
+            "tips": [
+                "Hãy tranh thủ đọc qua đáp án trước khi nghe câu hỏi để xác định chủ đề chính nhé!",
+                "Hãy để ý phần có từ khóa trong đáp án khi nghe nhé!",
+                "Khi đọc lướt đáp án, hãy để ý đến động từ và danh từ trong đáp án.",
+                "Hãy nghe kỹ câu đầu tiên và cuối cùng nhé!",
+                "Nếu đoạn hội thoại biểu đạt một nguyện vọng hay yêu cầu nào đó thì hãy để ý nhé!",
+                "Đối với câu hỏi về địa điểm, đề sẽ thường hỏi về nơi ở hay nơi mà người nói hoặc người nào đó được đề cập trong đoạn hội thoại đã đi qua hoặc dự định đi.",
+                "Đối với câu hỏi về thời gian, đề sẽ thường hỏi về số giờ, số tuần, ngày lễ, ngày sinh nhật, mùa,...",
+                "Khi nghe hãy để ý đến các từ thể hiện việc thời gian diễn ra sớm hơn hoặc muộn hơn.",
+                "Đối với câu hỏi về số, khi nghe hãy để ý đừng để nghe nhầm các số có phát âm na ná nhau như 1 và 7, 4 và 10,...",
+                "Đối với câu hỏi về thân phận, đoạn ghi âm sẽ đề cập đến những đặc điểm liên quan tới nghề nghiệp, thân phận của người được đề cập trong đoạn ghi âm.",
+                "Đối với những câu hỏi về quan hệ giữa người với người, khi nghe, bạn nên để ý tới ngữ khí của người nói và cách xưng hô của họ với nhau nhé!",
+                "Hai người trong hội thoại gọi nhau là \"宝贝\", thì giữa họ dễ là quan hệ yêu đương.",
+                "Hai người trong hội thoại gọi nhau là \"师傅/先生/小姐\", thì họ có thể là 2 người xa lạ.",
+                "Hai người trong hội thoại gọi trực tiếp họ của nhau như \"小王\" thì có thể họ là bạn bè, đồng nghiệp.",
+                "Đối với câu hỏi về ngữ khí, bạn hãy chú ý nghe hiểu nội dung khái quát của cả đoạn để đưa ra phán đoán chính xác nhé!",
+                "Đối với câu hỏi về nhân - quả, bạn hãy nhớ kĩ các bổ ngữ kết quả sau nhé: V + 好/完/对/错/到/在/成",
+                "Những câu sau các từ phủ định hoặc các từ thể hiện sự chuyển ngoặt thường là quyết định, dự định thực sự của người nói.",
+                "Nghe tới đâu, ghi chú tới đó (với thi viết)."
+            ]
+        },
+        "510002": {
+            "tips": [
+                "Nên tranh thủ đọc qua đáp án trước khi nghe câu hỏi nhé!",
+                "Đối với đề dạng nghe đài, đoạn ghi âm thường sẽ phát bản tin dự báo thời tiết, hoặc đoạn thông báo (thông báo trên tàu hỏa, máy bay, trung tâm thương mại, tìm đồ,...)",
+                "Đối với đề dạng nghe đài, hãy nghe thật kĩ câu đầu của đoạn ghi âm để đoán được chủ đề của đoạn ấy.",
+                "Đối với dạng đề câu chuyện triết lý, bạn cần nắm bắt được thời gian, địa điểm, nhân vật, nguyên nhân, diễn biết, kết quả và triết lý hàm chứa trong câu chuyện.",
+                "Câu cuối cùng của đoạn rất có thể là câu khái quát triết lý của câu chuyện.",
+                "Đối với dạng đề giải quyết vấn đề, hãy nghe kỹ câu đầu đoạn để nắm được vấn đề lớn xuyên suốt trong bài là gì.",
+                "Thông qua chú ý đến các từ nối (于是，最后，到后来，如此原来), nghe kỹ các đoạn thể hiện kết quả trong dạng đề dạng đề giải quyết vấn đề.",
+                "Đối với dạng đề câu chuyện triết lý, hãy để ý đến các từ chuyển ngoặt như: 但是，可是，不过，而，却，实际上，其实",
+                "Câu nào không làm được thì khoanh bừa và bỏ qua luôn để sang đọc và làm câu mới nha!",
+                "Nghe tới đâu, ghi chú tới đó (với thi viết)."
+            ]
+        },
+        "520001": {
+            "tips": [
+                "Đọc bằng mắt sẽ nhanh hơn khi đọc phát ra tiếng đó.",
+                "Khi không biết chọn đáp án chúng ta có thể: Đưa từng đáp án vào ô trống, dựa vào ngữ cảm phán đoán đúng sai.",
+                "Nhớ đọc kỹ các phần xung quanh ô trống nhé!",
+                "Câu 46-60 chủ yếu kiểm tra các bạn học viên khả năng phân biệt từ, nghĩa cũng như cách dùng từ đó.",
+                "Thực từ cận nghĩa phân biệt dựa vào \"kết hợp từ\", \"từ tính\", \"phạm vi sử dụng\".",
+                "Hư từ cận nghĩa phân biệt dựa vào \"cách dùng\", \"đối tượng kết hợp\".",
+                "Đọc cả câu có chứa ô trống, xác định từ tính cần điền.",
+                "Nếu đáp án cần điền là câu, xác định logic câu, chú ý những liên từ, giới từ ... ..."
+            ]
+        },
+        "520002": {
+            "tips": [
+                "Bạn chỉ nên đọc câu đầu, cuối đoạn văn và các đáp án thôi để tiết kiệm thời gian nhé.",
+                "Nếu đọc câu đầu và cuối đoạn văn vẫn chưa đủ hiểu để phán đoán đáp án thì lúc này mới cần đọc lại cả đoạn văn nha.",
+                "Đọc bằng mắt sẽ nhanh hơn khi đọc phát ra tiếng đó.",
+                "Đọc đáp án thấy có chứa hai câu chủ ngữ giống nhau hoàn toàn, đáp án đa số sẽ vào hai câu đó.",
+                "Cả nhà cẩn thận đừng để bị các từ phủ định \"不\", \"没有\" đánh lừa nhé!",
+                "Đọc đáp án thấy có chứa hai câu vị ngữ giống nhau hoàn toàn, đáp án đa số sẽ vào hai câu đó.",
+                "Xác định câu đang muốn kiểm tra học viên về \"chi tiết nội dung\" hay \"tìm chủ đề câu\".",
+                "Xác định câu đang muốn kiểm tra học viên về \"chi tiết nội dung\"",
+                "Một số câu chủ đề sẽ thường được đặt ở câu đầu hoặc câu cuối."
+            ]
+        },
+        "520003": {
+            "tips": [
+                "Bài văn quá dài hay xuất hiện quá nhiều từ mới trước hết đừng bị hoảng loạn nhé!",
+                "Học viên cần làm rõ kết cấu, mạch văn.",
+                "Gặp câu đơn tìm kết cấu, gặp câu phức tìm mối quan hệ, tương quan hai câu.",
+                "\"Dạng văn kể chuyện\" cần nắm rõ: thời gian, diễn biến, nơi chốn, kết quả, nhân vật, cảm ngộ",
+                "\"Dạng văn nghị luận\" cần nắm rõ thứ tự mạch tư duy logic: vấn đề - phân tích - giải quyết vấn đề.",
+                "Đọc lướt bài văn để tìm ra vị trí chứa nội dung câu hỏi nhé!",
+                "Nhớ đọc kỹ câu đầu đoạn và kết đoạn nha!",
+                "Cả nhà cẩn thận đừng để bị các từ phủ định \"不\", \"没有\" đánh lừa nhé!",
+                "Đọc bằng mắt sẽ nhanh hơn khi đọc phát ra tiếng đó.",
+                "\"Bài văn nội dung thường ngày\" thường ra đề về truyện ngụ ngôn, điển tích điển cố, câu truyện thành ngữ, cậu truyện triết lý.",
+                "Học viên cần hiểu rõ, nắm bắt được đại từ chỉ thị, có thể là từ, câu, đoạn.",
+                "Học viên cần hiểu rõ nội dung câu dựa trên việc tìm ra vị trí của thành phần cốt cán như: chủ ngữ, vị ngữ...",
+                "Câu chứa chủ đề vị trí tương ứng với các bài văn sẽ khác nhau: câu đầu, câu cuối, tìm được câu khái quát, tổng hợp.",
+                "\"Bài văn giới thiệu\" thường ra đề về phổ cập khoa học, văn hóa, phong tục tập quán.",
+                "Độ khó tăng, nội dung thường phân thành 3 phần: \"bài văn giới thiệu\", \"bài văn nội dung thường ngày\", \"bài văn kiến thức khoa học - xã hội\"."
+            ]
+        },
+        "530001": {
+            "tips": [
+                "Cả nhà sắp xếp dựa theo hai dạng: Dạng câu tìm thành phần và dạng câu đặc biệt.",
+                "Dạng câu tìm thành phần chúng ta cần sắp xếp dựa theo thứ tự: Động từ - Chủ ngữ - Bổ ngữ.",
+                "Dạ̣ng câu đặc biệt chúng ta cần sắp xếp dựa theo đặc điểm câu đặc biệt đó, chú ý mối quan hệ chủ vị.",
+                "Trong câu, kết cấu 'giới từ + tân ngữ' sẽ đừng trước động từ.",
+                "Trong câu, thời gian và địa điểm luôn đặt trước hành động.",
+                "Các động từ năng nguyện luôn đứng trước địa điểm.",
+                "Câu dùng bổ ngữ thời lượng có chứa động từ ly hợp thì bổ ngữ sẽ xen giữa động từ ly hợp nhé.",
+                "Trợ từ có thể đứng sau 1 từ, 1 cụm từ hoặc 1 câu.",
+                "Học viên đối với câu chữ 被 cần nắm: Vị trí chủ ngữ, động từ, tân ngữ và phó từ phủ định.",
+                "Học viên đối với câu chữ 把 cần nắm: Vị trí chủ ngữ, động từ, tân ngữ và phó từ phủ định.",
+                "Học viên đối với câu so sánh cần nắm: Đối tượng so sánh, hình dung từ.",
+                "Học viên đối với câu kiêm ngữ cần nắm: Vị trí 让，叫，使，令, vị trí đại từ.",
+                "Học viên đối với câu cầu khiến cần nắm: cấu trúc câu, động từ đi cùng.",
+                "Không tự tăng thêm hoặc bớt từ đi. Viết thêm hoặc bớt đều không được tính điểm.",
+                "Cách tìm động từ: Dựa vào phó từ '在，正在', dạng động từ lặp lại, trợ từ động thái, bổ ngữ.",
+                "Định ngữ trong câu chủ yếu tu sức cho danh từ.",
+                "Bổ ngữ thường vị trí sau động từ.",
+                "Trạng ngữ thường phía sau chủ ngữ, trước vị ngữ động từ hoặc vị ngữ tính từ.",
+                "Gặp câu vị ngữ hình dung từ nên tìm: phó từ trình độ, hình dung từ, chủ ngữ.",
+                "Câu phức liên hợp - quan hệ đẳng lập '... ...，也... ...': ..., cũng...",
+                "Câu phức liên hợp - quan hệ đẳng lập '又... ...，又... ...': vừa..., vừa...",
+                "Câu phức liên hợp - quan hệ đẳng lập '一边... ...，一边... ...': vừa..., vừa...",
+                "Câu phức liên hợp - quan hệ đẳng lập '一面... ...，一面... ...': một mặt..., một mặt thì...",
+                "Câu phức liên hợp - quan hệ đẳng lập '不是... ..., 而是... ...': không phải..., mà là...",
+                "Câu phức liên hợp - quan hệ đẳng lập '既... ...，又... ...': vừa..., vừa...",
+                "Câu phức liên hợp - quan hệ trước sau '... ...，就... ...': ..., liền...",
+                "Câu phức liên hợp - quan hệ trước sau '... ...，才... ...': ..., mới...",
+                "Câu phức liên hợp - quan hệ trước sau '... ...，又... ...': ..., liền...",
+                "Câu phức liên hợp - quan hệ trước sau '... ...，然后... ...': ..., sau đó...",
+                "Câu phức liên hợp - quan hệ trước sau '一... ...，就... ...': hễ..., thì...",
+                "Câu phức liên hợp - quan hệ trước sau '... ...，于是... ...': ..., thế là...",
+                "Câu phức liên hợp - quan hệ lựa chọn '或者... ...，或者... ...': hoặc là..., hoặc là...",
+                "Câu phức liên hợp - quan hệ lựa chọn '要么... ...，要么... ...': hoặc là..., hoặc là...",
+                "Câu phức liên hợp - quan hệ lựa chọn '是... ...，还是... ...': là..., hay là...",
+                "Câu phức liên hợp - quan hệ lựa chọn '不是... ...，就是... ...': không phải là..., thì là...",
+                "Câu phức liên hợp - quan hệ lựa chọn '与其... ...，不如... ...': thà..., chả...",
+                "Câu phức liên hợp - quan hệ lựa chọn '宁可... ...，也、绝不... ...': thà..., cũng không...",
+                "Câu phức liên hợp - quan hệ tăng tiến '不但、不仅、不光... ...，而且... ...': không những..., mà còn...",
+                "Câu phức liên hợp - quan hệ tăng tiến '不但... ...，也、还... ...': không chỉ..., còn/cũng...",
+                "Câu phức liên hợp - quan hệ tăng tiến '连... ...，也、都... ...何况... ...': ngay cả..., cũng... huống hồ...",
+                "Câu phức liên hợp - quan hệ tăng tiến '... ...，甚至... ...': ..., thậm chí...",
+                "Câu phức chính phụ - quan hệ nhân quả '因为... ...，所以... ...': vì..., nên...",
+                "Câu phức chính phụ - quan hệ nhân quả '由于... ...，所以（因此）... ...': do..., nên...",
+                "Câu phức chính phụ - quan hệ nhân quả '之所以... ...，是因为... ...': sở dĩ..., là vì...",
+                "Câu phức chính phụ - quan hệ nhân quả '既然... ...，就、那么... ...': đã..., thì ...",
+                "Câu phức chính phụ - quan hệ điều kiện '只有... ...，才... ...': chỉ có..., mới ...",
+                "Câu phức chính phụ - quan hệ điều kiện '只要... ...，就... ...': chỉ cần..., thì ...",
+                "Câu phức chính phụ - quan hệ điều kiện '无论... ...，都... ...': dù/bất kể..., cũng/đều ...",
+                "Câu phức chính phụ - quan hệ điều kiện '不管... ...，也、都... ...': cho dù/ bất luận..., cũng ...",
+                "Câu phức chính phụ - quan hệ điều kiện '除非... ...，才... ...': trừ khi..., mới ...",
+                "Câu phức chính phụ - quan hệ điều kiện '即使... ...，也... ...': dù cho..., cũng ...",
+                "Câu phức chính phụ - quan hệ giả thiết '如果... ...的话，就... ...': nếu..., thì ...",
+                "Câu phức chính phụ - quan hệ giả thiết '要是... ...，就... ...': nếu..., thì ...",
+                "Câu phức chính phụ - quan hệ giả thiết '假如... ...，那么... ...': giả dụ..., vậy thì ...",
+                "Câu phức chính phụ - quan hệ giả thiết '倘若... ...': giả sử...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt '... ...，只是... ...': ..., chỉ là ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt '... ...，不过... ...': ..., có điều là ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt '虽然... ...，但是... ...': tuy..., nhưng ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt '... ...，可是... ...': ..., nhưng ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt '... ...，却... ...': ..., lại ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt '... ...，然而... ...': ..., vậy mà/song ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt '尽管... ...，但是、但、可是、然而... ...': cho dù/dù là..., nhưng ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt '固然... ...，也... ...': tuy..., cũng ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt '就是... ...，也... ...': cho dù..., cũng ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt '哪怕... ...，也... ...': dù là..., cũng ...",
+                "Cấu trúc của câu chữ '把': Chủ ngữ + '把' + danh từ (tân ngữ) + động từ + thành phần sau.",
+                "Cấu trúc của câu bị động: Chủ ngữ + '被、叫、让' + danh từ (tân ngữ) + động từ + thành phần khác.",
+                "Cấu trúc câu tồn hiện: Nơi chốn + động từ + '着' + người/ vật.",
+                "Cấu trúc câu tồn hiện: Nơi chốn + '有' + người/ vật.",
+                "Cấu trúc câu tồn hiện: Nơi chốn + động từ + bổ ngữ xu hướng + người/ vật.",
+                "Cấu trúc câu tồn hiện: Nơi chốn/ danh từ chỉ thời gian + động từ + '了' + người/ vật.",
+                "Câu so sánh: A + '比' + B + kết quả so sánh.",
+                "A + 比 + B... = A跟B差不多",
+                "Câu so sánh kém: A + 没有 + B + (这么/那么) + kết quả so sánh.",
+                "A + 不如 + B =A没有B好",
+                "Câu so sánh ngang bằng: A + 跟 + B + 一样 + (thành phần thể hiện sự so sánh cụ thể)",
+                "Trong câu so sánh, nếu kết quả so sánh là các tính từ thì trước nó không có các từ chỉ mức độ như '很', '太', '非常'.",
+                "Trong câu so sánh, có thể rút gọn đối tượng so sánh sau chữ '比', còn trước chữ '比' thì không được.",
+                "Phó từ phủ định phải đặt trước chữ '被' trong câu bị động.",
+                "Phó từ phủ định phải đặt trước chữ '把'.",
+                "Trong bổ ngữ xu hướng thì địa điểm luôn đứng trước '来/去', ví dụ: 买回家来, ...",
+                "Với trường hợp động từ là động từ ly hợp thì ta có cấu trúc 'V + 起 + N + 来', ví dụ: 吵起架来, 下起雨来, ...",
+                "Hãy nhớ trật tự đúng của các tầng định ngữ là: định ngữ biểu thị quan hệ sở hữu, chỉ thị, số lượng, miêu tả (thường là tính từ), chủng loại.",
+                "Định ngữ luôn đứng trước trung tâm ngữ nhé!",
+                "Hãy nhớ trật tự đúng của các trạng ngữ là: trạng ngữ chỉ thời gian; phạm vi, tần suất, quan hệ, ngữ khí; địa điểm, trạng ngữ miêu tả chủ thể của hành động; chỉ không gian, phương hướng; mục đích, căn cứ, đối tượng; miêu tả động tác.",
+                "Lưu ý đừng gõ thiếu hoặc gõ sai các dấu câu: dấu phẩy, dấu chấm tranh, dấu chấm nha cả nhà."
+            ]
+        },
+        "530002": {
+            "tips": [
+                "Cả nhà nên viết theo một chủ đề rõ ràng nhé!",
+                "Xác định từ loại, cách dùng của 5 từ vựng.",
+                "Đừng quên dùng cả 5 từ đã cho sẵn nhé!",
+                "Bạn không cần phải viết 5 từ đã cho theo thứ tự đã có trong đề bài đâu ấy.",
+                "Từ không biết thì có thể dự đoán từ loại, sau đó viết câu đơn kết thúc bài.",
+                "Từ không biết thì có thể dự đoán từ loại của từ và đặt câu đơn nha!",
+                "Từ nào không biết thì hãy để viết sau cùng nhé!",
+                "Phạm vi viết an toàn là 80-100 chữ nha cả nhà.",
+                "Cả nhà chú ý vận dụng các liên từ để đoạn văn thêm mạch lạc, logic nhé!",
+                "Lưu ý đừng gõ thiếu hoặc gõ sai các dấu câu: dấu phẩy, dấu chấm tranh, dấu chấm nha cả nhà.",
+                "Đầu đoạn tuyệt đối đừng quên lùi vào 2 ô nhé!",
+                "Riêng đối với thi máy, nếu gặp từ mới bạn có thể đoán và đánh từ theo pinyin nhé!",
+                "Nếu không đoán được pinyin có thể gõ theo mẹo sau: gõ u + các bộ trong từ. Ví dụ: từ '哨' sẽ gõ là 'ukouxiao'.",
+                "Hãy dành một chút thời gian để soát lại bài nhé cả nhà.",
+                "Viết câu không nên quá dài, vượt quá 20 chữ dễ sai ngữ pháp. Chung quy lại 'viết dài - viết dai - viết dại'."
+            ]
+        },
+        "530003": {
+            "tips": [
+                "Chủ đề viết của bạn nhất định phải liên quan đến bức tranh nhé!",
+                "Đối với các bức tranh có bảng hiệu, có thể miêu tả đơn giản bảng hiệu đó trước rồi nói đến công dụng của nó trong cuộc sống.",
+                "Đối với các bức tranh có bảng hiệu, có thể đưa ra vấn đề liên quan đến bức tranh, nói đến nguyên nhân, cách giải quyết vấn đề đó và lý do lựa chọn cách ấy.",
+                "Đối với bức tranh có đồ vật, có thể liên tưởng tới chủ đề đạo lý cuộc sống, chủ đề nóng trong cuộc sống hoặc cũng có thể giới thiệu về tác dụng cùng trải nghiệm cá nhân với đồ vật trong tranh.",
+                "Đối với các bức tranh có con người, bạn có thể viết theo hướng bài văn miêu tả, kể chuyện, giới thiệu về kiến thức, nghị luận.",
+                "Phạm vi viết an toàn là 80-100 chữ nha cả nhà.",
+                "Đừng quên thêm câu mở đoạn và kết đoạn bạn nhé!",
+                "Viết giản đơn, không cần cố sử dụng các câu dài có ngữ pháp phức tạp đâu á.",
+                "Khéo léo bổ sung được từ 4 chữ, hoặc thành ngữ vào đoạn văn thì càng tuyệt nha!",
+                "Lưu ý đừng gõ thiếu hoặc gõ sai các dấu câu: dấu phẩy, dấu chấm tranh, dấu chấm nha cả nhà.",
+                "Đầu đoạn tuyệt đối đừng quên lùi vào 2 ô nhé!",
+                "Hãy dành một chút thời gian để soát lại bài nhe cả nhà."
+            ]
+        },
+        "review": {
+            "tips": [
+                "Hãy tranh thủ bổ sung từ vựng, cụm từ hay, cụm từ 4 chữ, thành ngữ càng nhiều càng tốt.",
+                "Học từ mới đừng học mỗi từ đó, hãy học từ theo cách đặt câu, bạn sẽ nhớ từ hơn đó.",
+                "Khi luyện đề nghe ở nhà, bạn nên để tốc độ 1.25x.",
+                "Lần 1 hãy nghe cả đoạn để đoán nội dung.",
+                "Lần 2 hãy nghe kỹ từng câu và tiến hành nhắc lại, sau đó đi tra và thống kê lại các từ mới.",
+                "Khi luyện phần đọc, hãy chăm chỉ tra và thống kê lại hết các từ mới bạn gặp nhé.",
+                "Làm càng nhiều đề càng tốt.",
+                "Đọc các bài văn mẫu tham khảo càng nhiều càng tốt.",
+                "Bạn nên luyện các loại đề khó như đề trong quyển Tinh giảng tinh luyện,... để đi thi đỡ bỡ ngỡ nhé!",
+                "Nếu bạn thi viết thì trong quá trình ôn thi cần chăm chỉ luyện viết nhé!"
+            ]
+        }
+    },
+    "4": {
+        "410001": {
+            "tips": [
+                "Hãy tranh thủ đọc lướt đáp án trước khi nghe và xác định từ khóa chính nhé!",
+                "Khi nghe hãy tập trung vào từ khóa chính trong đáp án mà bạn đã xác định nha!",
+                "Câu nào không biết làm thì hãy lựa chọn bừa đáp án rồi bỏ qua luôn để sang đọc và làm câu mới nha!"
+            ]
+        },
+        "410002": {
+            "tips": [
+                "Nên đọc lướt đáp án trước nha cả nhà.",
+                "Khi nghe phần này bạn nhớ tập trung vào các thông tin như tên nhân vật, giờ, địa điểm nhé!",
+                "Câu nào không biết làm thì hãy lựa chọn bừa đáp án rồi bỏ qua luôn để sang đọc và làm câu mới nha!"
+            ]
+        },
+        "410003": {
+            "tips": [
+                "Nên đọc lướt đáp án trước nha cả nhà.",
+                "Hãy vừa nghe vừa ghi chú lại số liệu hoặc thông tin quan trọng bạn nghe được nhé (nếu thi viết)!",
+                "Câu nào không biết làm thì hãy lựa chọn bừa đáp án rồi bỏ qua luôn để sang đọc và làm câu mới nha!"
+            ]
+        },
+        "420001": {
+            "tips": [
+                "Không cần điền tuần tự từ trên xuống dưới, câu nào dễ và chắc chắn thì nên chọn trước nha!",
+                "Hãy vận dụng phương pháp loại trừ để làm dạng này nhé!"
+            ]
+        },
+        "420002": {
+            "tips": [
+                "Trước tiên hãy đọc lướt các đáp án bài cho đã nhé!",
+                "Hãy để ý đến các liên từ xuất hiện trong các câu để tiến hành sắp xếp trước nhé!"
+            ]
+        },
+        "420003": {
+            "tips": [
+                "Nên đọc thật kỹ câu hỏi trước, rồi đọc lướt các đáp án của câu hỏi.",
+                "Không cần cố đọc hết chi tiết cả đoạn văn từ đầu đến cuối đâu.",
+                "Đọc lướt đoạn văn để tìm ra vị trí có chứa nội dung câu hỏi nhé!",
+                "Trong câu, kết cấu \"giới từ + tân ngữ\" sẽ đứng trước động từ.",
+                "Trong câu, thời gian và địa điểm luôn đặt trước hành động.",
+                "Các động từ năng nguyện luôn đứng trước địa điểm.",
+                "Câu dùng bổ ngữ thời lượng có chưa động từ ly hợp thì bổ ngữ sẽ xen giữa động từ ly hợp nhé.",
+                "Trợ từ có thể đứng sau 1 từ, 1 cụm từ hoặc 1 câu.",
+                "Bổ ngữ kết quả phải đặt ngay sau động từ.",
+                "Vị trí của giới từ là đứng trước đại từ, danh từ nhé!",
+                "Câu phức liên hợp - quan hệ đẳng lập \"... ...，也... ...\": ..., cũng...",
+                "Câu phức liên hợp - quan hệ đẳng lập \"又... ...，又... ...\": vừa..., vừa...",
+                "Câu phức liên hợp - quan hệ đẳng lập \"一边... ...，一边... ...\": vừa..., vừa...",
+                "Câu phức liên hợp - quan hệ đẳng lập \"一面... ...，一面... ...\": một mặt..., một mặt thì...",
+                "Câu phức liên hợp - quan hệ đẳng lập \"不是... ..., 而是... ...\": không phải..., mà là...",
+                "Câu phức liên hợp - quan hệ đẳng lập \"既... ...，又... ...\": vừa..., vừa...",
+                "Câu phức liên hợp - quan hệ trước sau \"... ...，就... ...\": ..., liền...",
+                "Câu phức liên hợp - quan hệ trước sau \"... ...，才... ...\": ..., mới...",
+                "Câu phức liên hợp - quan hệ trước sau \"... ...，又... ...\": ..., liền...",
+                "Câu phức liên hợp - quan hệ trước sau \"... ...，然后... ...\": ..., sau đó...",
+                "Câu phức liên hợp - quan hệ trước sau \"一... ...，就... ...\": hễ..., thì...",
+                "Câu phức liên hợp - quan hệ trước sau \"... ...，于是... ...\": ..., thế là...",
+                "Câu phức liên hợp - quan hệ lựa chọn \"或者... ...，或者... ...\": hoặc là..., hoặc là...",
+                "Câu phức liên hợp - quan hệ lựa chọn \"要么... ...，要么... ...\": hoặc là..., hoặc là...",
+                "Câu phức liên hợp - quan hệ lựa chọn \"是... ...，还是... ...\": là..., hay là...",
+                "Câu phức liên hợp - quan hệ lựa chọn \"不是... ...，就是... ...\": không phải là..., thì là...",
+                "Câu phức liên hợp - quan hệ lựa chọn \"与其... ...，不如... ...\": thà..., chả...",
+                "Câu phức liên hợp - quan hệ lựa chọn \"宁可... ...，也、绝不... ...\": thà..., cũng không...",
+                "Câu phức liên hợp - quan hệ tăng tiến \"不但、不仅、不光... ...，而且... ...\": không những..., mà còn...",
+                "Câu phức liên hợp - quan hệ tăng tiến \"不但... ...，也、还... ...\": không chỉ..., còn/cũng...",
+                "Câu phức liên hợp - quan hệ tăng tiến \"连... ...，也、都... ...何况... ...\": ngay cả..., cũng... huống hồ...",
+                "Câu phức liên hợp - quan hệ tăng tiến \"... ...，甚至... ...\": ..., thậm chí...",
+                "Câu phức chính phụ - quan hệ nhân quả \"因为... ...，所以... ...\": vì..., nên...",
+                "Câu phức chính phụ - quan hệ nhân quả \"由于... ...，所以（因此）... ...\": do..., nên...",
+                "Câu phức chính phụ - quan hệ nhân quả \"之所以... ...，是因为... ...\": sở dĩ..., là vì...",
+                "Câu phức chính phụ - quan hệ nhân quả \"既然... ...，就、那么... ...\": đã..., thì ...",
+                "Câu phức chính phụ - quan hệ điều kiện \"只有... ...，才... ...\": chỉ có..., mới ...",
+                "Câu phức chính phụ - quan hệ điều kiện \"只要... ...，就... ...\": chỉ cần..., thì ...",
+                "Câu phức chính phụ - quan hệ điều kiện \"无论... ...，都... ...\": dù/bất kể..., cũng/đều ...",
+                "Câu phức chính phụ - quan hệ điều kiện \"不管... ...，也、都... ...\": cho dù/ bất luận..., cũng ...",
+                "Câu phức chính phụ - quan hệ điều kiện \"除非... ...，才... ...\": trừ khi..., mới ...",
+                "Câu phức chính phụ - quan hệ điều kiện \"即使... ...，也... ...\": dù cho..., cũng ...",
+                "Câu phức chính phụ - quan hệ giả thiết \"如果... ...的话，就... ...\": nếu..., thì ...",
+                "Câu phức chính phụ - quan hệ giả thiết \"要是... ...，就... ...\": nếu..., thì ...",
+                "Câu phức chính phụ - quan hệ giả thiết \"假如... ...，那么... ...\": giả dụ..., vậy thì ...",
+                "Câu phức chính phụ - quan hệ giả thiết \"倘若... ...\": giả sử...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt \"... ...，只是... ...\": ..., chỉ là ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt \"... ...，不过... ...\": ..., có điều là ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt \"虽然... ...，但是... ...\": tuy..., nhưng ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt \"... ...，可是... ...\": ..., nhưng ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt \"... ...，却... ...\": ..., lại ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt \"... ...，然而... ...\": ..., vậy mà/song ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt \"尽管... ...，但是、但、可是、然而... ...\": cho dù/dù là..., nhưng ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt \"固然... ...，也... ...\": tuy..., cũng ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt \"就是... ...，也... ...\": cho dù..., cũng ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt \"哪怕... ...，也... ...\": dù là..., cũng ...",
+                "Cấu trúc của câu chữ \"把\": Chủ ngữ + \"把\" + danh từ (tân ngữ) + động từ + thành phần sau.",
+                "Cấu trúc của câu bị động: Chủ ngữ + \"被、叫、让\" + danh từ (tân ngữ) + động từ + thành phần khác.",
+                "Cấu trúc câu tồn hiện: Nơi chốn + động từ + \"着\" + người/ vật.",
+                "Cấu trúc câu tồn hiện: Nơi chốn + \"有\" + người/ vật.",
+                "Cấu trúc câu tồn hiện: Nơi chốn + động từ + bổ ngữ xu hướng + người/ vật.",
+                "Cấu trúc câu tồn hiện: Nơi chốn/ danh từ chỉ thời gian + động từ + \"了\" + người/ vật.",
+                "Câu so sánh: A + \"比\" + B + kết quả so sánh.",
+                "A + 比 + B... = A跟B差不多",
+                "Câu so sánh kém: A + 没有 + B + (这么/那么) + kết quả so sánh.",
+                "A + 不如 + B =A没有B好",
+                "Câu so sánh ngang bằng: A + 跟 + B + 一样 + (thành phần thể hiện sự so sánh cụ thể)",
+                "Phó từ phủ định phải đặt trước chữ \"被\" trong câu bị động.",
+                "Phó từ phủ định phải đặt trước chữ \"把\".",
+                "Trong bổ ngữ xu hướng thì địa điểm luôn đứng trước \"来/去\", ví dụ: 买回家来, ...",
+                "Với trường hợp động từ là động từ ly hợp thì ta có cấu trúc \"V + 起 + N + 来\", ví dụ: 吵起架来, 下起雨来, ...",
+                "Hãy nhớ trật tự đúng của các tầng định ngữ là: định ngữ biểu thị quan hệ sở hữu, chỉ thị, số lượng, miêu tả (thường là tính từ), chủng loại.",
+                "Định ngữ luôn đứng trước trung tâm ngữ nhé!",
+                "Hãy nhớ trật tự đúng của các trạng ngữ là: trạng ngữ chỉ thời gian; phạm vi, tần suất, quan hệ, ngữ khí; địa điểm, trạng ngữ miêu tả chủ thể của hành động; chỉ không gian, phương hướng; mục đích, căn cứ, đối tượng; miêu tả động tác."
+            ]
+        },
+        "430001": {
+            "tips": [
+                "Cả nhà có thể lấy động từ làm trung tâm để sắp xếp các thành phần còn lại nha!",
+                "Lưu ý đừng gõ thiếu hoặc gõ sai các dấu câu: dấu phẩy, dấu chấm tranh, dấu chấm nha cả nhà."
+            ]
+        },
+        "430002": {
+            "tips": [
+                "Đặt câu đơn giản, đúng ngữ pháp là được nha, không cần quá cầu kỳ đâu.",
+                "Câu bạn đặt phải chứa từ đã cho đó nhé!",
+                "Lưu ý đừng gõ thiếu hoặc gõ sai các dấu câu: dấu phẩy, dấu chấm tranh, dấu chấm nha cả nhà.",
+                "Từ không biết thì có thể dự đoán từ loại của từ và đặt câu đơn nha!",
+                "Dùng \"他\" hoặc \"她\" phù hợp với giới tính người trong ảnh.",
+                "Riêng đối với thi máy, nếu gặp từ mới bạn có thể đoán và đánh từ theo pinyin nhé!",
+                "Nếu không đoán được pinyin có thể gõ theo mẹo sau: gõ u + các bộ trong từ. Ví dụ: từ \"哨\" sẽ gõ là \"ukouxiao\".",
+                "Trong câu, kết cấu \"giới từ + tân ngữ\" sẽ đứng trước động từ.",
+                "Trong câu, thời gian và địa điểm luôn đặt trước hành động.",
+                "Các động từ năng nguyện luôn đứng trước địa điểm.",
+                "Câu dùng bổ ngữ thời lượng có chưa động từ ly hợp thì bổ ngữ sẽ xen giữa động từ ly hợp nhé.",
+                "Trợ từ có thể đứng sau 1 từ, 1 cụm từ hoặc 1 câu.",
+                "Bổ ngữ kết quả phải đặt ngay sau động từ.",
+                "Vị trí của giới từ là đứng trước đại từ, danh từ nhé!",
+                "Câu phức liên hợp - quan hệ đẳng lập \"... ...，也... ...\": ..., cũng...",
+                "Câu phức liên hợp - quan hệ đẳng lập \"又... ...，又... ...\": vừa..., vừa...",
+                "Câu phức liên hợp - quan hệ đẳng lập \"一边... ...，一边... ...\": vừa..., vừa...",
+                "Câu phức liên hợp - quan hệ đẳng lập \"一面... ...，一面... ...\": một mặt..., một mặt thì...",
+                "Câu phức liên hợp - quan hệ đẳng lập \"不是... ..., 而是... ...\": không phải..., mà là...",
+                "Câu phức liên hợp - quan hệ đẳng lập \"既... ...，又... ...\": vừa..., vừa...",
+                "Câu phức liên hợp - quan hệ trước sau \"... ...，就... ...\": ..., liền...",
+                "Câu phức liên hợp - quan hệ trước sau \"... ...，才... ...\": ..., mới...",
+                "Câu phức liên hợp - quan hệ trước sau \"... ...，又... ...\": ..., liền...",
+                "Câu phức liên hợp - quan hệ trước sau \"... ...，然后... ...\": ..., sau đó...",
+                "Câu phức liên hợp - quan hệ trước sau \"一... ...，就... ...\": hễ..., thì...",
+                "Câu phức liên hợp - quan hệ trước sau \"... ...，于是... ...\": ..., thế là...",
+                "Câu phức liên hợp - quan hệ lựa chọn \"或者... ...，或者... ...\": hoặc là..., hoặc là...",
+                "Câu phức liên hợp - quan hệ lựa chọn \"要么... ...，要么... ...\": hoặc là..., hoặc là...",
+                "Câu phức liên hợp - quan hệ lựa chọn \"是... ...，还是... ...\": là..., hay là...",
+                "Câu phức liên hợp - quan hệ lựa chọn \"不是... ...，就是... ...\": không phải là..., thì là...",
+                "Câu phức liên hợp - quan hệ lựa chọn \"与其... ...，不如... ...\": thà..., chả...",
+                "Câu phức liên hợp - quan hệ lựa chọn \"宁可... ...，也、绝不... ...\": thà..., cũng không...",
+                "Câu phức liên hợp - quan hệ tăng tiến \"不但、不仅、不光... ...，而且... ...\": không những..., mà còn...",
+                "Câu phức liên hợp - quan hệ tăng tiến \"不但... ...，也、还... ...\": không chỉ..., còn/cũng...",
+                "Câu phức liên hợp - quan hệ tăng tiến \"连... ...，也、都... ...何况... ...\": ngay cả..., cũng... huống hồ...",
+                "Câu phức liên hợp - quan hệ tăng tiến \"... ...，甚至... ...\": ..., thậm chí...",
+                "Câu phức chính phụ - quan hệ nhân quả \"因为... ...，所以... ...\": vì..., nên...",
+                "Câu phức chính phụ - quan hệ nhân quả \"由于... ...，所以（因此）... ...\": do..., nên...",
+                "Câu phức chính phụ - quan hệ nhân quả \"之所以... ...，是因为... ...\": sở dĩ..., là vì...",
+                "Câu phức chính phụ - quan hệ nhân quả \"既然... ...，就、那么... ...\": đã..., thì ...",
+                "Câu phức chính phụ - quan hệ điều kiện \"只有... ...，才... ...\": chỉ có..., mới ...",
+                "Câu phức chính phụ - quan hệ điều kiện \"只要... ...，就... ...\": chỉ cần..., thì ...",
+                "Câu phức chính phụ - quan hệ điều kiện \"无论... ...，都... ...\": dù/bất kể..., cũng/đều ...",
+                "Câu phức chính phụ - quan hệ điều kiện \"不管... ...，也、都... ...\": cho dù/ bất luận..., cũng ...",
+                "Câu phức chính phụ - quan hệ điều kiện \"除非... ...，才... ...\": trừ khi..., mới ...",
+                "Câu phức chính phụ - quan hệ điều kiện \"即使... ...，也... ...\": dù cho..., cũng ...",
+                "Câu phức chính phụ - quan hệ giả thiết \"如果... ...的话，就... ...\": nếu..., thì ...",
+                "Câu phức chính phụ - quan hệ giả thiết \"要是... ...，就... ...\": nếu..., thì ...",
+                "Câu phức chính phụ - quan hệ giả thiết \"假如... ...，那么... ...\": giả dụ..., vậy thì ...",
+                "Câu phức chính phụ - quan hệ giả thiết \"倘若... ...\": giả sử...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt \"... ...，只是... ...\": ..., chỉ là ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt \"... ...，不过... ...\": ..., có điều là ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt \"虽然... ...，但是... ...\": tuy..., nhưng ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt \"... ...，可是... ...\": ..., nhưng ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt \"... ...，却... ...\": ..., lại ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt \"... ...，然而... ...\": ..., vậy mà/song ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt \"尽管... ...，但是、但、可是、然而... ...\": cho dù/dù là..., nhưng ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt \"固然... ...，也... ...\": tuy..., cũng ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt \"就是... ...，也... ...\": cho dù..., cũng ...",
+                "Câu phức chính phụ - quan hệ chuyển ngoặt \"哪怕... ...，也... ...\": dù là..., cũng ...",
+                "Cấu trúc của câu chữ \"把\": Chủ ngữ + \"把\" + danh từ (tân ngữ) + động từ + thành phần sau.",
+                "Cấu trúc của câu bị động: Chủ ngữ + \"被、叫、让\" + danh từ (tân ngữ) + động từ + thành phần khác.",
+                "Cấu trúc câu tồn hiện: Nơi chốn + động từ + \"着\" + người/ vật.",
+                "Cấu trúc câu tồn hiện: Nơi chốn + \"有\" + người/ vật.",
+                "Cấu trúc câu tồn hiện: Nơi chốn + động từ + bổ ngữ xu hướng + người/ vật.",
+                "Cấu trúc câu tồn hiện: Nơi chốn/ danh từ chỉ thời gian + động từ + \"了\" + người/ vật.",
+                "Câu so sánh: A + \"比\" + B + kết quả so sánh.",
+                "A + 比 + B... = A跟B差不多",
+                "Câu so sánh kém: A + 没有 + B + (这么/那么) + kết quả so sánh.",
+                "A + 不如 + B =A没有B好",
+                "Câu so sánh ngang bằng: A + 跟 + B + 一样 + (thành phần thể hiện sự so sánh cụ thể)",
+                "Phó từ phủ định phải đặt trước chữ \"被\" trong câu bị động.",
+                "Phó từ phủ định phải đặt trước chữ \"把\".",
+                "Trong bổ ngữ xu hướng thì địa điểm luôn đứng trước \"来/去\", ví dụ: 买回家来, ...",
+                "Với trường hợp động từ là động từ ly hợp thì ta có cấu trúc \"V + 起 + N + 来\", ví dụ: 吵起架来, 下起雨来, ...",
+                "Hãy nhớ trật tự đúng của các tầng định ngữ là: định ngữ biểu thị quan hệ sở hữu, chỉ thị, số lượng, miêu tả (thường là tính từ), chủng loại.",
+                "Định ngữ luôn đứng trước trung tâm ngữ nhé!",
+                "Hãy nhớ trật tự đúng của các trạng ngữ là: trạng ngữ chỉ thời gian; phạm vi, tần suất, quan hệ, ngữ khí; địa điểm, trạng ngữ miêu tả chủ thể của hành động; chỉ không gian, phương hướng; mục đích, căn cứ, đối tượng; miêu tả động tác."
+            ]
+        }
+    },
+    "3": {
+        "310001": {
+            "tips": [
+                "Nên quan sát ảnh trước khi nghe nhé!"
+            ]
+        },
+        "310002": {
+            "tips": [
+                "Hãy tranh thủ đọc lướt đáp án trước khi nghe và xác định từ khóa chính nhé!",
+                "Khi nghe hãy tập trung vào từ khóa chính trong đáp án mà bạn đã xác định nha!",
+                "Câu nào nghe 2 lần mà vẫn không biết làm thì hãy lựa chọn bừa đáp án rồi bỏ qua luôn để sang đọc và làm câu mới nha!"
+            ]
+        },
+        "310003": {
+            "tips": [
+                "Nên đọc lướt đáp án trước nha cả nhà.",
+                "Câu nào nghe 2 lần mà vẫn không biết làm thì hãy lựa chọn bừa đáp án rồi bỏ qua luôn để sang đọc và làm câu mới nha!"
+            ]
+        },
+        "310004": {
+            "tips": [
+                "Nên đọc lướt đáp án trước nha cả nhà.",
+                "Hãy vừa nghe vừa ghi chú lại số liệu hoặc thông tin quan trọng bạn nghe được nhé (nếu thi viết)!",
+                "Câu nào nghe 2 lần mà vẫn không biết làm thì hãy lựa chọn bừa đáp án rồi bỏ qua luôn để sang đọc và làm câu mới nha!"
+            ]
+        },
+        "320001": {
+            "tips": [
+                "Nên đọc hết 5 câu ở phía trên trước rồi hẵng xuống làm từng câu ở phía dưới nhé, như vậy sẽ nhanh hơn đó!"
+            ]
+        },
+        "320002": {
+            "tips": [
+                "Không cần điền tuần tự từ trên xuống dưới, câu nào dễ và chắc chắn thì nên chọn trước nha!",
+                "Hãy vận dụng phương pháp loại trừ để làm dạng này nhé!",
+                "Nhớ loại đáp án được điền trong phần ví dụ ra nhé!"
+            ]
+        },
+        "320003": {
+            "tips": [
+                "Nên đọc thật kỹ câu hỏi trước, rồi đọc lướt các đáp án của câu hỏi.",
+                "Đọc lướt đoạn văn để tìm ra vị trí có chứa nội dung câu hỏi nhé!"
+            ]
+        },
+        "330001": {
+            "tips": [
+                "Cả nhà có thể lấy động từ làm trung tâm để sắp xếp các thành phần còn lại nha!",
+                "Định ngữ luôn đứng trước danh từ trung tâm ngữ.",
+                "Trạng ngữ thường đứng trước động từ.",
+                "Bổ ngữ thường đứng sau động từ.",
+                "Tân ngữ thường là danh từ hoặc đại từ và đứng sau động từ hoặc giới từ.",
+                "Lưu ý đừng gõ thiếu hoặc gõ sai các dấu câu: dấu phẩy, dấu chấm tranh, dấu chấm nha cả nhà."
+            ]
+        },
+        "330002": {
+            "tips": [
+                "Riêng đối với thi máy, nếu gặp từ mới bạn có thể đoán và đánh từ theo pinyin nhé!",
+                "Nếu không đoán được pinyin có thể gõ theo mẹo sau: gõ u + các bộ trong từ. Ví dụ: từ \"哨\" sẽ gõ là \"ukouxiao\"."
+            ]
+        }
+    }
+}

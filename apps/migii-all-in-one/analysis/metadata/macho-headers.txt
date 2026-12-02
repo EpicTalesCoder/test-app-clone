@@ -1,0 +1,14 @@
+=== Migii HSK-2.0.7.ipa (Payload/Migii HSK.app/Migii HSK) ===
+  BundleID: com.eup.migiihsk | Ver: 2.0.7 (123) | MinOS: 10.0
+  Main Mach-O (16384195 B): [{"cputype": "0x100000c", "ncmds": 156, "cryptid": 0, "cryptoff": 1916928, "cryptsize": 4096, "platform": 2, "minos": "14.0.0", "sdk": "18.2.0"}]
+=== Migii JLPT-6.3.1.ipa (Payload/Migii.app/Migii) ===
+  BundleID: com.eup.mytest | Ver: 6.3.1 (450) | MinOS: 10.0
+  Main Mach-O (50675728 B): [{"cputype": "0x100000c", "ncmds": 184, "cryptid": 0, "cryptoff": 8687616, "cryptsize": 4096, "platform": 2, "minos": "13.0.0", "sdk": "26.4.0"}]
+=== Migii TOEIC®-2.0.0.ipa (Payload/Migii TOEIC┬«.app/Migii TOEIC┬«) ===
+  BundleID: com.eup.migiitoeic | Ver: 2.0.0 (105) | MinOS: 10.0
+  Main Mach-O (15514112 B): [{"cputype": "0x100000c", "ncmds": 141, "cryptid": 0, "cryptoff": 2654208, "cryptsize": 4096, "platform": 2, "minos": "15.0.0", "sdk": "26.2.0"}]
+=== Migii TOPIK-1.8.32.ipa (Payload/Runner.app/Runner) ===
+  BundleID: eup.mobi.migiitopik | Ver: 1.8.32 (191) | MinOS: 10.0
+  Main Mach-O (55505923 B): [{"cputype": "0x100000c", "ncmds": 168, "cryptid": 0, "cryptoff": 1761280, "cryptsize": 4096, "platform": 2, "minos": "12.0.0", "sdk": "17.5.0"}]
+  App.framework (20122227 B): [{"cputype": "0x100000c", "ncmds": 17, "cryptid": 0, "cryptoff": 16384, "cryptsize": 19841024, "platform": 2, "minos": "12.0.0", "sdk": "17.5.0"}]
+  Flutter.framework (9776243 B): [{"cputype": "0x100000c", "ncmds": 29, "cryptid": 0, "cryptoff": 16384, "cryptsize": 8962048, "platform": 2, "minos": "12.0.0", "sdk": "17.0.0"}]

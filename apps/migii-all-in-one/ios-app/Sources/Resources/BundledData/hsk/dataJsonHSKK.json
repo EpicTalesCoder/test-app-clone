@@ -1,0 +1,178 @@
+[
+  {
+    "nameHSK": 3,
+    "practiceObject": [
+      {
+        "idKind": "HSKKSC1",
+        "nameShowVN": "Lắng nghe và lặp lại",
+        "nameDesVN": "Lắng nghe và lặp lại câu bạn vừa nghe",
+        "titleVN": "Đánh giá và chấm điểm thí sinh dựa trên các tiêu chí sau:\n- Thí sinh sẽ nhận điểm cao khi họ có thể lặp lại câu mà họ vừa nghe đúng\n- Thí sinh sẽ nhận điểm trung bình khi họ không thể lặp lại câu mà họ vừa nghe hoàn chỉnh\n- Thí sinh sẽ nhận điểm thấp khi nội dung lặp lại của thí sinh không có quan hệ gì với nội dung của câu vừa nghe",
+        "titleEN": "Evaluate and score candidates based on the following criteria:\n- Candidates will get a high score when they can correctly repeat the sentence they have just heard\n- Candidates will get the average when they cannot repeat to complete the sentence they just heard\n- Candidates will get a low score when the content of the candidate's repetition has little relation to the content of the sentence just heard",
+        "titleFR": "Évaluez et notez les candidats en fonction des critères suivants :\n- Les candidats obtiendront un score élevé s'ils peuvent répéter correctement la phrase qu'ils viennent d'entendre\n- Les candidats obtiendront la moyenne s'ils ne peuvent pas répéter correctement la phrase qu'ils viennent d'entendre\n- Les candidats obtiendront un faible score si le contenu de leur répétition a peu de rapport avec le contenu de la phrase entendue",
+        "titleKO": "다음 기준에 따라 후보자들을 평가하고 점수를 매깁니다:\n- 후보자들이 방금 들은 문장을 정확하게 따라 말하면 높은 점수를 받습니다\n- 후보자들이 문장을 완전하게 따라 말하지 못하면 평균 점수를 받습니다\n- 후보자들의 따라 말은 방금 들은 문장의 내용과 거의 관련이 없을 경우 낮은 점수를 받습니다",
+        "titleJA": "次の基準に基づいて候補者を評価・採点します：\n- 候補者は聞いた文を正しく繰り返せば高得点となります\n- 候補者は聞いた文を完全に繰り返せない場合は平均得点となります\n- 候補者の繰り返し内容が聞いた文とあまり関係がない場合は低得点となります",
+        "titleRU": "Оцените и выставите баллы кандидатам на основе следующих критериев:\n- Кандидаты получат высокий балл, когда смогут правильно повторить предложение, которое только что услышали.\n- Кандидаты получат средний балл, если они не смогут повторить предложение, которое только что услышали.\n- Кандидаты получат низкий балл, если содержание их повторения имеет мало отношения к содержанию только что услышанного предложения.",
+        "isLock": false,
+        "idType": 4
+      },
+      {
+        "idKind": "HSKKSC2",
+        "nameShowVN": "Lắng nghe và trả lời",
+        "nameDesVN": "Trả lời câu hỏi sau khi lắng nghe bản ghi",
+        "titleVN": "Đánh giá và chấm điểm thí sinh dựa trên các tiêu chí sau:\n- Thí sinh sẽ nhận điểm cao khi họ có thể trả lời câu hỏi một cách chính xác và ngắn gọn\n- Thí sinh sẽ đạt điểm trung bình khi họ có thể trả lời câu hỏi một cách chính xác nhưng có sự tạm dừng, lặp lại hoặc lỗi ngữ pháp\n- Thí sinh sẽ nhận điểm thấp khi nội dung của câu trả lời không rõ ràng và không đúng",
+        "titleEN": "Evaluate and score candidates based on the following criteria:\n- Candidates will get high scores when they can answer questions accurately and concisely\n- Candidates will achieve the average score when they can answer the question correctly but with pauses, repetitions or grammatical errors\n- Candidates will get a low score when the content of the answer is not clear and not on point",
+        "titleFR": "Évaluez et notez les candidats en fonction des critères suivants :\n- Les candidats obtiendront un score élevé s'ils peuvent répondre aux questions avec précision et concision\n- Les candidats obtiendront un score moyen s'ils peuvent répondre correctement à la question mais avec des pauses, des répétitions ou des erreurs grammaticales\n- Les candidats obtiendront un faible score si le contenu de la réponse n'est pas clair et n'est pas pertinent",
+        "titleKO": "다음 기준에 따라 후보자들을 평가하고 점수를 매깁니다:\n- 후보자들이 정확하고 간결하게 답변할 경우 높은 점수를 받습니다\n- 후보자들이 질문에 정확하게 답변하지만 일시적인 중단, 반복 또는 문법적 오류가 있을 경우 평균 점수를 받습니다\n- 후보자들의 답변 내용이 분명하지 않고 중요하지 않을 경우 낮은 점수를 받습니다",
+        "titleJA": "次の基準に基づいて候補者を評価・採点します：\n- 候補者は正確かつ簡潔に質問に答えれば高得点となります\n- 候補者は質問に正しく答えるが、一時停止や繰り返し、文法の誤りがある場合は平均得点となります\n- 候補者の回答の内容が明確でなく、的を射ていない場合は低得点となります",
+        "titleRU": "Оцените и выставьте баллы кандидатам на основе следующих критериев:\n- Кандидаты получат высокие баллы, когда смогут точно и кратко ответить на вопросы.\n- Кандидаты достигнут среднего балла, если смогут правильно ответить на вопрос, но с паузами, повторениями или грамматическими ошибками.\n- Кандидаты получат низкий балл, если содержание ответа не ясно и не соответствует теме.",
+        "isLock": false,
+        "idType": 5
+      },
+      {
+        "idKind": "HSKKSC3",
+        "nameShowVN": "Trả lời câu hỏi",
+        "nameDesVN": "Câu hỏi sẽ được hiển thị trên đề thi (kèm theo phiên âm). Thí sinh trả lời câu hỏi, mỗi câu trả lời yêu cầu ít nhất 5 câu",
+        "titleVN": "Đánh giá và chấm điểm thí sinh dựa trên các tiêu chí sau:\n- Kiểm tra chủ yếu kiểm tra khả năng diễn đạt đoạn văn, vì vậy câu trả lời phải có ít nhất năm câu và xoay quanh chủ đề của câu hỏi\n- Thí sinh sẽ nhận điểm cao khi họ có thể trả lời câu hỏi với nội dung phong phú, diễn đạt trôi chảy, ít gián đoạn, lặp lại và lỗi ngữ pháp\n- Thí sinh sẽ đạt điểm trung bình khi họ có thể trả lời câu hỏi nhưng lượng thông tin khá nhỏ, bị gián đoạn, lặp lại và sai ngữ pháp\n- Thí sinh sẽ nhận điểm thấp khi nội dung câu trả lời không liên quan đến câu hỏi, lượng thông tin rất ít\n- Thí sinh không trả lời sẽ bị coi là không điểm",
+        "titleEN": "Evaluate and score candidates based on the following criteria:\n- The test mainly tests the ability to express the passage, so the answer should be at least five sentences and revolve around the topic of the question\n- Candidates will get high scores when they can answer questions with rich content, fluent expression, less interruption, repetition, and grammatical errors\n- Candidates will get an average score when they can answer the question but the amount of information is quite small, interrupted, repeated, and grammatically incorrect\n- Candidates will get a low score when the content of the answer is not related to the question, the amount of information is very little\n- Candidates who do not answer will be considered no points",
+        "titleFR": "Évaluez et notez les candidats en fonction des critères suivants :\n- Le test évalue principalement la capacité à exprimer le passage, donc la réponse doit comporter au moins cinq phrases et tourner autour du sujet de la question\n- Les candidats obtiendront un score élevé s'ils peuvent répondre aux questions avec un contenu riche, une expression fluide, peu d'interruptions, de répétitions et d'erreurs grammaticales\n- Les candidats obtiendront un score moyen s'ils peuvent répondre à la question, mais que la quantité d'informations est assez faible, avec des interruptions, des répétitions et des erreurs grammaticales\n- Les candidats obtiendront un faible score si le contenu de la réponse n'est pas lié à la question et que la quantité d'informations est très faible\n- Les candidats qui ne répondent pas n'auront pas de points",
+        "titleKO": "다음 기준에 따라 후보자들을 평가하고 점수를 매깁니다:\n- 시험은 주로 지문 표현 능력을 테스트하기 때문에 답변은 최소한 다섯 문장이며 문제 주제를 중심으로 돌아가야 합니다\n- 후보자들이 풍부한 내용으로 질문에 답변할 경우 높은 점수를 받습니다. 말이 능숙하고 중단, 반복 및 문법적 오류가 적어야 합니다\n- 후보자들이 문제에 답변할 수 있지만 정보 양이 상당히 적고, 중단, 반복 및 문법적 오류가 있을 경우 평균 점수를 받습니다\n- 후보자들이 답변 내용이 문제와 관련이 없거나 정보 양이 매우 적을 경우 낮은 점수를 받습니다\n- 답변을 하지 않은 후보자들은 점수 없음으로 간주합니다",
+        "titleJA": "次の基準に基づいて候補者を評価・採点します：\n- テストは主に文章を表現する能力を試験しますので、回答は少なくとも五つの文章であり、質問の内容を中心に回るべきです\n- 候補者は豊かな内容、流暢な表現、少ない中断、繰り返し、文法の誤りを持つ質問に答えれば高得点となります\n- 候補者は質問に答えることができますが、情報量がかなり少なく、中断、繰り返し、文法的に誤っている場合は平均得点となります\n- 候補者の回答の内容が質問に関連しておらず、情報量が非常に少ない場合は低得点となります\n- 回答しない候補者は評価なしとなります",
+        "titleRU": "Оценка и выставление баллов кандидатам основаны на следующих критериях:\n- Тест в основном проверяет способность выражать содержание текста, поэтому ответ должен состоять как минимум из пяти предложений и касаться темы вопроса.\n- Кандидаты получат высокие баллы, когда смогут дать ответы с богатым содержанием, беглым изложением, меньшим количеством прерываний, повторов и грамматических ошибок.\n- Кандидаты получат средний балл, когда смогут ответить на вопрос, но с небольшим количеством информации, прерываний, повторов и грамматических ошибок.\n- Кандидаты получат низкий балл, когда содержание ответа не связано с вопросом, и количество информации очень мало.\n- Кандидаты, не давшие ответа, не получат баллов.",
+        "isLock": true,
+        "idType": 6
+      }
+    ]
+  },
+  {
+    "nameHSK": 4,
+    "practiceObject": [
+        {
+          "idKind": "HSKKTC1",
+          "nameShowVN": "Lắng nghe và lặp lại",
+          "nameDesVN": "Lắng nghe và lặp lại câu bạn vừa nghe",
+          "titleVN": "Đánh giá và chấm điểm thí sinh dựa trên các tiêu chí sau:\n- Thí sinh sẽ nhận điểm cao khi họ có thể lặp lại câu mà họ vừa nghe đúng\n- Thí sinh sẽ nhận điểm trung bình khi họ không thể lặp lại câu mà họ vừa nghe hoàn chỉnh\n- Thí sinh sẽ nhận điểm thấp khi nội dung lặp lại của thí sinh không có quan hệ gì với nội dung của câu vừa nghe",
+          "titleEN": "Evaluate and score candidates based on the following criteria:\n- Candidates will get a high score when they can correctly repeat the sentence they have just heard\n- Candidates will get the average when they cannot repeat to complete the sentence they just heard\n- Candidates will get a low score when the content of the candidate's repetition has little relation to the content of the sentence just heard",
+          "titleFR": "Évaluez et notez les candidats en fonction des critères suivants :\n- Les candidats obtiendront un score élevé s'ils peuvent répéter correctement la phrase qu'ils viennent d'entendre\n- Les candidats obtiendront la moyenne s'ils ne peuvent pas répéter correctement la phrase qu'ils viennent d'entendre\n- Les candidats obtiendront un faible score si le contenu de leur répétition a peu de rapport avec le contenu de la phrase entendue",
+          "titleKO": "다음 기준에 따라 후보자들을 평가하고 점수를 매깁니다:\n- 후보자들이 방금 들은 문장을 정확하게 따라 말하면 높은 점수를 받습니다\n- 후보자들이 문장을 완전하게 따라 말하지 못하면 평균 점수를 받습니다\n- 후보자들의 따라 말은 방금 들은 문장의 내용과 거의 관련이 없을 경우 낮은 점수를 받습니다",
+          "titleJA": "次の基準に基づいて候補者を評価・採点します：\n- 候補者は聞いた文を正しく繰り返せば高得点となります\n- 候補者は聞いた文を完全に繰り返せない場合は平均得点となります\n- 候補者の繰り返し内容が聞いた文とあまり関係がない場合は低得点となります",
+          "titleRU": "Оценка и выставление баллов кандидатам основаны на следующих критериях:\n- Кандидаты получат высокий балл, если они смогут правильно повторить предложение, которое они только что услышали.\n- Кандидаты получат средний балл, если не смогут повторить и завершить предложение, которое они только что услышали.\n- Кандидаты получат низкий балл, если содержание их повторения мало связано с содержанием услышанного предложения.",
+          "isLock": false,
+          "idType": 4
+        },
+        {
+          "idKind": "HSKKTC2",
+          "nameShowVN": "Miêu tả bức tranh",
+          "nameDesVN": "Câu hỏi cung cấp một bức tranh. Thí sinh cần miêu tả bức tranh đó",
+          "titleVN": "Đánh giá và chấm điểm thí sinh dựa trên các tiêu chí sau:\n- Thí sinh sẽ nhận điểm cao khi họ có thể diễn đạt một cách trôi chảy, mạch lạc, với khoảng trống hợp lý, ít trùng lặp từ và nội dung phải phù hợp và liên quan đến bức tranh\n- Thí sinh sẽ đạt điểm trung bình khi câu trả lời cơ bản liên quan đến bức tranh. Khi trả lời, có lỗi ngữ pháp, nói lắp lại và câu trùng lặp\n- Thí sinh sẽ nhận điểm thấp khi nội dung không liên quan đến bức tranh. Diễn đạt bị hạn chế, không liên tục, không mạch lạc và không logic",
+          "titleEN": "Evaluate and score candidates based on the following criteria:\n- Candidates will get high scores when they can express themselves fluently, coherently, with reasonable breaks, few words duplication and the content must be appropriate and related to the picture\n- Candidates will get an average score when the answer is basically related to the picture. When answering, there are grammatical errors, stammering, and duplicate sentences\n- Candidates will get a low score when the content is not related to the picture. Expressions are limited, disjointed, incoherent, and logical",
+          "titleFR": "Évaluez et notez les candidats en fonction des critères suivants :\n- Les candidats obtiendront un score élevé s'ils peuvent s'exprimer de manière fluide, cohérente, avec des pauses raisonnables, peu de répétitions de mots et que le contenu doit être approprié et lié à l'image\n- Les candidats obtiendront un score moyen si la réponse est essentiellement liée à l'image. Lors de la réponse, il peut y avoir des erreurs grammaticales, des hésitations et des phrases répétées\n- Les candidats obtiendront un faible score si le contenu n'est pas lié à l'image. Les expressions sont limitées, disjointes, incohérentes et illogiques",
+          "titleKO": "다음 기준에 따라 후보자들을 평가하고 점수를 매깁니다:\n- 후보자들이 유창하고 일관되게 표현하며, 합리적인 중단과 적은 단어 중복을 포함하여 내용이 적절하고 그림과 관련되어야 합니다\n- 후보자들이 기본적으로 그림과 관련된 답변을 할 경우 평균 점수를 받습니다. 답변에는 문법적 오류, 말더듬, 문장 반복이 포함됩니다\n- 후보자들이 내용이 그림과 관련이 없을 경우 낮은 점수를 받습니다. 표현이 제한적이며 불일치하고 일관성이 없으며 논리적이지 않을 수 있습니다",
+          "titleJA": "次の基準に基づいて候補者を評価・採点します：\n- 候補者は流暢に、首尾一貫して、適切な中断、少ない単語の重複を伴い、内容は適切で絵に関連している場合は高得点となります\n- 候補者は基本的に絵に関連した回答をすれば平均得点となります。回答には文法の誤り、つまり、重複した文章が含まれる場合があります\n- 候補者の回答の内容が絵に関連していない場合は低得点となります。表現は限られ、断片的で、不連続で論理的でない場合があります",
+          "titleRU": "Оценка и выставление баллов кандидатам основаны на следующих критериях:\n- Кандидаты получат высокие баллы, когда они могут выражаться бегло, последовательно, с разумными паузами, небольшим повторением слов и контент должен быть соответствующим и связанным с изображением.\n- Кандидаты получат средний балл, когда ответ в основном связан с изображением. При ответе допускаются грамматические ошибки, заикание и дублирование предложений.\n- Кандидаты получат низкий балл, когда содержание не связано с изображением. Выражения ограничены, несвязны, бессвязны и нелогичны.",
+          "isLock": false,
+          "idType": 7
+        },
+        {
+          "idKind": "HSKKTC3",
+          "nameShowVN": "Trả lời câu hỏi",
+          "nameDesVN": "Câu hỏi sẽ được hiển thị trên đề thi. Thí sinh cần trả lời câu hỏi trong vòng 4 phút",
+          "titleVN": "Đánh giá và chấm điểm thí sinh dựa trên các tiêu chí sau:\n- Thí sinh sẽ nhận điểm cao khi đưa ra câu trả lời chính xác, nội dung phong phú, diễn đạt trôi chảy, ít tạm dừng, lặp lại và lỗi ngữ pháp\n- Thí sinh sẽ đạt điểm trung bình khi đưa ra câu trả lời đúng, nhưng lượng thông tin nhỏ, vẫn có tạm dừng, lặp lại và lỗi ngữ pháp khá nhiều\n- Thí sinh sẽ nhận điểm thấp khi nội dung câu trả lời không liên quan đến chủ đề, thông tin không liên quan đến câu hỏi",
+          "titleEN": "Evaluate and score candidates based on the following criteria:\n- Candidates will get high scores when giving correct answers, rich content, fluent expression, few pauses, repetitions and few grammatical errors\n- Candidates will get the average score when giving the right answer, but the amount of information is small, there are still pauses, repetitions and grammatical errors quite a lot\n- Candidates will get a low score when the content of the answer is off topic, the information is not related to the question",
+          "titleFR": "Évaluez et notez les candidats en fonction des critères suivants :\n- Les candidats obtiendront un score élevé en donnant des réponses correctes, riches en contenu, avec une expression fluide, peu de pauses, de répétitions et peu d'erreurs grammaticales\n- Les candidats obtiendront un score moyen en donnant la bonne réponse, mais avec peu d'informations, de nombreuses erreurs grammaticales et des répétitions\n- Les candidats obtiendront un faible score lorsque la réponse est hors sujet, que les informations ne sont pas liées à la question",
+          "titleKO": "다음 기준에 따라 후보자들을 평가하고 점수를 매깁니다:\n- 후보자들이 정확한 답변, 풍부한 내용, 유창한 표현, 적은 중단, 반복 및 문법적 오류가 포함되지 않은 경우 높은 점수를 받습니다\n- 후보자들이 정확한 답변을 하지만 정보 양이 적고 중단, 반복 및 문법적 오류가 여전히 많은 경우 평균 점수를 받습니다\n- 후보자들이 답변 내용이 주제에서 벗어나거나 정보가 문제와 관련이 없는 경우 낮은 점수를 받습니다",
+          "titleJA": "次の基準に基づいて候補者を評価・採点します：\n- 候補者は正確な回答、豊富な内容、流暢な表現、少ない中断、繰り返し、文法の誤りを含めれば高得点となります\n- 候補者は正確に回答するが、情報量が少なく、中断、繰り返し、文法の誤りがかなり多い場合は平均得点となります\n- 候補者は回答の内容が質問に関連していない場合は低得点となります",
+          "titleRU": "Оценка и выставление баллов кандидатам основывается на следующих критериях:\n- Кандидаты получат высокие баллы при правильных ответах, богатом контенте, беглом выражении, небольшом количестве пауз, повторах и небольшом количестве грамматических ошибок.\n- Кандидаты получат средний балл при правильном ответе, но объем информации невелик, все еще есть паузы, повторы и достаточно много грамматических ошибок.\n- Кандидаты получат низкий балл, когда содержание ответа не относится к теме, информация не связана с вопросом.",
+          "isLock": true,
+          "idType": 6
+        }
+    ]
+  },
+  {
+    "nameHSK": 5,
+    "practiceObject": [
+        {
+          "idKind": "HSKKCC1",
+          "nameShowVN": "Lắng nghe và lặp lại",
+          "nameDesVN": "Lắng nghe và lặp lại câu bạn vừa nghe",
+          "titleVN": "Đánh giá và chấm điểm thí sinh dựa trên các tiêu chí sau:\n- Thí sinh sẽ nhận điểm cao khi họ có thể lặp lại câu mà họ vừa nghe đúng\n- Thí sinh sẽ nhận điểm trung bình khi họ không thể lặp lại câu mà họ vừa nghe hoàn chỉnh\n- Thí sinh sẽ nhận điểm thấp khi nội dung lặp lại của thí sinh không có quan hệ gì với nội dung của câu vừa nghe",
+          "titleEN": "Evaluate and score candidates based on the following criteria:\n- Candidates will get a high score when they can correctly repeat the sentence they have just heard\n- Candidates will get the average when they cannot repeat to complete the sentence they just heard\n- Candidates will get a low score when the content of the candidate's repetition has little relation to the content of the sentence just heard",
+          "titleFR": "Évaluez et notez les candidats en fonction des critères suivants :\n- Les candidats obtiendront un score élevé s'ils peuvent répéter correctement la phrase qu'ils viennent d'entendre\n- Les candidats obtiendront la moyenne s'ils ne peuvent pas répéter correctement la phrase qu'ils viennent d'entendre\n- Les candidats obtiendront un faible score si le contenu de leur répétition a peu de rapport avec le contenu de la phrase entendue",
+          "titleKO": "다음 기준에 따라 후보자들을 평가하고 점수를 매깁니다:\n- 후보자들이 방금 들은 문장을 정확하게 따라 말하면 높은 점수를 받습니다\n- 후보자들이 문장을 완전하게 따라 말하지 못하면 평균 점수를 받습니다\n- 후보자들의 따라 말은 방금 들은 문장의 내용과 거의 관련이 없을 경우 낮은 점수를 받습니다",
+          "titleJA": "次の基準に基づいて候補者を評価・採点します：\n- 候補者は聞いた文を正しく繰り返せば高得点となります\n- 候補者は聞いた文を完全に繰り返せない場合は平均得点となります\n- 候補者の繰り返し内容が聞いた文とあまり関係がない場合は低得点となります",
+          "titleRU": "Оценка и выставление баллов кандидатам основывается на следующих критериях:\n- Кандидаты получат высокие баллы, если они могут правильно повторить предложение, которое только что услышали.\n- Кандидаты получат средний балл, если они не могут повторить предложение полностью.\n- Кандидаты получат низкий балл, если содержание их повторения мало связано с содержанием только что услышанного предложения.",
+          "isLock": false,
+          "idType": 4
+        },
+        {
+          "idKind": "HSKKCC2",
+          "nameShowVN": "Đọc đoạn văn",
+          "nameDesVN": "Một đoạn văn được cung cấp trên đề thi và thí sinh cần đọc to lớn",
+          "titleVN": "Đánh giá và chấm điểm thí sinh dựa trên các tiêu chí sau:\n- Thí sinh sẽ nhận điểm cao khi đọc to, lưu loát mà không vấp ngã và không nhầm nhớ cách đọc\n- Thí sinh sẽ nhận điểm trung bình khi đọc vẫn còn vấp ngã, không đúng ngữ điệu, tạm dừng sai chỗ\n- Thí sinh sẽ nhận điểm thấp khi họ không đọc hết bài kiểm tra, do dự, vấp ngã nhiều, đọc sai ngữ điệu, tạm dừng sai chỗ",
+          "titleEN": "Evaluate and score candidates based on the following criteria:\n- Candidates will get high scores when they read aloud clearly, fluently without tripping and without misreading intonation\n- Candidates will get the average score when reading is still stumbling, not in the right tone, pausing in the wrong place\n- Candidates will get low scores when they do not read the entire test, hesitate, stumble a lot, read the wrong tone, pause in the wrong place",
+          "titleFR": "Évaluez et notez les candidats en fonction des critères suivants :\n- Les candidats obtiendront un score élevé s'ils lisent à haute voix de manière claire, fluide sans trébucher et sans erreurs de lecture de l'intonation\n- Les candidats obtiendront un score moyen si la lecture est encore hésitante, ne correspond pas à la bonne intonation, avec des pauses au mauvais endroit\n- Les candidats obtiendront un faible score s'ils ne lisent pas l'intégralité de l'examen, hésitent, trébuchent beaucoup, lisent avec la mauvaise intonation, font des pauses au mauvais endroit",
+          "titleKO": "다음 기준에 따라 후보자들을 평가하고 점수를 매깁니다:\n- 후보자들이 명료하고 능숙하게 큰 소리로 읽으면 높은 점수를 받습니다\n- 후보자들이 여전히 말더듬이 나거나 올바른 강세가 아닌 경우 평균 점수를 받습니다\n- 후보자들이 전체 시험지를 읽지 않거나 많이 망설이거나 자주 말더듬이 나거나 강세를 잘못 지정하는 경우 낮은 점수를 받습니다",
+          "titleJA": "次の基準に基づいて候補者を評価・採点します：\n- 候補者ははっきりと、つまずかず、イントネーションの誤読がなく、声を出して読むと高得点となります\n- 候補者はまだつまずいている、適切なトーンでない場合は平均得点となります\n- 候補者は試験全体を読まず、ためらい、多くつまずき、間違ったトーンで読んだ場合は低得点となります",
+          "titleRU": "Оценка и выставление баллов кандидатам основываются на следующих критериях:\n- Кандидаты получат высокие баллы, если они читают отчетливо, плавно, без заиканий и без ошибок в интонации.\n- Кандидаты получат средний балл, если их чтение всё ещё сбивается, не в правильной тональности, с паузами в неправильных местах.\n- Кандидаты получат низкие баллы, если они не читают весь тест, колеблются, заикаются, читают с неправильной интонацией и делают паузы в неправильных местах.",
+          "isLock": false,
+          "idType": 8
+        },
+        {
+          "idKind": "HSKKCC3",
+          "nameShowVN": "Trả lời câu hỏi",
+          "nameDesVN": "Câu hỏi sẽ được hiển thị trên đề thi. Thí sinh cần trả lời câu hỏi trong vòng 4 phút",
+          "titleVN": "Đánh giá và chấm điểm thí sinh dựa trên các tiêu chí sau:\n- Thí sinh sẽ nhận điểm cao khi nội dung câu trả lời phong phú, diễn đạt tốt, ít tạm dừng, lặp lại và lỗi ngữ pháp\n- Thí sinh sẽ nhận điểm trung bình khi trả lời câu hỏi đúng, nhưng thông tin ít, nhiều lỗi ngữ pháp và lặp lại\n- Thí sinh sẽ nhận điểm thấp khi câu trả lời không liên quan đến chủ đề, thông tin ít hoặc không liên quan đến câu hỏi",
+          "titleEN": "Evaluate and score candidates based on the following criteria:\n- Candidates will get high scores when the answer content is rich, well-expressed, rarely pauses, repeats and has few grammatical errors\n- Candidates will get an average score when they answer the question correctly, but with little information, many grammatical errors, and repetition\n- Candidates will get a low score when the answer is off topic, the information is little or not related to the question",
+          "titleFR": "Évaluez et notez les candidats en fonction des critères suivants :\n- Les candidats obtiendront un score élevé lorsque le contenu de la réponse est riche, bien exprimé, avec peu de pauses, de répétitions et peu d'erreurs grammaticales\n- Les candidats obtiendront un score moyen s'ils répondent correctement à la question, mais avec peu d'informations, de nombreuses erreurs grammaticales et des répétitions\n- Les candidats obtiendront un faible score si la réponse est hors sujet, que les informations sont peu nombreuses ou ne sont pas liées à la question",
+          "titleKO": "다음 기준에 따라 후보자들을 평가하고 점수를 매깁니다:\n- 답변 내용이 풍부하고 잘 표현되며, 거의 중단이 없고 반복이 적으며 문법적 오류가 거의 없을 경우 높은 점수를 받습니다\n- 후보자들이 질문에 정확하게 답변하지만 정보 양이 적고 많은 문법적 오류와 반복이 있을 경우 평균 점수를 받습니다\n- 후보자들이 답변이 주제와 관련이 없거나 정보가 적거나 문제와 관련이 없는 경우 낮은 점수를 받습니다",
+          "titleJA": "次の基準に基づいて候補者を評価・採点します：\n- 候補者は回答の内容が豊富で、表現が良く、中断、繰り返しは少なく、文法的な誤りがほとんどない場合は高得点となります\n- 候補者は質問に正確に答えるが、情報量が少なく、文法的な誤りと繰り返しの多い場合は平均得点となります\n- 候補者は回答が質問から逸れており、情報量が少ないか質問と関連していない場合は低得点となります",
+          "titleRU": "Оценка и выставление баллов кандидатам основываются на следующих критериях:\n- Кандидаты получат высокие баллы, если ответ содержит много информации, хорошо выражен, с редкими паузами, повторами и небольшим количеством грамматических ошибок.\n- Кандидаты получат средний балл, если они отвечают на вопрос правильно, но с небольшим количеством информации, множеством грамматических ошибок и повторами.\n- Кандидаты получат низкие баллы, если ответ не соответствует теме, информация ограничена или не связана с вопросом.",
+          "isLock": true,
+          "idType": 6
+        }
+    ]
+  },
+  {
+    "nameHSK": 6,
+    "practiceObject": [
+        {
+          "idKind": "HSKKCC1",
+          "nameShowVN": "Lắng nghe và lặp lại",
+          "nameDesVN": "Lắng nghe và lặp lại câu bạn vừa nghe",
+          "titleVN": "Đánh giá và chấm điểm thí sinh dựa trên các tiêu chí sau:\n- Thí sinh sẽ nhận điểm cao khi họ có thể lặp lại câu mà họ vừa nghe đúng\n- Thí sinh sẽ nhận điểm trung bình khi họ không thể lặp lại câu mà họ vừa nghe hoàn chỉnh\n- Thí sinh sẽ nhận điểm thấp khi nội dung lặp lại của thí sinh không có quan hệ gì với nội dung của câu vừa nghe",
+          "titleEN": "Evaluate and score candidates based on the following criteria:\n- Candidates will get a high score when they can correctly repeat the sentence they have just heard\n- Candidates will get the average when they cannot repeat to complete the sentence they just heard\n- Candidates will get a low score when the content of the candidate's repetition has little relation to the content of the sentence just heard",
+          "titleFR": "Évaluez et notez les candidats en fonction des critères suivants :\n- Les candidats obtiendront un score élevé s'ils peuvent répéter correctement la phrase qu'ils viennent d'entendre\n- Les candidats obtiendront la moyenne s'ils ne peuvent pas répéter correctement la phrase qu'ils viennent d'entendre\n- Les candidats obtiendront un faible score si le contenu de leur répétition a peu de rapport avec le contenu de la phrase entendue",
+          "titleKO": "다음 기준에 따라 후보자들을 평가하고 점수를 매깁니다:\n- 후보자들이 방금 들은 문장을 정확하게 따라 말하면 높은 점수를 받습니다\n- 후보자들이 문장을 완전하게 따라 말하지 못하면 평균 점수를 받습니다\n- 후보자들의 따라 말은 방금 들은 문장의 내용과 거의 관련이 없을 경우 낮은 점수를 받습니다",
+          "titleJA": "次の基準に基づいて候補者を評価・採点します：\n- 候補者は聞いた文を正しく繰り返せば高得点となります\n- 候補者は聞いた文を完全に繰り返せない場合は平均得点となります\n- 候補者の繰り返し内容が聞いた文とあまり関係がない場合は低得点となります",
+          "titleRU": "Оценка и выставление баллов кандидатам основываются на следующих критериях:\n- Кандидаты получат высокие баллы, если они могут правильно повторить предложение, которое только что услышали.\n- Кандидаты получат средний балл, если они не могут повторить предложение для его завершения.\n- Кандидаты получат низкий балл, если содержание их повторения имеет мало отношения к содержанию предложения, которое только что было услышано.",
+          "isLock": false,
+          "idType": 4
+        },
+        {
+          "idKind": "HSKKCC2",
+          "nameShowVN": "Đọc đoạn văn",
+          "nameDesVN": "Một đoạn văn được cung cấp trên đề thi và thí sinh cần đọc to lớn",
+          "titleVN": "Đánh giá và chấm điểm thí sinh dựa trên các tiêu chí sau:\n- Thí sinh sẽ nhận điểm cao khi đọc to, lưu loát mà không vấp ngã và không nhầm nhớ cách đọc\n- Thí sinh sẽ nhận điểm trung bình khi đọc vẫn còn vấp ngã, không đúng ngữ điệu, tạm dừng sai chỗ\n- Thí sinh sẽ nhận điểm thấp khi họ không đọc hết bài kiểm tra, do dự, vấp ngã nhiều, đọc sai ngữ điệu, tạm dừng sai chỗ",
+          "titleEN": "Evaluate and score candidates based on the following criteria:\n- Candidates will get high scores when they read aloud clearly, fluently without tripping and without misreading intonation\n- Candidates will get the average score when reading is still stumbling, not in the right tone, pausing in the wrong place\n- Candidates will get low scores when they do not read the entire test, hesitate, stumble a lot, read the wrong tone, pause in the wrong place",
+          "titleFR": "Évaluez et notez les candidats en fonction des critères suivants :\n- Les candidats obtiendront un score élevé s'ils lisent à haute voix de manière claire, fluide sans trébucher et sans erreurs de lecture de l'intonation\n- Les candidats obtiendront un score moyen si la lecture est encore hésitante, ne correspond pas à la bonne intonation, avec des pauses au mauvais endroit\n- Les candidats obtiendront un faible score s'ils ne lisent pas l'intégralité de l'examen, hésitent, trébuchent beaucoup, lisent avec la mauvaise intonation, font des pauses au mauvais endroit",
+          "titleKO": "다음 기준에 따라 후보자들을 평가하고 점수를 매깁니다:\n- 후보자들이 명료하고 능숙하게 큰 소리로 읽으면 높은 점수를 받습니다\n- 후보자들이 여전히 말더듬이 나거나 올바른 강세가 아닌 경우 평균 점수를 받습니다\n- 후보자들이 전체 시험지를 읽지 않거나 많이 망설이거나 자주 말더듬이 나거나 강세를 잘못 지정하는 경우 낮은 점수를 받습니다",
+          "titleJA": "次の基準に基づいて候補者を評価・採点します：\n- 候補者ははっきりと、つまずかず、イントネーションの誤読がなく、声を出して読むと高得点となります\n- 候補者はまだつまずいている、適切なトーンでない場合は平均得点となります\n- 候補者は試験全体を読まず、ためらい、多くつまずき、間違ったトーンで読んだ場合は低得点となります",
+          "titleRU": "Оценка и выставление баллов кандидатам основываются на следующих критериях:\n- Кандидаты получат высокие баллы, если они читают вслух четко, бегло, без запинок и без ошибок в интонации.\n- Кандидаты получат средний балл, если при чтении они все еще запинаются, не в том тоне, делают паузы в неправильных местах.\n- Кандидаты получат низкие баллы, если они не читают весь тест, колеблются, часто запинаются, читают с неправильным тоном, делают паузы в неправильных местах.",
+          "isLock": false,
+          "idType": 8
+        },
+        {
+          "idKind": "HSKKCC3",
+          "nameShowVN": "Trả lời câu hỏi",
+          "nameDesVN": "Câu hỏi sẽ được hiển thị trên đề thi. Thí sinh cần trả lời câu hỏi trong vòng 4 phút",
+          "titleVN": "Đánh giá và chấm điểm thí sinh dựa trên các tiêu chí sau:\n- Thí sinh sẽ nhận điểm cao khi nội dung câu trả lời phong phú, diễn đạt tốt, ít tạm dừng, lặp lại và lỗi ngữ pháp\n- Thí sinh sẽ nhận điểm trung bình khi trả lời câu hỏi đúng, nhưng thông tin ít, nhiều lỗi ngữ pháp và lặp lại\n- Thí sinh sẽ nhận điểm thấp khi câu trả lời không liên quan đến chủ đề, thông tin ít hoặc không liên quan đến câu hỏi",
+          "titleEN": "Evaluate and score candidates based on the following criteria:\n- Candidates will get high scores when the answer content is rich, well-expressed, rarely pauses, repeats and has few grammatical errors\n- Candidates will get an average score when they answer the question correctly, but with little information, many grammatical errors, and repetition\n- Candidates will get a low score when the answer is off topic, the information is little or not related to the question",
+          "titleFR": "Évaluez et notez les candidats en fonction des critères suivants :\n- Les candidats obtiendront un score élevé lorsque le contenu de la réponse est riche, bien exprimé, avec peu de pauses, de répétitions et peu d'erreurs grammaticales\n- Les candidats obtiendront un score moyen s'ils répondent correctement à la question, mais avec peu d'informations, de nombreuses erreurs grammaticales et des répétitions\n- Les candidats obtiendront un faible score si la réponse est hors sujet, que les informations sont peu nombreuses ou ne sont pas liées à la question",
+          "titleKO": "다음 기준에 따라 후보자들을 평가하고 점수를 매깁니다:\n- 답변 내용이 풍부하고 잘 표현되며, 거의 중단이 없고 반복이 적으며 문법적 오류가 거의 없을 경우 높은 점수를 받습니다\n- 후보자들이 질문에 정확하게 답변하지만 정보 양이 적고 많은 문법적 오류와 반복이 있을 경우 평균 점수를 받습니다\n- 후보자들이 답변이 주제와 관련이 없거나 정보가 적거나 문제와 관련이 없는 경우 낮은 점수를 받습니다",
+          "titleJA": "次の基準に基づいて候補者を評価・採点します：\n- 候補者は回答の内容が豊富で、表現が良く、中断、繰り返しは少なく、文法的な誤りがほとんどない場合は高得点となります\n- 候補者は質問に正確に答えるが、情報量が少なく、文法的な誤りと繰り返しの多い場合は平均得点となります\n- 候補者は回答が質問から逸れており、情報量が少ないか質問と関連していない場合は低得点となります",
+          "titleRU": "Оценка и выставление баллов кандидатам основываются на следующих критериях:\n- Кандидаты получат высокие баллы, когда содержание ответа богато, хорошо выражено, редко прерывается, повторяется и содержит мало грамматических ошибок.\n- Кандидаты получат средний балл, когда они правильно отвечают на вопрос, но с малым количеством информации, множеством грамматических ошибок и повторений.\n- Кандидаты получат низкий балл, если ответ не относится к теме, содержит мало информации или не связан с вопросом.",
+          "isLock": true,
+          "idType": 6
+        }
+    ]
+  }
+]

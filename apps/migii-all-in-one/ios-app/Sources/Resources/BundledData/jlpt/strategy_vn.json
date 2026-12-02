@@ -1,0 +1,96 @@
+[
+  {
+    "type": "before",
+    "tips": [
+      {
+        "title": "Dành thời gian để đọc lại kiến thức trước ngày thi",
+        "tip": "Dù đã ôn nhiều lần hay chưa ôn được tí nào, bạn nên xem qua sách vở một lần trước ngày thi, thậm chí là trước giờ thi.\nCàng sát giờ thi, nhớ thêm được phần kiến thức nào thì tốt phần ấy, biết đâu lại trúng vào bài thi."
+      },
+      {
+        "title": "Ngủ đủ giấc trước ngày thi",
+        "tip": "Đảm bảo ngủ đủ và ngon giấc để cơ thể và tinh thần ở trạng thái tốt nhất.\nGiấc ngủ đủ giúp tăng khả năng tập trung và phản xạ trong lúc làm bài."
+      },
+      {
+        "title": "Nạp đủ năng lượng để giữ tỉnh táo",
+        "tip": "Trước khi thi, cần nạp đủ năng lượng để giữ sự tỉnh táo.\nCó thể sử dụng một lon nước tăng lực trước khi thi, nhưng lưu ý không nên lạm dụng vì có thể hại sức khỏe."
+        
+      },
+      {
+        "title": "Mang theo đồng hồ",
+        "tip": "Mang đồng hồ đeo tay (chỉ đồng hồ cơ, không phải đồng hồ thông minh) vào phòng thi để chủ động phân bố thời gian."
+      },
+      {
+        "title": "Tắt điện thoại di động hoặc để ở nhà",
+        "tip": "Tắt hoàn toàn điện thoại di động hoặc tốt nhất là để ở nhà.\nMột số điện thoại có báo thức hoạt động ngay cả khi tắt máy, có thể gây phiền phức hoặc vi phạm quy định phòng thi."
+        
+      }
+    ]
+  },
+  {
+    "type": "during",
+    "tips": [
+      {
+        "title": "Phân bổ thời gian hợp lý",
+        "tip": "Phân chia thời gian hợp lý cho các phần: chữ hán - từ vựng, ngữ pháp, đọc hiểu, nghe hiểu và cố gắng theo sát kế hoạch.\nKhông nên dành quá nhiều thời gian vào một phần mà không đủ thời gian cho phần khác."
+      },
+      {
+        "title": "Phải luôn luôn giữ được sự tỉnh táo",
+        "tip": "Nhận biết rằng việc tập trung cao độ có thể khiến cơ thể mệt mỏi.\nGiữ sự tỉnh táo để không ảnh hưởng tới kết quả làm bài."
+      },
+      {
+        "title": "Triển khai các câu chắc chắn ăn điểm trước",
+        "tip": "Làm những câu dễ, chắc chắn trước để lấy điểm.\nKhông nên mất quá nhiều thời gian vào các câu khó, để lại sau khi đã hoàn thành các câu dễ."
+        
+      },
+      {
+        "title": "Phương pháp loại trừ",
+        "tip": "Khi không chắc chắn về câu trả lời, sử dụng phương pháp loại trừ để loại bỏ các đáp án không hợp lý. Tập trung vào các lựa chọn còn lại để tìm ra đáp án chính xác."
+      },
+      {
+        "title": "Hoàn thành nhanh phần chữ hán - từ vựng",
+        "tip": "Nếu nắm vững kiến thức, có thể không cần đọc hết câu, nhìn đáp án là biết đúng.\nLàm nhanh các câu tương tự để dành thời gian cho phần khác."
+      },
+      {
+        "title": "Ưu tiên làm phần đọc hiểu trước trong bài thi ngữ pháp - đọc hiểu",
+        "tip": "Làm phần đọc hiểu trước, dành 25-30 phút cuối giờ để làm ngữ pháp."
+      },
+      {
+        "title": "Thứ tự ưu tiên trong phần đọc hiểu",
+        "tip": "Làm bài tìm kiếm thông tin trước.\nSau đó đến đoản văn, trường văn, rồi trung văn."
+      },
+      {
+        "title": "Chiến lược làm phần đọc hiểu",
+        "tip": "Đọc câu hỏi trước, gạch chân những từ, ý chính trong câu hỏi.\nTìm thông tin trong bài đọc hiểu khớp với câu hỏi.\nVới đoản văn, chú ý câu đầu hoặc câu cuối; với trung văn và trường văn, để ý các câu có cấu trúc \"có thể nhiều người nghĩ là... nhưng thực tế thì...\"."
+      },
+      {
+        "title": "Nhìn trước phần nghe khi có thể",
+        "tip": "Khi có cơ hội \"hợp pháp\", hãy lướt qua phần nghe để chuẩn bị.\nNhiều câu hỏi trong phần nghe sử dụng hình ảnh, nhìn nhanh qua có thể giúp bạn nhớ lại từ vựng hoặc từ khóa liên quan.\nLưu ý tuân thủ quy định phòng thi, không nên \"gian lận\" bằng cách xem trước khi chưa được phép."
+      },
+      {
+        "title": "Chiến lược làm phần nghe hiểu",
+        "tip": "Tập trung tối đa, bỏ qua các yếu tố gây xao nhãng không thể thay đổi.\nCẩn thận với các \"bẫy\" trong câu hỏi, không chọn đáp án chỉ vì có từ giống với từ đã nghe."
+      },
+      {
+        "title": "Ghi chú nhanh và đúng trong phần nghe",
+        "tip": "Ghi chú bằng bất kỳ ngôn ngữ nào (tiếng Việt, tiếng Anh, tiếng Nhật...), miễn là viết nhanh và hiểu khi nhìn lại."
+      },
+      {
+        "title": "Thà khoanh nhầm còn hơn bỏ sót",
+        "tip": "Làm tới đâu tô đáp án tới đó, kiểm tra kỹ xem tô đúng ô chưa.\nNếu không chắc chắn, chọn đáp án \"tình nghi\" nhất hoặc chọn ngẫu nhiên, không nên để trống."
+      },
+      {
+        "title": "Chớ quên việc soát bài",
+        "tip": "Cố gắng khoanh xong đáp án trước giờ kết thúc 5 phút.\nDành thời gian kiểm tra lại bài, xem đã khoanh hết chưa, có sai sót hay cần sửa đáp án nào không."
+      }
+    ]
+  },
+  {
+    "type": "after",
+    "tips": [
+      {
+        "title": "Giữ sức khỏe và thư giãn sau kỳ thi",
+        "tip": "Nhận biết rằng việc tập trung cao độ có thể khiến cơ thể mệt mỏi, nôn nao sau khi thi.\nCó kế hoạch nghỉ ngơi, thư giãn để hồi phục sức khỏe sau kỳ thi."
+      }
+    ]
+  }
+]
