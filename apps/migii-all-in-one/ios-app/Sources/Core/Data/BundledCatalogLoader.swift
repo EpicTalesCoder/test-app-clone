@@ -89,7 +89,16 @@ struct RawTOEICQuestion: Codable {
 
 struct RawTOEICExplanationWrapper: Codable {
     let g: RawTOEICExplanation
-    let t: Int?
+}
+
+struct RawTOEICOptionReason: Codable {
+    let nhan: String?
+    let lyDo: String?
+
+    enum CodingKeys: String, CodingKey {
+        case nhan
+        case lyDo = "ly_do"
+    }
 }
 
 struct RawTOEICExplanation: Codable {
@@ -98,7 +107,7 @@ struct RawTOEICExplanation: Codable {
     let the: String?
     let tuVung: [RawTOEICVocab]?
     let dich: String?
-    let phuongAn: [String: String]?
+    let phuongAn: [String: RawTOEICOptionReason]?
 
     enum CodingKeys: String, CodingKey {
         case chot

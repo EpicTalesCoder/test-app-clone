@@ -44,6 +44,16 @@ on:
         required: false
         default: false
         type: boolean
+      runner:
+        description: "GitHub-hosted macOS runner label"
+        required: false
+        default: "macos-latest"
+        type: choice
+        options:
+          - macos-latest
+          - macos-26
+          - macos-15
+          - macos-15-intel
 
 permissions:
   contents: write
@@ -105,7 +115,7 @@ jobs:
     name: Build & Package IPA (${{ matrix.slug }})
     needs: discover
     if: needs.discover.outputs.has_apps == 'true'
-    runs-on: macos-14
+    runs-on: ${{ inputs.runner || 'macos-latest' }}
     strategy:
       fail-fast: false
       matrix: ${{ fromJson(needs.discover.outputs.matrix) }}
@@ -182,7 +192,7 @@ jobs:
         run: |
           rm -rf "${IOS_DIR}/sim-build"
           python3 - <<'PY'
-          import json, os, pathlib, subprocess, sys
+          import json, os, pathlib, platform, subprocess, sys
 
           ios_dir = os.environ["IOS_DIR"]
           xcodeproj = os.environ["XCODEPROJ"]
@@ -227,17 +237,20 @@ jobs:
           candidates.sort(key=lambda x: (x[0], x[1]), reverse=True)
           _, rt, name, udid = candidates[0]
           sim_dd = str(pathlib.Path(ios_dir).resolve() / "sim-build")
-          print(f"Running XCTests on Simulator: {name} ({rt}, id={udid})")
+          host_arch = platform.machine()
+          print(f"Running XCTests on Simulator: {name} ({rt}, id={udid}, arch={host_arch})")
           cmd = [
               "xcodebuild",
               "-project", xcodeproj,
               "-scheme", scheme,
               "-destination", f"platform=iOS Simulator,id={udid}",
               "-derivedDataPath", sim_dd,
-              "CODE_SIGNING_ALLOWED=NO",
+              f"ARCHS={host_arch}",
+              "ONLY_ACTIVE_ARCH=YES",
+              "CODE_SIGNING_ALLOWED=YES",
               "CODE_SIGNING_REQUIRED=NO",
-              "CODE_SIGN_IDENTITY=",
-              "AD_HOC_CODE_SIGNING_ALLOWED=NO",
+              "CODE_SIGN_IDENTITY=-",
+              "AD_HOC_CODE_SIGNING_ALLOWED=YES",
               "test",
           ]
           res = subprocess.run(cmd)
@@ -256,6 +269,7 @@ jobs:
           xcodebuild \
             -project "$XCODEPROJ" \
             -scheme "$SCHEME" \
+            -destination "generic/platform=iOS" \
             -sdk iphoneos \
             -configuration "$BUILD_CONFIG" \
             ARCHS=arm64 \

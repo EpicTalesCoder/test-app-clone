@@ -5,8 +5,8 @@
     "bundleId": "com.rebuild.migiiallinone",
     "targetDevice": "iPhone XS Max",
     "targetOS": "16.1.1",
-    "rebuildVersion": "2.0.1",
-    "rebuildBuild": "3",
+    "rebuildVersion": "2.0.2",
+    "rebuildBuild": "4",
     "originalSources": [
       {
         "track": "hsk",
